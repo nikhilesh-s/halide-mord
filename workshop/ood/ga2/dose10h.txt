@@ -1,0 +1,10 @@
+expB.py --proxy mace --objective ensmax --seed 5 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 30
+expB.py --proxy mace --objective ensmax --seed 5 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 30
+expB.py --proxy mace --objective ensmax --seed 6 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 30
+expB.py --proxy mace --objective ensmax --seed 6 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 30
+expB.py --proxy mace --objective ensmax --seed 7 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 30
+expB.py --proxy mace --objective ensmax --seed 7 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 30
+expB.py --proxy mace --objective ensmax --seed 8 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 30
+expB.py --proxy mace --objective ensmax --seed 8 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 30
+expB.py --proxy mace --objective ensmax --seed 9 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 30
+expB.py --proxy mace --objective ensmax --seed 9 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 30

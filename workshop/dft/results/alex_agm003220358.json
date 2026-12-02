@@ -1,0 +1,1 @@
+{"id": "alex_agm003220358", "role": "phase", "formula": "Hf5Sn3", "natoms": 16, "magnetic": false, "returncode": 0, "seconds": 459.5088424682617, "bfgs_converged": false, "scf_failed": true, "error": "AssertionError(((2, 0), 1))"}

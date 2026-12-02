@@ -1,0 +1,50 @@
+% !TeX program = xelatex
+% Agent Evaluation Science Symposium, Fall 2026 (NYC). Short paper, 4-6 pages excluding references; not anonymous;
+% non-archival. Official AES template (aes.sty v0.1, XeLaTeX, bundled Open Sans). Build: latexmk -xelatex main.tex
+\documentclass[11pt,a4paper]{article}
+% Tectonic fix ("Cannot defer heading destination"). aes.sty patches \NR@sect, expecting the modern hyperref layout
+% in which nameref is loaded with hyperref and \NR@sect is the kernel \@sect. Tectonic ships hyperref 2022-02-21: it
+% loads nameref only at \begin{document}, and its driver wraps \@sect itself (kernel copy in \H@old@sect). So load
+% nameref with hyperref, hand aes the kernel copy to patch, then restore hyperref's wrapper on top of the patched
+% copy (it anchors unnumbered headings such as \paragraph). aes.sty stays unmodified.
+\makeatletter
+\AddToHook{package/hyperref/after}{\RequirePackage{nameref}\let\aes@hysect\NR@sect\let\NR@sect\H@old@sect}
+\usepackage{aes}
+\let\H@old@sect\NR@sect\let\NR@sect\aes@hysect
+\makeatother
+\usepackage{amsmath,amssymb,graphicx,microtype}
+\newif\ifvfsml \newif\ifvaes \vaestrue \newif\ifvgml \newif\ifvajcai
+\newcommand{\tablefont}{\footnotesize}
+\newcommand{\tabsep}{2.6pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\figlocwidth}{\linewidth}
+% AES convention: captions below figures and tables, labels after captions
+\newcommand{\TabFloat}[3]{\begin{table}[htbp]\centering#3\caption{#2}\label{#1}\end{table}}
+\newcommand{\FigFloat}[3]{\begin{figure}[htbp]\centering#3\caption{#2}\label{#1}\end{figure}}
+\newcommand{\TITLE}{Optimizers Find the Holes: Auditing a Materials-Discovery Grader Under Optimization Pressure}
+\usepackage{placeins}
+\input{../../common/venue_common}
+\input{../../common/defs}
+\title[\SHORTTITLE]{\TITLE}
+% PLACEHOLDER: AES is not anonymous. Fill in the confirmed author list, order, affiliations and corresponding email
+% (REVISION_PLAN.md: placeholder until the team confirms). Use \aesauthor[affil={1},corresponding]{Name} per author.
+\aesauthor{[Authors]}
+\aesaffiliation{}{[Affiliations]}
+\aeskeywords{Grader validity; Reward hacking; Verifiers; Materials discovery; Interatomic potentials}
+\begin{document}
+\maketitle
+\input{body}
+\BodyEnd
+\bibliography{../../common/refs}
+% Table tab:robust stays in the appendix (common/app/urule.tex); body.tex cites it (council fix: page limit).
+\appendix
+\input{../../common/app/testbed}
+\input{../../common/app/traj}
+\input{../../common/app/urule}
+\input{../../common/app/robust}
+\input{../../common/app/def}
+\input{../../common/app/decomp}
+\input{../../common/app/holes}
+\input{../../common/app/cfrl}
+\input{../../common/app/dft}
+\end{document}

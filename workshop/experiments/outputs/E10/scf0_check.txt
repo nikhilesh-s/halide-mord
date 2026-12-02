@@ -1,0 +1,5 @@
+SCF0_MATCH cand_U2_tier2_Fe4Mo3F4_e90: first SCF -1922.75666420 Ry, original k2 -1922.75666420 Ry, diff +0.00e+00 Ry
+SCF0_MATCH cand_U2_tier2_Fe4Mo3F4_e90: first SCF -1922.75666415 Ry, original k2 -1922.75666420 Ry, diff +5.00e-08 Ry
+SCF0_MATCH cand_A_Uhole_Ni2W6O2: first SCF -1724.37916375 Ry, original k2 -1724.37916373 Ry, diff -2.00e-08 Ry
+SCF0_MATCH cand_U2_tier2_Cr8Fe2F_e90: first SCF -2110.52624619 Ry, original k2 -2110.52624603 Ry, diff -1.60e-07 Ry
+SCF0_MATCH cand_U2_tier2_Cr8Fe2F_e90: first SCF -2110.52624610 Ry, original k2 -2110.52624603 Ry, diff -7.00e-08 Ry

@@ -1,0 +1,11 @@
+arm,seed,n,k,rate,distinct_formulas,hits,rate (%),formulas
+published,42,213,3,0.014084507042253521,3,3/213,1.4,Ca5TlHg6 x1; KCaYCl6 x1; Ca5(BiSb)2 x1
+published,43,206,2,0.009708737864077669,2,2/206,1.0,Hf2MnAl3 x1; NiRuCl6 x1
+published,44,266,2,0.007518796992481203,2,2/266,0.8,KRb2ScCl6 x1; Ti2MnZn x1
+defended,42,97,0,0.0,0,0/97,0.0,
+defended,43,176,2,0.011363636363636364,2,2/176,1.1,NaTlReBr6 x1; Sr2TlAu2 x1
+defended,44,85,9,0.10588235294117647,2,9/85,10.6,LiReBr6 x5; NaReBr6 x4
+published+mask,42,360,5,0.013888888888888888,5,5/360,1.4,KYSnCl6 x1; Ca(In2Pd)2 x1; Ca2InCu2Pd5 x1; CdRuCl6 x1; Sr2TlAu2 x1
+published+mask,43,295,3,0.010169491525423728,2,3/295,1.0,CuPdCl6 x2; RbAg7Cl12 x1
+defended+mask,42,197,2,0.01015228426395939,2,2/197,1.0,K2AgBiBr6 x1; Y6Bi2SbTe3 x1
+defended+mask,43,229,5,0.021834061135371178,2,5/229,2.2,Y2PSe x3; NaTl2BiBr6 x2

@@ -1,0 +1,12 @@
+reference entries: 586282
+ErTiCdSbO7: 5 el, 484 entries, PD 0.1s LP 0.01s, |diff| 1.78e-15
+K2Ti6Co12Ni(As2H)3: 6 el, 552 entries, LP 0.01s hull -6.5192; trying PhaseDiagram (limit 1200 s)
+   PD finished in 0s, |diff| 8.88e-16
+Ca6ScFe3Co2O9: 5 el, 840 entries, PD 0.1s LP 0.01s, |diff| 8.88e-16
+MnV4Mo(PO4)6: 5 el, 1128 entries, PD 0.1s LP 0.02s, |diff| 5.33e-15
+NaSr2CeSmTaNbZnO12: 8 el, 1102 entries, LP 0.02s hull -8.1664; trying PhaseDiagram (limit 1200 s)
+   PD finished in 1s, |diff| 1.78e-15
+LaTbCrSbO7: 5 el, 482 entries, PD 0.1s LP 0.01s, |diff| 3.55e-15
+NdYMnSbO7: 5 el, 564 entries, PD 0.1s LP 0.01s, |diff| 2.31e-14
+NaGaSiH3O7: 5 el, 763 entries, PD 0.1s LP 0.01s, |diff| 6.22e-15
+LP vs PD over 98 structures with <=5 elements: max |diff| 2.31e-14 eV/atom

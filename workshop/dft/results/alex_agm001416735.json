@@ -1,0 +1,1 @@
+{"id": "alex_agm001416735", "role": "phase", "formula": "SnO", "natoms": 4, "magnetic": false, "returncode": 0, "seconds": 112.33717966079712, "bfgs_converged": false, "scf_failed": true, "error": "AssertionError(((2, 0), 4))"}

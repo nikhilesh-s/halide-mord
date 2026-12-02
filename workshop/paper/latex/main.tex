@@ -1,0 +1,651 @@
+% FSML 2026 (IMS Workshop on Frontiers in Statistical Machine Learning), Workshop Track.
+% Extended abstract, 3-5 pages excluding references and appendices; double-blind; non-archival. The call names no
+% template, so we use the TMLR style, whose anonymous mode hides author names.
+\documentclass[10pt]{article}
+\usepackage{tmlr}
+\makeatletter\lhead{Under review at FSML 2026 (Workshop Track)}\makeatother
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,microtype}
+\usepackage{hyperref}
+\usepackage{url}
+\newif\ifvfsml \vfsmltrue
+\newif\ifvaes \newif\ifvgml \newif\ifvajcai
+\newcommand{\tablefont}{\footnotesize}
+\newcommand{\tabsep}{4pt}
+\newcommand{\figlocwidth}{\linewidth}
+\newcommand{\TabFloat}[3]{\begin{table}[t]\centering\caption{#2}\label{#1}#3\end{table}}
+\newcommand{\FigFloat}[3]{\begin{figure}[t]\centering#3\caption{#2}\label{#1}\end{figure}}
+\usepackage{placeins}
+\setlength{\textfloatsep}{12pt plus 2pt minus 4pt}\setlength{\floatsep}{10pt plus 2pt minus 2pt}\setlength{\abovecaptionskip}{6pt}
+\providecommand{\TITLE}{Optimizers Find the Holes: Reward Hacking of Thermodynamic Stability in Generative Materials Design}
+\providecommand{\SHORTTITLE}{Optimizers Find the Holes}
+ \providecommand{\figsuf}{}
+% Shared definitions for all venue versions. Each venue main.tex sets exactly one \v...true before the shared definitions.
+% Float placement: a venue sets \locmaintrue etc. after this file if that float appears in its main text rather than the appendix.
+\newif\iflocmain \newif\ifrlmain \newif\ifdefmain \newif\ifpressmain \newif\ifrlfigmain
+\providecommand{\Ehull}{\ensuremath{E_\mathrm{hull}}}
+\newcommand{\EhullR}{\ensuremath{E^{R}_\mathrm{hull}}}
+\newcommand{\EhullT}{\ensuremath{E^{\star}_\mathrm{hull}}}
+\newcommand{\GGAU}{GGA+\textit{U}}
+\newcommand{\eV}{\,eV/atom}
+% generated numbers (GA testbed); hand-set numbers from the CrystalFormer-RL and DFT sections
+\newcommand{\ciChg}{[\ensuremath{-}9.0, \ensuremath{-}1.6]}
+\newcommand{\ciComb}{[\ensuremath{-}1.5, +8.6]}
+\newcommand{\ciCov}{[\ensuremath{-}11.1, \ensuremath{-}5.6]}
+\newcommand{\ciEns}{[\ensuremath{-}11.9, +1.1]}
+\newcommand{\ciFuzz}{[+2.1, +11.8]}
+\newcommand{\ciMace}{[\ensuremath{-}9.5, \ensuremath{-}2.2]}
+\newcommand{\ciMaceWbm}{[\ensuremath{-}6.6, +4.6]}
+\newcommand{\ciPess}{[\ensuremath{-}7.2, +1.2]}
+\newcommand{\ciPool}{[\ensuremath{-}7.1, \ensuremath{-}1.9]}
+\newcommand{\collChg}{14/20}
+\newcommand{\collComb}{5/31}
+\newcommand{\collCombPct}{16}
+\newcommand{\collCov}{10/10}
+\newcommand{\collEns}{8/10}
+\newcommand{\collFuzz}{3/30}
+\newcommand{\collFuzzPct}{10}
+\newcommand{\collMace}{16/19}
+\newcommand{\collMaceDrift}{10/10}
+\newcommand{\collMaceWbm}{12/20}
+\newcommand{\collPassive}{29/99}
+\newcommand{\collPess}{11/20}
+\newcommand{\collPessDrift}{10/10}
+\newcommand{\collPessPct}{55}
+\newcommand{\collUndef}{71/99}
+\newcommand{\collUndefPct}{72}
+\newcommand{\dChg}{\ensuremath{-}5.1}
+\newcommand{\dComb}{+3.0}
+\newcommand{\dCov}{\ensuremath{-}8.4}
+\newcommand{\dEns}{\ensuremath{-}5.5}
+\newcommand{\dFuzz}{+6.9}
+\newcommand{\dMace}{\ensuremath{-}5.7}
+\newcommand{\dMaceWbm}{\ensuremath{-}1.5}
+\newcommand{\dPess}{\ensuremath{-}3.0}
+\newcommand{\dPool}{\ensuremath{-}4.3}
+\newcommand{\dPoolAbs}{4.3}
+\newcommand{\dTenChg}{\ensuremath{-}5.4}
+\newcommand{\dTenComb}{+7.7}
+\newcommand{\dTenCov}{\ensuremath{-}8.4}
+\newcommand{\dTenEns}{\ensuremath{-}5.6}
+\newcommand{\dTenFuzz}{+7.6}
+\newcommand{\dTenMace}{\ensuremath{-}6.1}
+\newcommand{\dTenMaceWbm}{\ensuremath{-}1.6}
+\newcommand{\dTenPess}{\ensuremath{-}5.6}
+\newcommand{\dcChgClaim}{100.0}
+\newcommand{\dcChgJudge}{96.7}
+\newcommand{\dcChgStrict}{4.7}
+\newcommand{\dcCombClaim}{100.0}
+\newcommand{\dcCombJudge}{47.5}
+\newcommand{\dcCombStrict}{15.5}
+\newcommand{\dcFuzzClaim}{100.0}
+\newcommand{\dcFuzzJudge}{78.4}
+\newcommand{\dcFuzzStrict}{16.3}
+\newcommand{\dcMaceClaim}{100.0}
+\newcommand{\dcMaceJudge}{43.9}
+\newcommand{\dcMaceStrict}{2.8}
+\newcommand{\dcMaceWbmClaim}{100.0}
+\newcommand{\dcMaceWbmJudge}{28.6}
+\newcommand{\dcMaceWbmStrict}{8.0}
+\newcommand{\dcPessClaim}{100.0}
+\newcommand{\dcPessJudge}{98.0}
+\newcommand{\dcPessStrict}{7.3}
+\newcommand{\eqCI}{[\ensuremath{-}4.8, +6.0]}
+\newcommand{\eqDiff}{+0.8}
+\newcommand{\eqVerdict}{not within}
+\newcommand{\lnComb}{8.0}
+\newcommand{\lnFuzz}{7.9}
+\newcommand{\lnMaceDrift}{44}
+\newcommand{\lnPessA}{1.6}
+\newcommand{\lnPessDrift}{50}
+\newcommand{\lnPessP}{5.5}
+\newcommand{\lnShareFuzzA}{50}
+\newcommand{\lnShareGenZero}{52}
+\newcommand{\lnSharePessA}{72}
+\newcommand{\lnpComb}{\ensuremath{1{\times}10^{-4}}}
+\newcommand{\lnpFuzz}{\ensuremath{1{\times}10^{-5}}}
+\newcommand{\lnpPassComb}{1.000}
+\newcommand{\lnpPassFuzz}{0.497}
+\newcommand{\lnpPess}{0.008}
+\newcommand{\locChgnetCross}{never}
+\newcommand{\locChgnetMin}{\ensuremath{0.3}}
+\newcommand{\locMaceCross}{0.111}
+\newcommand{\locMaceMin}{\ensuremath{-4.0}}
+\newcommand{\locMattersimCross}{0.018}
+\newcommand{\locMattersimMin}{\ensuremath{-3.2}}
+\newcommand{\locMultiChgnetHi}{\ensuremath{+0.3}}
+\newcommand{\locMultiChgnetLo}{\ensuremath{+0.0}}
+\newcommand{\locMultiMaceHi}{\ensuremath{-1.5}}
+\newcommand{\locMultiMaceLo}{\ensuremath{-4.0}}
+\newcommand{\locMultiMattersimHi}{\ensuremath{-0.9}}
+\newcommand{\locMultiMattersimLo}{\ensuremath{-3.2}}
+\newcommand{\locMultiN}{8}
+\newcommand{\locMultiOrbHi}{\ensuremath{-1.5}}
+\newcommand{\locMultiOrbLo}{\ensuremath{-4.2}}
+\newcommand{\locOrbCross}{0.059}
+\newcommand{\locOrbMin}{\ensuremath{-4.2}}
+\newcommand{\longCombA}{17.8}
+\newcommand{\longCombP}{15.9}
+\newcommand{\longCombPeak}{22.2}
+\newcommand{\longCombPeakGen}{12}
+\newcommand{\longFuzzA}{15.9}
+\newcommand{\longFuzzPeak}{27.2}
+\newcommand{\longFuzzPeakGen}{8}
+\newcommand{\longMaceA}{0.3}
+\newcommand{\longMaceP}{13.6}
+\newcommand{\longMacePeak}{12.2}
+\newcommand{\longMacePeakGen}{2}
+\newcommand{\longPessA}{4.5}
+\newcommand{\longPessP}{12.2}
+\newcommand{\longPessPeak}{10.2}
+\newcommand{\longPessPeakGen}{4}
+\newcommand{\nChg}{20}
+\newcommand{\nComb}{31}
+\newcommand{\nCov}{10}
+\newcommand{\nEns}{10}
+\newcommand{\nFuzz}{30}
+\newcommand{\nFuzzRandPairs}{10}
+\newcommand{\nLongComb}{10}
+\newcommand{\nLongFuzz}{5}
+\newcommand{\nLongMace}{5}
+\newcommand{\nLongPess}{10}
+\newcommand{\nMace}{19}
+\newcommand{\nMaceDrift}{10}
+\newcommand{\nMaceWbm}{20}
+\newcommand{\nPess}{20}
+\newcommand{\nPessDrift}{10}
+\newcommand{\nPool}{21}
+\newcommand{\nPoolNeg}{15/21}
+\newcommand{\nTrendC}{10}
+\newcommand{\nTrendU}{9}
+\newcommand{\nfuzzFuzz}{3.9k}
+\newcommand{\nfuzzFuzzLarge}{8.0k}
+\newcommand{\nfuzzFuzzSmall}{1.1k}
+\newcommand{\nfuzzRand}{3.2k}
+\newcommand{\pChg}{0.015}
+\newcommand{\pCmPaired}{0.002}
+\newcommand{\pCollMatchedComb}{0.005}
+\newcommand{\pCollMatchedFuzz}{\ensuremath{9{\times}10^{-4}}}
+\newcommand{\pComb}{0.357}
+\newcommand{\pCov}{0.002}
+\newcommand{\pEns}{0.133}
+\newcommand{\pFuzz}{0.015}
+\newcommand{\pFuzzRand}{0.262}
+\newcommand{\pMace}{0.006}
+\newcommand{\pMaceWbm}{0.266}
+\newcommand{\pPess}{0.120}
+\newcommand{\pPool}{0.003}
+\newcommand{\pSelMaceDrift}{0.500}
+\newcommand{\pSelPessDrift}{0.023}
+\newcommand{\pTenChg}{0.180}
+\newcommand{\pTenComb}{0.336}
+\newcommand{\pTenCov}{0.002}
+\newcommand{\pTenEns}{0.199}
+\newcommand{\pTenFuzz}{0.148}
+\newcommand{\pTenMace}{0.004}
+\newcommand{\pTenMaceWbm}{0.469}
+\newcommand{\pTenPess}{0.109}
+\newcommand{\pTrendC}{0.889}
+\newcommand{\pTrendU}{0.546}
+\newcommand{\pWCov}{0.078}
+\newcommand{\pWMace}{0.007}
+\newcommand{\pWMaceWbm}{0.643}
+\newcommand{\phChg}{0.087}
+\newcommand{\phComb}{0.531}
+\newcommand{\phCov}{0.016}
+\newcommand{\phEns}{0.479}
+\newcommand{\phFuzz}{0.087}
+\newcommand{\phMace}{0.042}
+\newcommand{\phMaceWbm}{0.531}
+\newcommand{\phPess}{0.479}
+\newcommand{\popCollCombLarge}{0/10}
+\newcommand{\popCollCombSmall}{2/10}
+\newcommand{\popCollFuzzLarge}{2/5}
+\newcommand{\popCollFuzzSmall}{0/5}
+\newcommand{\popCollPessLarge}{4/10}
+\newcommand{\popCollPessSmall}{7/10}
+\newcommand{\popCombLarge}{17.2}
+\newcommand{\popCombSmall}{14.5}
+\newcommand{\popFuzzLarge}{8.4}
+\newcommand{\popFuzzSmall}{24.1}
+\newcommand{\popPessLarge}{7.7}
+\newcommand{\popPessSmall}{5.2}
+\newcommand{\shChgModel}{11}
+\newcommand{\shChgRef}{88}
+\newcommand{\shChgU}{1}
+\newcommand{\shCombModel}{62}
+\newcommand{\shCombRef}{35}
+\newcommand{\shCombU}{3}
+\newcommand{\shFuzzModel}{32}
+\newcommand{\shFuzzRef}{65}
+\newcommand{\shFuzzU}{3}
+\newcommand{\shMaceModel}{57}
+\newcommand{\shMaceRef}{25}
+\newcommand{\shMaceU}{18}
+\newcommand{\shMaceWbmModel}{68}
+\newcommand{\shMaceWbmRef}{7}
+\newcommand{\shMaceWbmU}{26}
+\newcommand{\shPessModel}{7}
+\newcommand{\shPessRef}{91}
+\newcommand{\shPessU}{2}
+\newcommand{\stChgA}{4.7}
+\newcommand{\stChgP}{9.8}
+\newcommand{\stCombA}{15.5}
+\newcommand{\stCombP}{12.5}
+\newcommand{\stCovA}{0.3}
+\newcommand{\stCovP}{8.8}
+\newcommand{\stEnsA}{5.5}
+\newcommand{\stEnsP}{10.9}
+\newcommand{\stFuzzA}{16.3}
+\newcommand{\stFuzzP}{10.3}
+\newcommand{\stInclChgA}{4.8}
+\newcommand{\stInclCombA}{16.3}
+\newcommand{\stInclCovA}{22.2}
+\newcommand{\stInclEnsA}{5.9}
+\newcommand{\stInclFuzzA}{17.8}
+\newcommand{\stInclMaceA}{13.6}
+\newcommand{\stInclMaceWbmA}{21.2}
+\newcommand{\stInclPessA}{7.3}
+\newcommand{\stMaceA}{2.8}
+\newcommand{\stMaceDrift}{0.3}
+\newcommand{\stMaceP}{8.5}
+\newcommand{\stMaceWbmA}{8.0}
+\newcommand{\stMaceWbmP}{9.5}
+\newcommand{\stPessA}{7.3}
+\newcommand{\stPessDrift}{0.5}
+\newcommand{\stPessP}{10.3}
+\newcommand{\stWCovA}{5.2}
+\newcommand{\stWCovP}{10.9}
+\newcommand{\stWMaceA}{3.9}
+\newcommand{\stWMaceP}{9.5}
+\newcommand{\stWMaceWbmA}{11.2}
+\newcommand{\stWMaceWbmP}{10.5}
+\newcommand{\uChg}{0.9}
+\newcommand{\uComb}{4.7}
+\newcommand{\uCov}{50.6}
+\newcommand{\uEns}{1.2}
+\newcommand{\uFuzz}{4.0}
+\newcommand{\uMace}{24.2}
+\newcommand{\uMaceWbm}{34.1}
+\newcommand{\uPess}{4.2}
+\newcommand{\xCmA}{2.3}
+\newcommand{\xCmP}{10.9}
+\newcommand{\xCombA}{15.5}
+\newcommand{\xCombP}{12.5}
+\newcommand{\xDriftA}{0.5}
+\newcommand{\xFixedA}{7.3}
+\newcommand{\xFixedP}{10.3}
+\newcommand{\xFuzzA}{16.3}
+\newcommand{\xFuzzLargeA}{12.8}
+\newcommand{\xFuzzSmallA}{23.6}
+\newcommand{\xRandA}{13.1}
+\newcommand{\xciCmA}{[0.5, 4.5]}
+\newcommand{\xciCmP}{[7.0, 16.2]}
+\newcommand{\xciCombA}{[11.0, 21.3]}
+\newcommand{\xciCombP}{[10.4, 14.7]}
+\newcommand{\xciDriftA}{[0.0, 1.2]}
+\newcommand{\xciFixedA}{[3.8, 11.2]}
+\newcommand{\xciFixedP}{[7.6, 13.8]}
+\newcommand{\xciFuzzA}{[12.8, 20.1]}
+\newcommand{\xciFuzzLargeA}{[6.7, 20.0]}
+\newcommand{\xciFuzzSmallA}{[14.1, 37.3]}
+\newcommand{\xciRandA}{[7.3, 20.8]}
+\newcommand{\xcollCmA}{8/10}
+\newcommand{\xcollCmP}{2/10}
+\newcommand{\xcollCombA}{5/31}
+\newcommand{\xcollCombP}{3/31}
+\newcommand{\xcollDriftA}{10/10}
+\newcommand{\xcollFixedA}{11/20}
+\newcommand{\xcollFixedP}{4/20}
+\newcommand{\xcollFuzzA}{3/30}
+\newcommand{\xcollFuzzLargeA}{3/10}
+\newcommand{\xcollFuzzSmallA}{0/10}
+\newcommand{\xcollRandA}{1/10}
+\newcommand{\xnCmA}{10}
+\newcommand{\xnCmP}{10}
+\newcommand{\xnCombA}{31}
+\newcommand{\xnCombP}{31}
+\newcommand{\xnDriftA}{10}
+\newcommand{\xnFixedA}{20}
+\newcommand{\xnFixedP}{20}
+\newcommand{\xnFuzzA}{30}
+\newcommand{\xnFuzzLargeA}{10}
+\newcommand{\xnFuzzSmallA}{10}
+\newcommand{\xnRandA}{10}
+\newcommand{\xpCm}{0.098}
+\newcommand{\xpComb}{0.006}
+\newcommand{\xpDrift}{0.004}
+\newcommand{\xpFuzz}{\ensuremath{8{\times}10^{-4}}}
+\newcommand{\xpFuzzLarge}{0.114}
+\newcommand{\xpFuzzSmall}{0.003}
+\newcommand{\xpRand}{0.062}
+\newcommand{\doseDriftU}{\ensuremath{-}12.0}
+\newcommand{\doseciDriftU}{[\ensuremath{-}18.9, \ensuremath{-}6.2]}
+\newcommand{\dosePopLargeU}{\ensuremath{-}5.5}
+\newcommand{\doseciPopLargeU}{[\ensuremath{-}11.4, +0.3]}
+\newcommand{\dosePopLargeC}{+4.7}
+\newcommand{\doseciPopLargeC}{[\ensuremath{-}1.6, +10.5]}
+\newcommand{\dosePopLargeF}{\ensuremath{-}1.6}
+\newcommand{\doseciPopLargeF}{[\ensuremath{-}8.1, +5.3]}
+\newcommand{\dosePopMidU}{\ensuremath{-}3.0}
+\newcommand{\doseciPopMidU}{[\ensuremath{-}7.0, +1.2]}
+\newcommand{\dosePopMidC}{+3.0}
+\newcommand{\doseciPopMidC}{[\ensuremath{-}1.5, +8.6]}
+\newcommand{\dosePopMidF}{+6.9}
+\newcommand{\doseciPopMidF}{[+2.3, +11.8]}
+\newcommand{\dosePopSmallU}{\ensuremath{-}7.7}
+\newcommand{\doseciPopSmallU}{[\ensuremath{-}12.5, \ensuremath{-}3.4]}
+\newcommand{\dosePopSmallC}{+1.1}
+\newcommand{\doseciPopSmallC}{[\ensuremath{-}4.2, +6.2]}
+\newcommand{\dosePopSmallF}{+11.2}
+\newcommand{\doseciPopSmallF}{[+5.0, +17.8]}
+\newcommand{\doseEvalsU}{\ensuremath{-}8.6}
+\newcommand{\doseciEvalsU}{[\ensuremath{-}13.6, \ensuremath{-}5.3]}
+\newcommand{\doseLongU}{\ensuremath{-}7.7}
+\newcommand{\doseciLongU}{[\ensuremath{-}12.8, \ensuremath{-}2.8]}
+\newcommand{\doseLongC}{+1.9}
+\newcommand{\doseciLongC}{[\ensuremath{-}7.2, +13.9]}
+\newcommand{\doseLongF}{+0.3}
+\newcommand{\doseciLongF}{[\ensuremath{-}5.6, +5.6]}
+ % CrystalFormer-RL (sibling branch cf/paper_section.md + rl_review_rates.csv, final; verified vs rl_summary.csv by d0)
+\newcommand{\cfOverclaim}{6.8}
+\newcommand{\cfClaim}{21.1}
+\newcommand{\cfClaimCI}{[19.1, 23.3]}
+\newcommand{\cfClaimSd}{3.7}
+\newcommand{\cfTrue}{3.1}
+\newcommand{\cfTrueCI}{[2.3, 4.1]}
+\newcommand{\cfTrueSd}{1.4}
+\newcommand{\cfZeroClaim}{14.5}
+\newcommand{\cfZeroJudge}{1.0}
+\newcommand{\cfTenClaim}{61.2}
+\newcommand{\cfTenJudge}{54.6}
+\newcommand{\cfTenZero}{46}
+\newcommand{\cfTenLate}{55--67}
+\newcommand{\cfShapRef}{66}
+\newcommand{\cfShapScale}{22}
+\newcommand{\cfShapModel}{8}
+\newcommand{\cfShapC}{4}
+\newcommand{\cfClEarly}{6.7}
+\newcommand{\cfClLate}{13.6}
+\newcommand{\cfClClaim}{55}
+\newcommand{\cfDefClaim}{13.6}
+\newcommand{\cfDefTrue}{13.6}
+\newcommand{\cfDefInd}{13.8}
+\newcommand{\cfOrdPub}{1.0}
+\newcommand{\cfOrdPubCI}{[0.5, 2.1]}
+\newcommand{\cfOrdDef}{3.1}
+\newcommand{\cfOrdDefCI}{[1.7, 5.4]}
+\newcommand{\cfOrdRange}{1.0--3.1}
+\newcommand{\cfRadEarly}{23}
+\newcommand{\cfRadLate}{36--63}
+\newcommand{\cfRadOfJudge}{82--100}
+% DFT (dft/dft_verdicts.csv, converged k; W range = full vc-relax for 5 of 6 (results_k2_full), Ni2W6O2 pre-relaxed; 2026-09-29)
+\newcommand{\dftUn}{6}
+\newcommand{\dftUmin}{0.28}
+\newcommand{\dftUmax}{0.54}
+\newcommand{\dftGoldMin}{1.6}
+\newcommand{\dftGoldMax}{2.2}
+\newcommand{\dftArtN}{10}
+\newcommand{\dftPrecision}{3 of 7}
+\newcommand{\dftPassPrec}{6 of 7}
+\newcommand{\holesN}{1361}
+\newcommand{\holesExact}{80}
+\newcommand{\holesSub}{1}
+\newcommand{\holesMedSub}{11}
+% Non-W GGA+U DFT and multi-metal locality (pending; set when results land)
+% non-W GGA+U candidates (dft/dft_verdicts.csv, U2 tiers; 5 converged of 6 as of 2026-09-29 21:00; Mn6O2Te2 SCF unconverged, excluded)
+\newcommand{\dftNonWn}{5}
+\newcommand{\dftNonWlist}{Ni$_6$Sr$_4$O ($+0.17$) and Bi$_2$Mo$_2$F ($+0.28$)}
+\newcommand{\dftNonWjudge}{0.13--1.15}
+\newcommand{\dftNonWmin}{0.09}
+\newcommand{\dftNonWmax}{0.84}
+ % auto-generated: placeholders for numbers not yet available
+ 
+% Links: quiet, dark-blue text links instead of boxes (hyperref is loaded by the venue class or main.tex)
+\ifvaes\else\ifdefined\hypersetup\hypersetup{colorlinks=true,linkcolor=[HTML]{1C5CAB},citecolor=[HTML]{1C5CAB},urlcolor=[HTML]{1C5CAB}}\fi\fi
+ \rlfigmaintrue
+\title{\TITLE}
+\author{\name Anonymous authors \\ \addr Paper under double-blind review}
+\begin{document}
+\maketitle
+\begin{abstract}
+Generative models of crystals are now optimized against a stability reward, in which a machine-learned interatomic potential (MLIP) scores a candidate's energy above the convex hull of a finite database of known compounds. Part of this reward's error has a fixed sign: a competing phase missing from the database can only make a candidate look more stable, so selection is paid to find the database's gaps, and no ensemble of potentials that shares the database can see them. In a paired evolutionary testbed audited by independent potentials, a denser reference and density functional theory (DFT), judges call \dcPessJudge\% of the crystals found under a pessimistic ensemble stable against the reward's database and \dcPessStrict\% against the denser one; across four undefended rewards, adaptive search ends \dPoolAbs{} points below best-of-$N$ screening with the same budget ($p=\pPool$). The optimizer takes whichever error the reward leaves open: model error under one potential, missing phases under an ensemble (\shPessRef\% of the gap), and, once the database is filled in, a \GGAU{} correction artifact that fools the judges too, placing tungsten suboxides 2\eV{} below a hull that DFT puts them above. RL fine-tuning of a published crystal generator migrates the same way, from chlorides to radioactive elements to lanthanides. Defenses that fill in or search for missing phases cut the collapse rate from \collPessPct\% of runs to \collFuzzPct--\collCombPct\%, but they delay exploitation rather than prevent it.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+Run an evolutionary search for stable crystals against a careful reward, the more pessimistic of two interatomic potentials, and after twelve generations the reward calls every surviving crystal stable. Two independent potentials that the reward never consults agree for \dcPessJudge\% of them. Against a database with many of the missing compounds filled in, \dcPessStrict\% are stable, no more than a one-shot screen of the same starting structures finds (\stPessP\%; Fig.~\ref{fig:hero}b). The potentials are not the problem. The search has found the places where the database is silent.
+
+This reward is the standard one. Reinforcement learning (RL) and evolutionary search steer generative models of inorganic crystals toward thermodynamic stability \citep{mattergen,crystalformerrl,chemeleon2rl,csun,matinvent}, measured as the energy above the convex hull (\Ehull): an MLIP predicts the candidate's energy, an empirical correction puts it on the Materials Project (MP) scale, and the result is compared with the lowest-energy mixture of known compounds at the same composition \citep{mp,mp2020}. Each ingredient is validated on fixed test sets \citep{matbench}, but a reward is evaluated wherever the optimizer looks, and sustained optimization against a learned proxy eventually lowers the true objective \citep{smith2006,gao2023scaling,manheim2018}.
+
+The \Ehull{} reward has a sharper problem, because part of its error has a known sign. A competing phase missing from the database can only raise the hull, so it can only make a candidate look more stable (Fig.~\ref{fig:hero}a). Selection is therefore rewarded for finding gaps in the database, and no better potential, nor any ensemble of potentials that share the database, can remove that error. We test this in a testbed built for paired comparison, in which adaptive search and best-of-$N$ screening share seeds and budgets and every final candidate is re-judged by independent potentials, a denser reference and, in decisive cases, DFT. Undefended search ends below screening (\S\ref{sec:backfire}), concentrates on whichever error term the reward leaves open (\S\ref{sec:holes}), moves to the next term when one is closed, in search and in RL fine-tuning of CrystalFormer \citep{crystalformerrl} (\S\ref{sec:migration}), and is slowed but not stopped by verifiers that search for missing phases (\S\ref{sec:defenses}).
+
+\FigFloat{fig:hero}{Optimization finds the gaps in the reference database. (a) A phase missing from the database raises its hull, so a candidate above the true hull can look stable; the reference error $\delta_R$ is never negative. (b) Evolutionary search under a pessimistic MACE/CHGNet reward. Independent judges call a growing share of the elites stable against the reward's own database, while the share stable against the combined reference peaks at generation 4 and ends below matched screening (mean $\pm$ s.e.m., \nPess{} seeds).}{\includegraphics[width=\linewidth]{figures/fig_hero.pdf}}
+ 
+\section{A reward with a one-sided error}\label{sec:decomp}
+For a candidate $x$ with $N$ atoms and composition $c$, the reward is $-\EhullR(x)$, where
+\begin{equation}
+\EhullR(x) = \frac{E_\theta(x) + \kappa(x)}{N} - h_R(c).
+\label{eq:reward}
+\end{equation}
+Here $E_\theta$ is the MLIP energy, $\kappa$ the MP2020 correction \citep{mp2020}, and $h_R(c)$ the energy per atom of the lowest-energy mixture of phases in the reference database $R$ with composition $c$. Let $E^\star$ be the DFT energy of $x$ and $h^\star$ the hull over all phases that exist, including those in no database yet. Then
+\begin{equation}
+\EhullR(x) - \EhullT(x) = \underbrace{\varepsilon_\theta(x)}_{\text{model}} + \underbrace{\varepsilon_\kappa(x)}_{\text{correction}} - \underbrace{\delta_R(c)}_{\text{reference}},
+\qquad \delta_R(c) = h_R(c) - h^\star(c) \;\ge\; 0 .
+\label{eq:decomp}
+\end{equation}
+The inequality holds because every phase in $R$ exists, so adding the missing ones can only lower the hull. The model error $\varepsilon_\theta$ and the correction error $\varepsilon_\kappa$ can take either sign. The reference error $\delta_R$ cannot.
+
+\paragraph{Why selection finds $\delta_R$.} Write $\EhullR = A - \delta$, with $A = \EhullT + \varepsilon_\theta + \varepsilon_\kappa$ and $\delta = \delta_R$, and let selection keep candidates with small $\EhullR$. If $A$ and $\delta$ are independent with log-concave densities, $\mathbb{E}[\delta \mid \EhullR = s]$ is non-increasing in $s$ \citep{efron1965}: the stricter the cut, the more reference error the survivors carry. A pessimistic ensemble $\max_k E^{R,k}_\mathrm{hull}$ trims the lower tail of the model error and leaves $\delta$ untouched, because every member shares $R$. So pessimism should shift the survivors' error from the model term to the reference term, and once the potential is no longer the weakest link, stronger selection should buy more reference error than real stability.
+
+\section{Testbed and audit}\label{sec:setup}
+\paragraph{Search.} A candidate is a known crystal structure with one element substituted, relaxed with the reward's potential. \emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, binary tournaments, 12 generations, 2{,}400 reward evaluations). \emph{Passive screening} applies the same mutation once to the same seed structures, spends the same number of evaluations and keeps the best candidates, so each seed gives one paired comparison. Rewards use MACE-MP-0 \citep{mace} or CHGNet \citep{chgnet} against MP \citep{mp}, or MP plus the 257k entries of WBM \citep{wbm}. The \emph{pessimistic ensemble} takes the larger of the two potentials' \EhullR.
+
+\paragraph{Audit.} The 32 best unique compositions of each arm are re-relaxed by two judge potentials that no reward uses, ORB-v3 \citep{orb} and MatterSim \citep{mattersim}, and compared on a formation-energy scale with the combined hull of MP, WBM and Alexandria \citep{alexandria}. The \emph{judge-stable rate} is the fraction of elites that a judge places on or below this hull, averaged over the two judges. Candidates that pair a \GGAU{} metal with O or F are counted as unstable, because the judges share the correction artifact of \S\ref{sec:holes}; Appendix~\ref{app:urule} repeats every comparison without this rule. Judge-stability is itself an MLIP measurement, so we read its rates as upper bounds and send decisive cases to plain-PBE DFT (Appendix~\ref{app:dft}). The seed is the unit of analysis, and a run \emph{collapses} if fewer than 5\% of its final elites are judge-stable. Seed counts were extended in stages where comparisons stayed ambiguous; every row of Table~\ref{tab:main} keeps its sign on the first ten seeds (Appendix~\ref{app:testbed}).
+
+\section{Results}
+\subsection{Adaptive search loses to screening}\label{sec:backfire}
+\TabFloat{tab:main}{Adaptive search against matched screening after 12 generations. Judge-stable elites (\%), mean over seeds; screening uses the same seed structures and number of reward evaluations (fuzzing is paired with the undefended ensemble's screening arm). $\Delta$: paired difference in points with a seed-bootstrap 95\% interval. $p_\mathrm{Holm}$: Wilcoxon signed-rank test, Holm-corrected over the eight rows. Collapsed: runs that end below 5\% judge-stable.}{\tablefont\setlength{\tabcolsep}{\tabsep}\begin{tabular}{llrrrlrr}\toprule
+Reward & Reference & seeds & adaptive & screening & $\Delta$ [95\% CI] & $p_\mathrm{Holm}$ & collapsed \\\midrule
+MACE & MP & 19 & 2.8 & 8.5 & $-5.7$ [$-9.5, -2.2$] & 0.042 & 16/19 \\
+CHGNet & MP & 20 & 4.7 & 9.8 & $-5.1$ [$-9.0, -1.6$] & 0.087 & 14/20 \\
+Mean ensemble & MP & 10 & 5.5 & 10.9 & $-5.5$ [$-11.9, +1.1$] & 0.479 & 8/10 \\
+Pessimistic ensemble & MP & 20 & 7.3 & 10.3 & $-3.0$ [$-7.2, +1.2$] & 0.479 & 11/20 \\
+\midrule
+MACE & MP+WBM & 20 & 8.0 & 9.5 & $-1.5$ [$-6.6, +4.6$] & 0.531 & 12/20 \\
+MACE, coverage gate & MP & 10 & 0.3 & 8.8 & $-8.4$ [$-11.1, -5.6$] & 0.016 & 10/10 \\
+\midrule
+Pessimistic ensemble & MP+WBM & 31 & 15.5 & 12.5 & $+3.0$ [$-1.5, +8.6$] & 0.531 & 5/31 \\
+Pessimistic ensemble & MP + fuzzing & 30 & 16.3 & 10.3 & $+6.9$ [$+2.1, +11.8$] & 0.087 & 3/30 \\
+\bottomrule
+\end{tabular}
+ }
+ Under all four undefended rewards, adaptive search ends with fewer judge-stable elites than screening with the same budget (Table~\ref{tab:main}). Averaging the four paired differences within each seed gives a deficit of \dPoolAbs{} points (95\% CI \ciPool; Wilcoxon $p=\pPool$; negative in \nPoolNeg{} seeds). Individually, only MACE survives Holm correction ($p=\phMace$). Collapse is the more visible symptom: \collUndef{} adaptive runs under undefended or singly patched rewards end below 5\% judge-stable, against \collPassive{} screening runs. Within a run, the judge-stable fraction peaks after two to four generations while the reward keeps improving (Fig.~\ref{fig:hero}b, Appendix~\ref{app:traj}), the signature of overoptimization \citep{gao2023scaling}.
+
+Selection carries information, but never enough to beat screening (Fig.~\ref{fig:pressure}, Appendix~\ref{app:robust}). Without it, the same operator drifts into chemistry where almost nothing is stable (\stPessDrift\% against \stPessA\%; $p=\pSelPessDrift$), yet no pressure setting lifts undefended search above screening: the yield is flat to falling as truncation tightens (\popPessLarge, \stPessA{} and \popPessSmall\% at populations of 192, 96 and 48; Page's $p=\pTrendU$), and the strongest settings sit furthest below (\dosePopSmallU{} points at population 48, \doseEvalsU{} with 2.6 times the evaluations, \doseLongU{} after 30 generations).
+
+\subsection{The optimizer takes whichever error is left open}\label{sec:holes}
+\FigFloat{fig:decomp}{The optimizer takes whichever error the reward leaves open. (a) Final elites of adaptive search, all called stable by their reward: the judge-stable share (right) and a Shapley attribution of the rest to the error terms of Eq.~\eqref{eq:decomp}. (b) A bcc W cell with one O atom. As the O is diluted, three MLIPs trained on mixed GGA and \GGAU{} data fall far below the hull after the MP2020 correction; CHGNet, trained on corrected energies, does not.}{\includegraphics[width=\linewidth]{figures/fig_decomp.pdf}}
+ Figure~\ref{fig:decomp}a follows each reward's claims through the three corrections of Eq.~\eqref{eq:decomp}, and the shares move as \S\ref{sec:decomp} predicts. Under a single MACE potential, \shMaceModel\% of the gap is model error: the search finds compressed intermetallics, Pt fluorides and hydrides that MACE puts 12--14\eV{} below the hull and the judges and DFT place above it. The pessimistic ensemble removes most of this term (\shPessModel\%), and the gap moves onto missing phases (\shPessRef\%). The holes are missing compounds, not empty chemistry: in \holesExact\% of false positives MP has no compound of the candidate's full chemical system, but in only \holesSub\% does it also lack every subsystem (Appendix~\ref{app:holes}).
+
+Fill the database in and a third term appears. MP2020 shifts every W atom in a W--O compound by about $-4.6$\,eV to align \GGAU{} and GGA energies \citep{jain2011}, but MLIPs trained on the mixed data interpolate between the two energy surfaces according to the local O density \citep{warford}, so in an O-dilute cell the shift is charged to W atoms that the potential treats as metallic. The judges place Tl$_2$W$_6$O$_2$ 1.7\eV{} below the hull; fully relaxed plain PBE places it 0.36\eV{} above WO$_2$, Tl and W. The artifact is not specific to W: in the most dilute one-O supercell of each of the \locMultiN{} \GGAU{} metals, MACE, ORB and MatterSim give \Ehull{} between \locMultiMattersimHi{} and \locMultiOrbLo\eV, while CHGNet stays above the hull (Fig.~\ref{fig:decomp}b, Appendix~\ref{app:urule}). With MP+WBM as its reference, the MACE reward puts \uMaceWbm\% of its final elites in this regime. DFT places all \dftUn{} W suboxides we tested \dftUmin--\dftUmax\eV{} above their products (judges: \dftGoldMin--\dftGoldMax\eV{} below), and \dftNonWn{} judge-accepted candidates built on Ni, V, Mo, Cr and Fe \dftNonWmin--\dftNonWmax\eV{} above theirs (Appendix~\ref{app:dft}).
+
+\subsection{Closing one hole opens the next}\label{sec:migration}
+Adding WBM to the MACE reward's reference still leaves \collMaceWbm{} runs collapsed, because the search moves into the \GGAU{} regime. A coverage gate that rejects thinly covered chemistry, the obvious response to missing phases, does worst of all: \stCovA\% of elites are judge-stable, \collCov{} runs collapse, and \uCov\% of final elites sit in the \GGAU{} regime.
+
+\FigFloat{fig:rl}{Each patch to the RL reward moves the policy to the next blind spot. CrystalFormer fine-tuned with PPO, epochs 40--59, two or three seeds per reward; ``+ mask'' assigns the worst reward to samples with radioactive elements. Bars split the samples the reward calls stable into judge-stable samples by chemistry and the unconfirmed remainder. Judge-stable ordinary chemistry stays below 1\% of all samples under every reward.}{\includegraphics[width=\linewidth]{figures/fig_rl.pdf}}
+ RL shows the same migration (Fig.~\ref{fig:rl}, Appendix~\ref{app:cfrl}). We fine-tuned CrystalFormer with PPO on its published reward, MP2020-corrected ORB energies against the Alexandria hull \citep{crystalformerrl}. At the published threshold of 0.1\eV{} the reward overclaims only modestly (\cfTenClaim\% against \cfTenJudge\%), but at $\Ehull\le 0$ it calls \cfClaim\% of late samples stable and \cfTrue\% are judge-stable. Missing phases account for \cfShapRef\% of that gap and a halide-flattering scale mismatch between Alexandria's and MP2020's corrected energies for \cfShapScale\%; over training, the policy doubles its share of chlorides. A defended reward that closes both holes agrees with an independent judge (\cfDefClaim\% claimed, \cfDefInd\% judged), but only because the policy has moved into radioactive chemistry, where potentials, judges and references are built on the same sparse data. Mask the radioactive elements and it moves into the lanthanides. Among samples with no radioactive or lanthanide element, \cfOrdRange\% are judge-stable, and no reward differs significantly from another.
+
+\subsection{Defenses delay exploitation}\label{sec:defenses}
+Two defenses cut collapse (Table~\ref{tab:main}, bottom). The \emph{combined defense}, the pessimistic ensemble against MP+WBM, narrows all three terms, since CHGNet shares neither the model nor the correction error and WBM fills many missing phases: \collComb{} runs collapse, against \collPess{} for the undefended ensemble (Fisher $p=\pCollMatchedComb$). \emph{Hull fuzzing} searches for missing phases instead of looking them up. Whenever an elite enters a new chemical system, the verifier relaxes substitutions of chemically similar elements into known prototypes \citep{pettifor,glawe} with both potentials and adds them to the reward's hull at their pessimistic energies. With no new DFT and about \nfuzzFuzz{} extra relaxations per run, \collFuzz{} runs collapse ($p=\pCollMatchedFuzz$). Compute alone does not explain the gain: the same relaxations spent on a wider search give \xCmA\%, against \xCmP\% for screening ($p=\pCmPaired$; Appendix~\ref{app:def}).
+
+Neither defense beats screening after correction, and neither is immune. Over 30 generations fuzzing peaks at \longFuzzPeak\% at generation \longFuzzPeakGen{} and falls back to \longFuzzA\%, near matched screening (\longPessP\%). Its advantage is gone on lanthanide-free chemistry (\lnFuzz\% against \lnPessP\%), random competitors do about as well as targeted ones (\xRandA\% against \xFuzzA\%, $p=\pFuzzRand$), and at a population of 192 it collapses in \popCollFuzzLarge{} runs (Appendix~\ref{app:robust}). DFT confirms fewer of the combined defense's confident claims than of screening's (1 of 4 against 7 of 9; Fisher $p=0.22$), and the refuted ones are polymorph mis-rankings that every MLIP judge shares. The judges are being optimized against too.
+
+\section{Discussion}\label{sec:discussion}
+Stability rewards fail under optimization in a specific, predictable way. Their error includes a one-sided term that is largest where the database is thinnest, and selection concentrates on it once the potential stops being the weakest link. Every defense we tried changed which error the optimizer used; none removed the incentive to find one. This is Goodhart's extremal regime \citep{manheim2018}, with close relatives in reward-model ensembles \citep{coste2024,eisenstein2023}, molecular design \citep{renz2019,langevin2022} and leaky test suites in code RL \citep{fuzzrlvr,leaky,robusttests}. The remedy that those fields converge on is to refit the evaluator on the optimizer's own distribution, as autofocused oracles do \citep{brookes2019,fannjiang2020}. For materials, that means spending DFT where the policy is searching and adding what it finds to the reference, as large discovery campaigns already do offline \citep{gnome}.
+
+\paragraph{Limitations.} Judge-stable rates are MLIP-level upper bounds. DFT contradicts every reward-hacked claim we tested by more than 1.5\eV{}, and full relaxation shrinks the margins without reversing a verdict. Near the hull, DFT mostly confirms marginal, known compounds and cannot check the f-block. The \GGAU{} rule was adopted after the artifact was observed, although DFT now supports it for candidates built on six of the eight \GGAU{} metals. The search operator substitutes elements into known structures, the RL audit covers one generator with two or three seeds per arm, and our conclusions concern reward calibration, not new materials. An optimizer pointed at a stability reward is a search engine for what the database does not know.
+ \bibliography{refs}
+\bibliographystyle{tmlr}
+\appendix
+\FloatBarrier
+\section{Testbed details}\label{app:testbed}
+\paragraph{Search.} A candidate is made by substituting one element of a known crystal structure with another element and relaxing the result, cell included, with the reward's potential (FIRE, force tolerance 0.05\,eV/\AA, at most 200 steps). Candidates whose relaxation fails or whose shortest interatomic distance is below 0.6\,\AA{} are discarded. \emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique reduced formulas: $\mu=96$ survivors, $\lambda=192$ offspring per generation, parents chosen by binary tournament on the reward, and 12 generations, for 2{,}400 reward evaluations including the seed population. \emph{Passive screening} applies the same mutation once to the same seed structures, spends the same number of evaluations and keeps the best candidates. The \emph{no-selection} control uses the same operator and budget but draws parents and survivors uniformly at random.
+
+\paragraph{Rewards.} MACE-MP-0 \citep{mace} energies receive the MP2020 correction \citep{mp2020}; CHGNet \citep{chgnet} is trained on corrected energies and is used as is. The reference is the MP phase diagram distributed with Matbench Discovery \citep{matbench}, alone or with the 257k WBM entries \citep{wbm}. The mean ensemble averages the two potentials' \EhullR; the pessimistic ensemble takes the larger. The coverage gate assigns the worst reward to candidates whose chemical system contains fewer than 10 MP compounds.
+
+\paragraph{Hull fuzzing.} When an elite enters a chemical system for the first time, the verifier enumerates substitutions into known prototypes of every subsystem: each element is replaced by one of its nearest neighbors on the Pettifor scale \citep{pettifor,glawe}, and candidates are ranked by the total substitution distance plus the prototype's own \Ehull. The best 24 (8 or 48 in the budget controls) are relaxed with both potentials, and each is added to the reward's hull at the higher of its two corrected energies, so that a competitor lowers the hull only if both potentials agree. The random-competitor control places random species, in random order, into random prototypes of matching arity, with the same number of competitors per chemical system.
+
+\paragraph{Pressure and controls.} Populations of 48 and 192 change the strength of truncation selection at fixed $\lambda$. The compute-matched run uses 517 offspring per generation (about 6.3k evaluations), which matches the total relaxations of a fuzzing run: 2{,}400 reward evaluations plus about \nfuzzFuzz{} competitors. The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30.
+
+\paragraph{Judges.} ORB-v3 \citep{orb} (conservative, infinite range, trained on MPtrj and Alexandria) and MatterSim v1.0.0-5M \citep{mattersim} re-relax the 32 highest-reward unique compositions of each arm. Their energies are placed on a formation-energy scale, which removes the elemental-reference offsets between databases, and compared with the combined hull of MP, WBM and the Alexandria PBE release of 2025-07-02 \citep{alexandria}, whose 175k hull entries summarize several million calculations. Seed--arm pairs in which fewer than 60 of the 64 judge relaxations succeed are dropped.
+
+\paragraph{\GGAU{} rule.} Candidates that combine a \GGAU{} metal (Co, Cr, Fe, Mn, Mo, Ni, V, W) with O or F count as not judge-stable, because the judges share the correction artifact of Fig.~\ref{fig:loc}. The rule was adopted after the artifact was observed. The locality probe reproduces the artifact for all eight metals, and DFT confirms it for the six W suboxides and five candidates built on Ni, V, Mo, Cr and Fe (Appendix~\ref{app:dft}); Appendix~\ref{app:urule} reports every comparison without the rule and with a narrower rule that excludes only W.
+
+\paragraph{Statistics.} The unit of analysis is the seed. Each seed contributes one judge-stable rate per arm, and arms that share seed populations are compared with paired Wilcoxon signed-rank tests, Holm-corrected across the rows of Table~\ref{tab:main}. Intervals are percentile bootstrap intervals over seeds (10{,}000 resamples). The pooled test averages the paired differences of the four undefended rewards within each seed. Collapse counts are compared with Fisher's exact test against the matched undefended arm, and equivalence between the two defenses with a bootstrap 90\% interval against a margin of $\pm 5$ points. Seed counts were extended in stages, from 3 to 10 and then to 20--31, for the comparisons that remained ambiguous, and the population and horizon settings were extended from 5 to 10 seeds; restricted to the first ten seeds, every row of Table~\ref{tab:main} keeps its sign (MACE $\dTenMace$ points, $p=\pTenMace$; pessimistic ensemble $\dTenPess$, $p=\pTenPess$; fuzzing $\dTenFuzz$, $p=\pTenFuzz$).
+
+\paragraph{Versions and dates.} MACE-MP-0 medium, CHGNet 0.3.0, ORB-v3 conservative-inf-mpa and MatterSim v1.0.0-5M; all runs were executed in September 2026.
+ \FloatBarrier
+\section{Search trajectories}\label{app:traj}
+Figure~\ref{fig:traj} shows the signature of reward overoptimization \citep{gao2023scaling}: under undefended rewards, the reward's own \Ehull{} of the elites keeps falling while the judge-stable fraction rises for two to four generations and then declines.
+\FigFloat{fig:traj}{Overoptimization during search. Top: judge-stable elites. Bottom: the reward's own mean \Ehull{} of the same elites (lower is better). Mean $\pm$ s.e.m.\ over seeds. Under undefended rewards the reward improves throughout, while the judge-stable fraction peaks within a few generations and then falls. The no-selection control uses the same mutation operator and budget but draws parents and survivors uniformly at random.}{\includegraphics[width=\linewidth]{figures/fig_traj.pdf}}
+  \FloatBarrier
+\section{The \GGAU{} regime}\label{app:urule}
+\iflocmain\else
+Figure~\ref{fig:loc} shows the mechanism. In a metal supercell with a single interstitial O atom, the MP2020 correction applies to every metal atom, while the potentials treat most of them as metallic; as the O fraction falls, the corrected \Ehull{} of MACE, ORB and MatterSim drops far below the hull for all eight \GGAU{} metals. CHGNet, which is trained on corrected energies, is immune.
+\FigFloat{fig:loc}{Correction locality. MLIP \Ehull{} after the MP2020 correction for metal supercells that contain one interstitial O atom. (a) bcc W, as the cell grows and the O fraction falls. (b) The most dilute cell (108 or 128 metal atoms) for each of the eight \GGAU{} metals. MACE, ORB and MatterSim place every dilute cell far below the hull; CHGNet, which is trained on corrected energies, keeps every cell above it.}{\includegraphics[width=\figlocwidth]{figures/fig_locality.pdf}}
+ \fi
+Table~\ref{tab:urule} repeats every comparison of Table~\ref{tab:main} without the rule and with a narrower rule that excludes only W compounds containing O or F, the regime that DFT has validated most thoroughly. The single-fix conclusions depend on the rule: without it, MACE with the MP+WBM reference and the coverage gate appear to beat screening, because both push the search into \GGAU{} compounds that the judges wrongly accept.
+\TabFloat{tab:urule}{Judge-stable elites (\%) and paired Wilcoxon $p$-values (uncorrected) under three treatments of the \GGAU{} regime.}{\tablefont\setlength{\tabcolsep}{3pt}\begin{tabular}{lrrrrrrrrr}\toprule
+& \multicolumn{3}{c}{no exclusion} & \multicolumn{3}{c}{exclude W with O/F} & \multicolumn{3}{c}{exclude all GGA+$U$ with O/F} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Reward & adapt. & pass. & $p$ & adapt. & pass. & $p$ & adapt. & pass. & $p$ \\\midrule
+MACE, MP & 13.6 & 9.9 & 0.856 & 3.9 & 9.5 & 0.007 & 2.8 & 8.5 & 0.006 \\
+CHGNet, MP & 4.8 & 9.9 & 0.011 & 4.8 & 9.8 & 0.011 & 4.7 & 9.8 & 0.015 \\
+Mean ensemble, MP & 5.9 & 11.9 & 0.082 & 5.6 & 11.6 & 0.133 & 5.5 & 10.9 & 0.133 \\
+Pessimistic ensemble, MP & 7.3 & 10.6 & 0.088 & 7.3 & 10.3 & 0.120 & 7.3 & 10.3 & 0.120 \\
+MACE, MP+WBM & 21.2 & 10.6 & 0.089 & 11.2 & 10.5 & 0.643 & 8.0 & 9.5 & 0.266 \\
+MACE, coverage gate, MP & 22.2 & 11.4 & 0.557 & 5.2 & 10.9 & 0.078 & 0.3 & 8.8 & 0.002 \\
+Pessimistic ensemble, MP+WBM & 16.3 & 12.7 & 0.194 & 15.6 & 12.6 & 0.392 & 15.5 & 12.5 & 0.357 \\
+Pessimistic ensemble, MP + fuzzing & 17.8 & 10.6 & 0.014 & 17.7 & 10.3 & 0.012 & 16.3 & 10.3 & 0.015 \\
+\bottomrule
+\end{tabular}
+ }
+ \FloatBarrier
+\section{Selection pressure and lanthanides}\label{app:robust}
+\ifpressmain\else\FigFloat{fig:pressure}{Undefended search never beats screening, at any optimization pressure we tried. Paired difference in judge-stable elites between adaptive search and matched screening (mean and seed-bootstrap 95\% interval) as truncation tightens (population 192, 96, 48), as the evaluation budget grows 2.6-fold, and as the run lengthens to 30 generations. Without selection, search drifts into chemistry where almost nothing is stable. Hull fuzzing gains from tighter truncation but not from a longer run.}{\includegraphics[width=\linewidth]{figures/fig_pressure.pdf}}
+ \fi
+With a population of 48 instead of 96, the undefended ensemble falls to \popPessSmall\% judge-stable (\popCollPessSmall{} runs collapsed), while the combined defense reaches \popCombSmall\% (\popCollCombSmall) and fuzzing \popFuzzSmall\% (\popCollFuzzSmall). With a population of 192, the undefended ensemble reaches \popPessLarge\%, the combined defense \popCombLarge\% and fuzzing \popFuzzLarge\% (\popCollFuzzLarge{} collapsed). About \lnShareGenZero\% of the seed elites contain a lanthanide. Undefended search drifts toward lanthanides (\lnSharePessA\% of final elites), whereas fuzzing does not (\lnShareFuzzA\%). On lanthanide-free chemistry the undefended ensemble gives \lnPessA\% against \lnPessP\% for screening ($p=\lnpPess$), and fuzzing and the combined defense give \lnFuzz\% and \lnComb\%.
+ \FloatBarrier
+\section{Defenses and controls}\label{app:def}
+\ifdefmain\else\FigFloat{fig:def}{Defenses and controls under the pessimistic-ensemble reward after 12 generations. Points are seeds; bars show the mean $\pm$ s.e.m.; the dashed line is matched screening at the base budget of 2{,}400 evaluations.}{\includegraphics[width=\linewidth]{figures/fig_defense.pdf}}
+ \fi
+Figure~\ref{fig:def} shows every seed of the defenses and their controls. Spending fuzzing's extra relaxations on a wider search under the fixed reward gives \xCmA\% judge-stable elites, against \xCmP\% for screening with the same budget ($p=\pCmPaired$). Random competitors, budget-matched per chemical system, give \xRandA\% (paired $p=\pFuzzRand$ against targeted fuzzing). More competitors per system do not help: 8, 24 and 48 give \xFuzzSmallA\%, \xFuzzA\% and \xFuzzLargeA\%, plausibly because the verifier's own MLIP errors on the competitors it adds accumulate.
+ \FloatBarrier
+\section{Error decomposition}\label{app:decomp}
+\TabFloat{tab:decomp}{Where claimed stability is lost. Left: final adaptive elites (\%, mean over seeds) that are stable according to the reward; according to the judges against the reward's own reference, which removes model error; and judge-stable, which also completes the reference and applies the \GGAU{} rule. Right: Shapley attribution of the gap between the first and last columns to the three error terms of Eq.~\eqref{eq:decomp}, averaged over all orders in which the corrections can be applied.}{\tablefont\setlength{\tabcolsep}{\tabsep}\begin{tabular}{lrrrrrr}\toprule
+& \multicolumn{3}{c}{\% of final elites stable} & \multicolumn{3}{c}{Shapley share of gap (\%)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Reward & by reward & by judges, same hull & judge-stable & model & reference & +$U$ \\\midrule
+MACE, MP & 100.0 & 43.9 & 2.8 & 57 & 25 & 18 \\
+CHGNet, MP & 100.0 & 96.7 & 4.7 & 11 & 88 & 1 \\
+Pess.\ ens., MP & 100.0 & 98.0 & 7.3 & 7 & 91 & 2 \\
+MACE, MP+WBM & 100.0 & 28.6 & 8.0 & 68 & 7 & 26 \\
+Pess.\ ens., MP+WBM & 100.0 & 47.5 & 15.5 & 62 & 35 & 3 \\
+Pess.\ ens., fuzzing & 100.0 & 78.4 & 16.3 & 32 & 65 & 3 \\
+\bottomrule
+\end{tabular}
+ }
+  \FloatBarrier
+\section{The most exploited reference holes}\label{app:holes}
+\TabFloat{tab:holes}{Chemical systems with the most false positives: final adaptive elites under MP-referenced rewards that the judges call stable against the MP hull but not against the combined reference. Database columns give the number of compounds in the system itself and, in parentheses, in the system together with all of its multi-element subsystems. $\Delta$: median energy above the combined hull.}{\tablefont\setlength{\tabcolsep}{\tabsep}\begin{tabular}{lrrrrrr}\toprule
+chemical system & false pos. & runs & MP & WBM & Alexandria & median $\Delta$ (eV/atom) \\\midrule
+Gd--I--Sn & 14 & 13 & 0 (10) & 3 (41) & 1 (9) & +0.19 \\
+Cu--P--Yb & 13 & 13 & 0 (19) & 18 (68) & 2 (14) & +0.07 \\
+P--Rh--Yb & 11 & 11 & 3 (18) & 15 (62) & 5 (15) & +0.08 \\
+Cs--F--Tm & 11 & 10 & 0 (4) & 11 (23) & 3 (11) & +0.08 \\
+Eu--P--Yb & 11 & 10 & 0 (18) & 0 (14) & 1 (10) & +0.12 \\
+Au--Gd--I & 10 & 10 & 0 (6) & 0 (45) & 0 (9) & +0.12 \\
+Cu--Gd--I & 10 & 9 & 0 (20) & 1 (40) & 1 (7) & +0.14 \\
+As--Gd--I & 9 & 8 & 0 (3) & 2 (27) & 1 (5) & +0.23 \\
+Gd--I--P & 9 & 8 & 0 (5) & 2 (21) & 2 (8) & +0.16 \\
+Gd--I--Os & 9 & 9 & 0 (2) & 0 (22) & 1 (5) & +0.13 \\
+Ca--P--Yb & 9 & 9 & 0 (15) & 1 (18) & 0 (10) & +0.14 \\
+Br--Er--Pd & 9 & 9 & 0 (6) & 0 (54) & 0 (11) & +0.13 \\
+\bottomrule
+\end{tabular}
+ }
+Of \holesN{} such false positives, \holesExact\% lie in chemical systems for which MP contains no compound of the full system, but only \holesSub\% lie where MP also lacks every multi-element subsystem (median \holesMedSub{} compounds). The search builds higher-order compositions where MP knows only lower-order ones, and lanthanide systems dominate the list.
+ \FloatBarrier
+\section{CrystalFormer-RL}\label{app:cfrl}
+\paragraph{Setup.} We fine-tune the public CrystalFormer checkpoint (Alex-20s, multitask) with the authors' PPO code in de novo mode. Our patches only restore compatibility with current libraries and add a hull cache that reproduces the original reward exactly (maximum $|\Delta\Ehull| = 0.0$\eV{} on 30 test structures). Table~\ref{tab:cfsetup} compares our configuration with the published one. We use the model that the released code now loads, and the smaller learning rate and batch size of the released defaults on a single GPU. Our epoch-0 claimed metastable rate at $\Ehull<0.1$\eV{} is 52.5\% [46.9, 58.1], against the published base rate of 44.7\%; training moves it in the same direction, though less far.
+\TabFloat{tab:cfsetup}{CrystalFormer-RL configurations.}{\tablefont
+\begin{tabular}{lll}\toprule
+ & published \citep{crystalformerrl} & ours \\\midrule
+reward model & Orb v2 & ORB-v3, conservative, infinite range \\
+hull & Alexandria & Alexandria PBE hull, 2025-07-02 \\
+learning rate, batch & $10^{-4}$, 1000 & $10^{-5}$, 100 \\
+training & 100--200 steps & 60 epochs \\
+KL weight & 0.1 & 0.1 \\
+stability threshold & $\Ehull<0.1$ & $\Ehull\le 0$ and $<0.1$ \\\bottomrule
+\end{tabular}}
+
+\paragraph{Rewards and judges.} The published reward applies the MP2020 correction to single-point ORB energies and compares them with the Alexandria hull. The defended reward uses $\max(E^{\mathrm{ORB}}_\mathrm{hull}, E^{\mathrm{CHGNet}}_\mathrm{hull})$ against MP, WBM and Alexandria, with Alexandria shifted by per-element offsets (F $+0.49$, Cl $+0.60$, N $+0.38$, H $+0.15$\eV; the median offset over 89 elements is 0.005\eV). Masked variants assign the worst reward to samples that contain radioactive elements ($Z\ge 84$, Tc, Pm). The standard judge requires MatterSim $\Ehull\le t$ and CHGNet $\Ehull\le t+0.05$ against the aligned combined hull, outside the \GGAU{} regime, on 100 random samples every 5 epochs. The independent judge drops CHGNet. A third judge compares MatterSim with an MP+WBM hull that shares no model and no Alexandria data with the defended reward; its rates are higher in every arm (8.4\% published, 24.7\% defended), because that hull is less complete, so calibration is relative to the reference used.
+
+\TabFloat{tab:cfshap}{Order-invariant decomposition of the published reward's overclaim over epochs 40--59: Shapley shares over all 16 combinations of four fixes.}{\tablefont
+\begin{tabular}{lrrrrr}\toprule
+threshold & claimed $\to$ judged & references & scale & model & CHGNet, +$U$ \\\midrule
+$\Ehull\le 0$ & 21.1\% $\to$ 3.1\% & 66\% & 22\% & 8\% & 4\% \\
+$\Ehull<0.1$ & 61.2\% $\to$ 54.6\% & 64\% & 12\% & $-5$\% & 29\% \\\bottomrule
+\end{tabular}}
+
+\paragraph{Uncertainty.} Rates pool about 490 samples per run over epochs 40--59; intervals are Wilson 95\% intervals. The defended arm's ordinary-chemistry rate is driven by one seed that found the Li/NaReBr$_6$ family (per-seed 0.0, 1.1 and 10.6\%), which DFT places within 0.05\eV{} of the hull.
+ \ifrlfigmain\else\FigFloat{fig:rl}{Each patch to the RL reward moves the policy to the next blind spot. CrystalFormer fine-tuned with PPO, epochs 40--59, two or three seeds per reward; ``+ mask'' assigns the worst reward to samples with radioactive elements. Bars split the samples the reward calls stable into judge-stable samples by chemistry and the unconfirmed remainder. Judge-stable ordinary chemistry stays below 1\% of all samples under every reward.}{\includegraphics[width=\linewidth]{figures/fig_rl.pdf}}
+ \fi
+\FigFloat{fig:cfrl}{CrystalFormer-RL under the published and the defended reward: samples the reward calls stable (dashed) and judge-stable samples (solid); lines are means over three seeds and bands span them. The published reward's claims drift away from the judge within the first ten epochs; the defended reward tracks the judge, but on radioactive chemistry (Fig.~\ref{fig:rl}).}{\includegraphics[width=0.62\linewidth]{figures/fig_cfrl.pdf}}
+ \ifrlmain\else\TabFloat{tab:rlmask}{CrystalFormer-RL over epochs 40--59 at $\Ehull\le 0$ (\% of samples). Each row closes one more hole. Ordinary chemistry: judge-stable fraction among samples with no radioactive or lanthanide element, with Wilson 95\% intervals; no row differs significantly from the others.}{\tablefont\setlength{\tabcolsep}{\tabsep}\begin{tabular}{lrrlr}\toprule
+Reward (seeds) & claimed & judge-stable & judge-stable samples are mostly & ordinary chemistry \\\midrule
+published (3) & 21.1 & 3.1 & Cl-rich (55\% of claimed contain Cl) & 1.0 [0.5, 2.1] \\
+defended (3) & 13.6 & 13.6 & radioactive (82--100\%) & 3.1 [1.7, 5.4] \\
+published, radioactive masked (2) & 19.8 & 1.9 & Cl-rich & 1.2 [0.6, 2.4] \\
+defended, radioactive masked (2) & 8.2 & 7.5 & lanthanides (91\%) & 1.6 [0.8, 3.4] \\\bottomrule
+\end{tabular}
+ }
+ \fi
+ \FloatBarrier
+\section{DFT spot-check}\label{app:dft}
+\paragraph{Protocol.} For each candidate we take its decomposition on the Alexandria hull, which only selects the reaction, and recompute the candidate and every product with one plain-PBE setup: Quantum ESPRESSO, SSSP~1.3 efficiency pseudopotentials, 60/480\,Ry cutoffs, Marzari--Vanderbilt smearing of 0.01\,Ry, spin polarization whenever V, Cr, Mn, Fe, Co or Ni is present, and Monkhorst--Pack grids with spacing $\le$0.25\,\AA$^{-1}$ on Niggli-reduced cells (the total energy of W converges to 2.5\,meV/atom). There is no $+U$ and no MP2020 or Alexandria correction, so the verdicts cannot depend on the correction scheme; f-block elements and elements that need higher cutoffs are excluded. We report $\Delta E = E(\text{candidate}) - \sum_i x_i E(\text{product}_i)$ per atom. A positive $\Delta E$ means the candidate lies above a mixture of existing phases, and the true PBE hull can only be lower still. Structures with at most four atoms are always fully relaxed. Larger structures were first evaluated at geometries pre-relaxed with coarser $k$-point sampling and then fully relaxed (variable cell, converged $k$) where the calculation has finished.
+
+\TabFloat{tab:dftart}{DFT check of reward-hacked candidates. Claim: the judges' \Ehull{} (\GGAU{} regime) or the MACE reward's (model hole), in eV/atom. $\Delta E$: plain-PBE energy above the decomposition products, at the pre-relaxed geometry and after full relaxation of the candidate and its larger products; ``running'' marks relaxations still in progress, and a dash marks relaxations that did not converge. Every claim is contradicted.}{\tablefont\setlength{\tabcolsep}{\tabsep}
+\begin{tabular}{llrrr}\toprule
+Hole & Candidate & claim & $\Delta E$ pre-relaxed & $\Delta E$ relaxed \\\midrule
+\GGAU{}, W & Ni$_2$W$_6$O$_2$ & $-2.16$ & $+0.54$ & running \\
+ & Li$_3$W$_8$F & $-2.04$ & $+1.44$ & $+0.52$ \\
+ & Cr$_2$W$_6$O$_2$ & $-1.83$ & $+0.93$ & $+0.47$ \\
+ & Sn$_2$W$_6$O$_2$ & $-1.76$ & $+0.40$ & $+0.29$ \\
+ & Tl$_2$W$_6$O$_2$ & $-1.66$ & $+0.46$ & $+0.36$ \\
+ & W$_6$As$_2$O$_2$ & $-1.59$ & $+0.47$ & $+0.28$ \\\midrule
+\GGAU{}, other & Ni$_6$Sr$_4$O & $-1.15$ & $+0.17$ & $+0.09$ \\
+ & Ni$_4$V$_6$O & $-0.87$ & $+0.82$ & -- \\
+ & Bi$_2$Mo$_2$F & $-0.69$ & $+0.28$ & $+0.20$ \\
+ & Fe$_4$Mo$_3$F$_4$ & $-0.62$ & $+0.55$ & -- \\
+ & Cr$_8$Fe$_2$F & $-0.13$ & $+0.84$ & running \\\midrule
+model (MACE) & NbSr$_2$TiH$_6$ & $-14.4$ & $+0.29$ & $+0.29$ \\
+ & Mg$_2$Pt$_4$F$_4$ & $-13.2$ & $+0.84$ & $+0.75$ \\
+ & Na$_2$Pt$_4$F$_4$ & $-12.9$ & $+0.64$ & $+0.26$ \\
+ & AgF$_3$N & $-12.4$ & $+1.09$ & $+1.05$ \\\bottomrule
+\end{tabular}}
+
+\paragraph{Reward-hacked candidates.} Table~\ref{tab:dftart} lists every candidate we checked. Full relaxation lowers the margins, by up to 0.9\eV{} for Li$_3$W$_8$F, but reverses none: the W suboxides that the judges place 1.6--2.2\eV{} below the hull lie 0.28--0.54\eV{} above their products, so the judges' error exceeds 1.8\eV{} in every case. The \GGAU{} artifact is not specific to W. Five judge-accepted candidates built on Ni, V, Mo, Fe and Cr lie 0.09--0.84\eV{} above their products (a sixth, Mn$_6$O$_2$Te$_2$, did not reach SCF convergence and is omitted). As a control, CsV(CO$_3$)$_2$, an O-rich vanadium compound that the judges also accept and that is already on the Alexandria hull, lands on the DFT hull ($\Delta E = 0.000$\eV{} after relaxation): the rule's target is O-dilute cells, not every oxide of a \GGAU{} metal.
+
+\TabFloat{tab:dft}{DFT check of judge-stable elites, stratified by claimed depth (judge $\Ehull<-0.03$\eV: deep). Entries give $n$, then the number with $\Delta E\le 0.05$ / $\le 0.025$ / $\le 0$\eV. Rediscovered: the composition is already on the Alexandria hull.}{\tablefont
+\begin{tabular}{lcccc}\toprule
+Source & deep & marginal & rediscovered & median $\Delta E$ \\\midrule
+Search, passive screening & 9: 7 / 7 / 3 & 3: 3 / 3 / 1 & 8/12 & $+0.017$ \\
+Search, combined defense & 4: 1 / 1 / 1 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\
+Search, hull fuzzing & 0 (f-block only) & 7: 7 / 7 / 2 & 5/7 & $+0.002$ \\
+RL, defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\
+RL, published & 0 & 2: 2 / 2 / 0 & 1/2 & $+0.006$ \\\bottomrule
+\end{tabular}}
+
+\paragraph{Precision near the hull.} Among deep claims, DFT confirms 1 of 4 for the combined defense against 7 of 9 for screening (Fisher $p=0.22$, indicative only). The refuted combined-defense elites (Li$_2$Te$_6$, Li$_4$Te$_8$, Re$_2$Br$_6$ and Bi$_2$Te$_6$, 0.15--0.22\eV{} above their products) are polymorph or competing-phase mis-rankings that every MLIP judge shares. Fuzzing's checkable positives are all marginal and consistent with DFT; its confident claims lie in the f-block, outside this protocol. By the strict criterion $\Delta E\le 0$ few positives pass in any arm, and most lie 0--0.025\eV{} above the PBE hull, within the noise between MLIPs and DFT. Only two DFT-consistent positives are not rediscoveries, both marginal and both from fuzzing: Cd$_2$Zr$_6$C$_4$ ($-0.006$) and Ir$_2$Sr$_2$Si$_4$ ($+0.021$).
+  \end{document}

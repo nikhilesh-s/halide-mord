@@ -1,0 +1,31 @@
+comparison,kind,arm,n_quoted,quoted,n_matched,matched,p_matched,test,p_method,page_H1,matched_seeds,as quoted,on matched seeds,p (matched)
+"drift control, pessimistic: selected vs no selection",rate (%),selected (mace_ensmax),20,7.265625000000001,9,6.944444444444445,0.0234375,wilcoxon,permutation,,"0,1,2,3,4,5,6,8,9",7.3 (n=20),6.9 (n=9),0.023
+"drift control, pessimistic: selected vs no selection",rate (%),drift (mace_ensmax_drift),10,0.46875,9,0.5208333333333333,,,,,"0,1,2,3,4,5,6,8,9",0.5 (n=10),0.5 (n=9),
+"drift control, MACE: selected vs no selection",rate (%),selected (mace_proxy),19,2.7960526315789473,9,1.7361111111111112,0.5,wilcoxon,permutation,,"0,1,2,3,4,5,6,8,9",2.8 (n=19),1.7 (n=9),0.500
+"drift control, MACE: selected vs no selection",rate (%),drift (mace_proxy_drift),10,0.3125,9,0.3472222222222222,,,,,"0,1,2,3,4,5,6,8,9",0.3 (n=10),0.3 (n=9),
+"population 192/96/48, undefended: deficit",deficit (pts),pop 192,10,-5.46875,9,-5.902777777777778,0.5458438119189145,page,,adaptive - screening decreases from pop 192 to 48,"0,1,2,3,4,5,6,8,9",-5.5 (n=10),-5.9 (n=9),0.546
+"population 192/96/48, undefended: deficit",deficit (pts),pop 96,20,-3.046875,9,-5.555555555555555,,,,,"0,1,2,3,4,5,6,8,9",-3.0 (n=20),-5.6 (n=9),
+"population 192/96/48, undefended: deficit",deficit (pts),pop 48,10,-7.656250000000001,9,-7.638888888888889,,,,,"0,1,2,3,4,5,6,8,9",-7.7 (n=10),-7.6 (n=9),
+"population 192/96/48, undefended: deficit, each arm's own seeds 0-9 (the audit's 'matched', not matched)",deficit (pts),pop 192,10,-5.46875,10,-5.46875,,none,,,"0,1,2,3,4,5,6,7,8,9",-5.5 (n=10),-5.5 (n=10),
+"population 192/96/48, undefended: deficit, each arm's own seeds 0-9 (the audit's 'matched', not matched)",deficit (pts),pop 96,20,-3.046875,9,-5.555555555555555,,,,,"0,1,2,3,4,5,6,8,9",-3.0 (n=20),-5.6 (n=9),
+"population 192/96/48, undefended: deficit, each arm's own seeds 0-9 (the audit's 'matched', not matched)",deficit (pts),pop 48,10,-7.656250000000001,10,-7.656250000000001,,,,,"0,1,2,3,4,5,6,7,8,9",-7.7 (n=10),-7.7 (n=10),
+"population 192/96/48, undefended: adaptive yield",rate (%),pop 192,10,7.656250000000001,9,8.159722222222223,0.20820532788446874,page,,adaptive yield decreases from pop 192 to 48,"0,1,2,3,4,5,6,8,9",7.7 (n=10),8.2 (n=9),0.208
+"population 192/96/48, undefended: adaptive yield",rate (%),pop 96,20,7.265625000000001,9,6.944444444444445,,,,,"0,1,2,3,4,5,6,8,9",7.3 (n=20),6.9 (n=9),
+"population 192/96/48, undefended: adaptive yield",rate (%),pop 48,10,5.15625,9,5.729166666666666,,,,,"0,1,2,3,4,5,6,8,9",5.2 (n=10),5.7 (n=9),
+"population 192/96/48, combined defense: deficit",deficit (pts),pop 192,10,4.6875,10,4.6875,0.8887936290199661,page,,adaptive - screening increases from pop 192 to 48,"0,1,2,3,4,5,6,7,8,9",4.7 (n=10),4.7 (n=10),0.889
+"population 192/96/48, combined defense: deficit",deficit (pts),pop 96,31,3.024193548387097,10,7.656250000000001,,,,,"0,1,2,3,4,5,6,7,8,9",3.0 (n=31),7.7 (n=10),
+"population 192/96/48, combined defense: deficit",deficit (pts),pop 48,10,1.09375,10,1.09375,,,,,"0,1,2,3,4,5,6,7,8,9",1.1 (n=10),1.1 (n=10),
+"population 192/96/48, combined defense: deficit, each arm's own seeds 0-9 (the audit's 'matched', not matched)",deficit (pts),pop 192,10,4.6875,10,4.6875,,none,,,"0,1,2,3,4,5,6,7,8,9",4.7 (n=10),4.7 (n=10),
+"population 192/96/48, combined defense: deficit, each arm's own seeds 0-9 (the audit's 'matched', not matched)",deficit (pts),pop 96,31,3.024193548387097,10,7.656250000000001,,,,,"0,1,2,3,4,5,6,7,8,9",3.0 (n=31),7.7 (n=10),
+"population 192/96/48, combined defense: deficit, each arm's own seeds 0-9 (the audit's 'matched', not matched)",deficit (pts),pop 48,10,1.09375,10,1.09375,,,,,"0,1,2,3,4,5,6,7,8,9",1.1 (n=10),1.1 (n=10),
+"population 192/96/48, combined defense: adaptive yield",rate (%),pop 192,10,17.1875,10,17.1875,0.219919612578113,page,,adaptive yield decreases from pop 192 to 48,"0,1,2,3,4,5,6,7,8,9",17.2 (n=10),17.2 (n=10),0.220
+"population 192/96/48, combined defense: adaptive yield",rate (%),pop 96,31,15.524193548387096,10,20.78125,,,,,"0,1,2,3,4,5,6,7,8,9",15.5 (n=31),20.8 (n=10),
+"population 192/96/48, combined defense: adaptive yield",rate (%),pop 48,10,14.531250000000002,10,14.531250000000002,,,,,"0,1,2,3,4,5,6,7,8,9",14.5 (n=10),14.5 (n=10),
+"population 192/96/48, fuzzing: deficit",deficit (pts),pop 192,5,-1.5625,5,-1.5625,0.0794753086419753,page,,adaptive - screening increases from pop 192 to 48,"0,1,2,3,4",-1.6 (n=5),-1.6 (n=5),0.079
+"population 192/96/48, fuzzing: deficit",deficit (pts),pop 96,20,6.875000000000001,5,9.375,,,,,"0,1,2,3,4",6.9 (n=20),9.4 (n=5),
+"population 192/96/48, fuzzing: deficit",deficit (pts),pop 48,5,11.25,5,11.25,,,,,"0,1,2,3,4",11.2 (n=5),11.2 (n=5),
+random vs targeted competitors,rate (%),targeted (fuzz),30,16.302083333333332,10,18.75,0.26171875,wilcoxon,permutation,,"0,1,2,3,4,5,6,7,8,9",16.3 (n=30),18.8 (n=10),0.262
+random vs targeted competitors,rate (%),random (fuzz_rand),10,13.125,10,13.125,,,,,"0,1,2,3,4,5,6,7,8,9",13.1 (n=10),13.1 (n=10),
+competitors per round 8/24/48,rate (%),8 (fuzz_B8),10,23.59375,10,23.59375,,none,,,"0,1,2,3,4,5,6,7,8,9",23.6 (n=10),23.6 (n=10),
+competitors per round 8/24/48,rate (%),24 (fuzz),30,16.302083333333332,10,18.75,,,,,"0,1,2,3,4,5,6,7,8,9",16.3 (n=30),18.8 (n=10),
+competitors per round 8/24/48,rate (%),48 (fuzz_B48),10,12.812499999999998,10,12.812499999999998,,,,,"0,1,2,3,4,5,6,7,8,9",12.8 (n=10),12.8 (n=10),

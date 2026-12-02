@@ -1,0 +1,12 @@
+% Macros added in the October revision for main-text numbers (source file named on each line).
+% Most new main-text numbers live in manual_macros.tex (\rob*, \dftMargin*, \pLong*, ...); only numbers held nowhere else go here.
+% R* files: workshop/experiments/analysis/results/; "audit": workshop/paper/verification/ (branch paper-verification).
+% Oct 8 reruns: recomputed from the regenerated gen/figstate.pkl.gz (SCRATCH/rrwork/macros/ga.py); R3 from merged R3c.
+\newcommand{\tolWide}{0.05}% R1_robustness.md, R2_collapse.md: widest judge tolerance (eV/atom)
+\newcommand{\pPoolTol}{\ensuremath{<10^{-4}}}% R1_robustness.md: pooled test at tolerance 0.05, every rule (30 seeds)
+\newcommand{\splitFirst}{\ensuremath{-}6.2}% pooled full-rule difference, four undefended rewards, seeds 0-9 (n=10, 10/10; seed 7 added by E03; -6.17)
+\newcommand{\splitFirstP}{0.002}% Wilcoxon, same (0.00195)
+\newcommand{\splitLater}{\ensuremath{-}3.4}% same, seeds 10-20 (n=11; unchanged by the reruns); seeds 21-29: \splitNew; seeds 10-29: \splitLaterAll
+\newcommand{\splitLaterP}{0.086}% Wilcoxon, same (0.0859)
+\newcommand{\cfMatchedDef}{2.6}% OBSOLETE (all five seeds matched): defended, ordinary chemistry, 16/611 (R3c); delete its uses
+\newcommand{\cfMatchedPub}{1.0}% OBSOLETE: published, ordinary chemistry, 10/1035 (R3c)

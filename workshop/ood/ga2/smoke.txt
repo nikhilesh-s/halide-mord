@@ -1,0 +1,2 @@
+expB.py --proxy mace --objective ensmax --seed 95 --gens 2 --pop 32 --children 64 --elite 16 --nproc 12 --checkpoints 0,2 --tag _smoke2080
+expD.py --proxy mace --objective ensmax --verifier fuzz --fuzzmode random --seed 94 --gens 2 --pop 16 --children 16 --elite 8 --nproc 12 --checkpoints 0,2 --fuzzB 8 --tag _smokerand

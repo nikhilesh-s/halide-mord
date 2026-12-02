@@ -1,0 +1,2 @@
+EPOCH0_MATCH 100/100 formulas identical to /n/fs/scratch/ak8686/matsci-rl/workshop/cf/rl_def2_s44
+MASK_CHECK OK: 562/562 radioactive samples have relaxed_ehull == 20

@@ -1,0 +1,4 @@
+\FloatBarrier
+\section{Search trajectories}\label{app:traj}
+Figure~\ref{fig:traj} follows the search. Under every undefended reward, the reward's own \Ehull{} of the elites keeps falling. Under all four the judge-stable fraction rises to a peak at generation 2 or 4 and then declines, as in reward overoptimization \citep{gao2023scaling}. From generation 0 to 12 it falls nominally significantly only under MACE with the \GGAU{} rule (\maceStartSt\% to \maceEndSt\%, $p=\maceDropP$); under CHGNet ($p=\trajChgP$) and the two ensembles it ends near its generation-0 level. The peak generation was chosen after looking, so the declines from it (\declChg{} points for CHGNet, \declHi{} for MACE, \declLo{} and \declEns{} for the pessimistic and mean ensembles) are descriptive only. Adaptive search thus ends behind screening (Table~\ref{tab:main}) mainly because screening ends higher; it does not reliably get worse than its own start.
+\input{../../common/floats/traj}

@@ -1,0 +1,11 @@
+% Oct 8: five seeds per arm (42-46). Claimed / judge-stable: pooled % of samples, epochs 40-59; dominant chemistry: published = share of
+% claimed samples containing Cl (seed mean 55.1%); defended = radioactive share of judge-stable samples, per-seed range (81.9-100%);
+% defended masked = lanthanide share of judge-stable samples, seed mean (82.4%; pooled 81.1%). Ordinary chemistry: pooled rate among
+% non-radioactive, non-lanthanide samples, Wilson 95%. Source SCRATCH/rrwork/macros/rl.py (reproduces the 3-seed table first).
+\begin{tabular}{lrrlr}\toprule
+Reward (seeds) & claimed & judge-stable & dominant chemistry & ordinary chemistry \\\midrule
+published (5) & 20.3 & 2.3 & Cl-rich (55\%) & 1.0 [0.5, 1.8] \\
+defended (5) & 13.4 & 13.6 & radioactive (82--100\%) & 2.6 [1.6, 4.2] \\
+published, radioactive masked (5) & 19.4 & 2.3 & Cl-rich & 2.0 [1.4, 2.8] \\
+defended, radioactive masked (5) & 7.9 & 7.6 & lanthanides (82\%) & 3.0 [2.1, 4.1] \\\bottomrule
+\end{tabular}

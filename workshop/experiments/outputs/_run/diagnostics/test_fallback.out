@@ -1,0 +1,37 @@
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:02<00:00,  5.68it/s]
+  0%|          | 0/13 [00:00<?, ?it/s][relax_structures] batch failed (_LinAlgError: torch.linalg.solve: The solver failed because the input matrix is singular.); relaxing one at a time
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00,  3.07it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00,  1.79it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00,  2.07it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00,  1.46it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 29.79it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 32.64it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A[relax_structures] NaCl: _LinAlgError; energy = inf (placeholder row)
+100%|██████████| 1/1 [00:00<00:00, 948.29it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 31.27it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 28.67it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 27.71it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 30.93it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 25.58it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 32.57it/s]
+100%|██████████| 13/13 [00:02<00:00,  5.54it/s]
+singular cell energy: inf | placeholder formula: NaCl
+normal cells: max |E(fallback) - E(clean batch)| = 2.35e-02 eV over 12 cells; all finite: True
+FALLBACK_TEST FAIL
+  0%|          | 0/12 [00:00<?, ?it/s]100%|██████████| 12/12 [00:00<00:00, 108.23it/s]
+baseline clean batch vs reversed order: max |dE| = 1.21e-02 eV/cell, 1.51e-03 eV/atom
+fallback vs clean batch per atom: 3.92e-03 eV/atom
+FALLBACK_EQUIV PASS

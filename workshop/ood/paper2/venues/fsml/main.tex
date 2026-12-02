@@ -1,0 +1,41 @@
+% FSML 2026 (IMS Workshop on Frontiers in Statistical Machine Learning), Workshop Track.
+% Extended abstract, 3-5 pages excluding references and appendices; double-blind; non-archival. The call names no
+% template, so we use the TMLR style, whose anonymous mode hides author names.
+\documentclass[10pt]{article}
+\usepackage{tmlr}
+\makeatletter\lhead{Under review at FSML 2026 (Workshop Track)}\makeatother
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,microtype}
+\usepackage{hyperref}
+\usepackage{url}
+\newif\ifvfsml \vfsmltrue
+\newif\ifvaes \newif\ifvgml \newif\ifvajcai
+\newcommand{\tablefont}{\footnotesize}
+\newcommand{\tabsep}{4pt}
+\newcommand{\figlocwidth}{\linewidth}
+\newcommand{\TabFloat}[3]{\begin{table}[t]\centering\caption{#2}\label{#1}#3\end{table}}
+\newcommand{\FigFloat}[3]{\begin{figure}[t]\centering#3\caption{#2}\label{#1}\end{figure}}
+\usepackage{placeins}
+\setlength{\textfloatsep}{12pt plus 2pt minus 4pt}\setlength{\floatsep}{10pt plus 2pt minus 2pt}\setlength{\abovecaptionskip}{6pt}
+\input{../../common/venue_common}
+\input{../../common/defs}
+\title{\TITLE}
+\author{\name Anonymous authors \\ \addr Paper under double-blind review}
+\begin{document}
+\maketitle
+\input{body}
+\BodyEnd
+\bibliography{../../common/refs}
+\bibliographystyle{tmlr}
+\appendix
+\input{../../common/app/testbed}
+\input{../../common/app/traj}
+\input{../../common/app/urule}
+\input{../../common/app/robust}
+\input{../../common/app/def}
+\input{../../common/app/decomp}
+\input{../../common/floats/decompfig}% main-text figure in other venues; moved here to fit five pages with the preregistered replication
+\input{../../common/app/holes}
+\input{../../common/app/cfrl}
+\input{../../common/app/dft}
+\end{document}

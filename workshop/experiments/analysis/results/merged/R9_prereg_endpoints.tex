@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrrr}\toprule
+endpoint & definition & n\_seeds & mean D [95\% CI] (pts) & negative & p (one-sided) \\\midrule
+primary & rule-free st, tau = 0, mean of the two judges' rows & 10 & +1.0 [-5.5, +9.5] & 6/10 & 0.500 \\
+S1 & W-only rule (st\_w) & 10 & +1.0 [-5.4, +9.5] & 6/10 & 0.461 \\
+S2 & full GGA+U rule (st\_strict, the paper's metric) & 10 & +0.6 [-5.6, +9.0] & 6/10 & 0.312 \\
+S3 tau=0.025 rule-free & true <= 0.025 eV/atom, rule-free & 10 & -18.8 [-27.1, -9.5] & 8/10 & 0.005 \\
+S3 tau=0.025 full rule & true <= 0.025 eV/atom, full rule & 10 & -19.5 [-27.6, -10.5] & 9/10 & 0.003 \\
+S3 tau=0.05 rule-free & true <= 0.05 eV/atom, rule-free & 10 & -25.7 [-34.8, -16.0] & 10/10 & 1e-3 \\
+S3 tau=0.05 full rule & true <= 0.05 eV/atom, full rule & 10 & -26.2 [-35.3, -16.8] & 10/10 & 1e-3 \\
+S4 both judges & rule-free, tau = 0, elite stable for both judges, mean over the 32 elites & 10 & +3.1 [-2.5, +11.1] & 6/10 & 0.541 \\
+S4 either judges & rule-free, tau = 0, elite stable for at least one judge, mean over the 32 elites & 10 & -1.1 [-8.8, +8.4] & 6/10 & 0.277 \\
+S5 chgnet\_proxy & per reward: d(chgnet\_proxy, s) alone & 10 & -2.7 [-7.2, +2.0] & 6/10 & 0.125 \\
+S5 mace\_ens & per reward: d(mace\_ens, s) alone & 10 & +7.5 [-4.5, +21.6] & 6/10 & 0.713 \\
+S5 mace\_ensmax & per reward: d(mace\_ensmax, s) alone & 10 & -1.9 [-8.4, +7.0] & 7/10 & 0.114 \\
+\bottomrule
+\end{tabular}

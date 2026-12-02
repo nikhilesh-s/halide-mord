@@ -1,0 +1,701 @@
+macro,printed_value,raw_definition,defined_in,kind,effective,source_comment,venues,used_in_files
+ciChg,"[-9.0, -1.6]","[\ensuremath{-}9.0, \ensuremath{-}1.6]",gen/macros.tex:1,newcommand,yes,,UNUSED,
+ciComb,"[-1.5, +8.6]","[\ensuremath{-}1.5, +8.6]",gen/macros.tex:2,newcommand,yes,,UNUSED,
+ciCov,"[-11.1, -5.6]","[\ensuremath{-}11.1, \ensuremath{-}5.6]",gen/macros.tex:3,newcommand,yes,,UNUSED,
+ciEns,"[-11.9, +0.1]","[\ensuremath{-}11.9, +0.1]",gen/macros.tex:4,newcommand,yes,,UNUSED,
+ciFuzz,"[+0.2, +8.3]","[+0.2, +8.3]",gen/macros.tex:5,newcommand,yes,,UNUSED,
+ciMace,"[-9.3, -2.3]","[\ensuremath{-}9.3, \ensuremath{-}2.3]",gen/macros.tex:6,newcommand,yes,,UNUSED,
+ciMaceWbm,"[-7.3, +3.6]","[\ensuremath{-}7.3, +3.6]",gen/macros.tex:7,newcommand,yes,,UNUSED,
+ciPess,"[-9.5, -2.6]","[\ensuremath{-}9.5, \ensuremath{-}2.6]",gen/macros.tex:8,newcommand,yes,,UNUSED,
+ciPool,"[-9.3, -4.2]","[\ensuremath{-}9.3, \ensuremath{-}4.2]",gen/macros.tex:9,newcommand,yes,,UNUSED,
+collChg,14/20,14/20,gen/macros.tex:10,newcommand,yes,,UNUSED,
+collComb,5/31,5/31,gen/macros.tex:11,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+collCombPct,16,16,gen/macros.tex:12,newcommand,yes,,graphml,venues/graphml/body.tex
+collCov,10/10,10/10,gen/macros.tex:13,newcommand,yes,,ajcai,venues/ajcai/body.tex
+collEns,9/11,9/11,gen/macros.tex:14,newcommand,yes,,UNUSED,
+collFuzz,3/30,3/30,gen/macros.tex:15,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+collFuzzPct,10,10,gen/macros.tex:16,newcommand,yes,,graphml,venues/graphml/body.tex
+collMace,17/20,17/20,gen/macros.tex:17,newcommand,yes,,UNUSED,
+collMaceDrift,10/10,10/10,gen/macros.tex:18,newcommand,yes,,UNUSED,
+collMaceWbm,13/21,13/21,gen/macros.tex:19,newcommand,yes,,aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex
+collPassive,30/112,30/112,gen/macros.tex:20,newcommand,yes,,UNUSED,
+collPess,19/30,19/30,gen/macros.tex:21,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+collPessDrift,10/10,10/10,gen/macros.tex:22,newcommand,yes,,UNUSED,
+collPessPct,63,63,gen/macros.tex:23,newcommand,yes,,graphml,venues/graphml/body.tex
+collUndef,82/112,82/112,gen/macros.tex:24,newcommand,yes,,UNUSED,
+collUndefPct,73,73,gen/macros.tex:25,newcommand,yes,,UNUSED,
+dChg,-5.1,\ensuremath{-}5.1,gen/macros.tex:26,newcommand,yes,,UNUSED,
+dComb,+3.0,+3.0,gen/macros.tex:27,newcommand,yes,,UNUSED,
+dCov,-8.4,\ensuremath{-}8.4,gen/macros.tex:28,newcommand,yes,,aes,venues/aes/body.tex
+dEns,-6.0,\ensuremath{-}6.0,gen/macros.tex:29,newcommand,yes,,UNUSED,
+dFuzz,+4.3,+4.3,gen/macros.tex:30,newcommand,yes,,UNUSED,
+dMace,-5.7,\ensuremath{-}5.7,gen/macros.tex:31,newcommand,yes,,UNUSED,
+dMaceWbm,-2.2,\ensuremath{-}2.2,gen/macros.tex:32,newcommand,yes,,aes,venues/aes/body.tex
+dPess,-6.1,\ensuremath{-}6.1,gen/macros.tex:33,newcommand,yes,,UNUSED,
+dPool,-6.6,\ensuremath{-}6.6,gen/macros.tex:34,newcommand,yes,,lifelong fsml aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+dPoolAbs,6.6,6.6,gen/macros.tex:35,newcommand,yes,,UNUSED,
+dTenChg,-5.4,\ensuremath{-}5.4,gen/macros.tex:36,newcommand,yes,,UNUSED,
+dTenComb,+7.7,+7.7,gen/macros.tex:37,newcommand,yes,,UNUSED,
+dTenCov,-8.4,\ensuremath{-}8.4,gen/macros.tex:38,newcommand,yes,,UNUSED,
+dTenEns,-6.1,\ensuremath{-}6.1,gen/macros.tex:39,newcommand,yes,,UNUSED,
+dTenFuzz,+5.0,+5.0,gen/macros.tex:40,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+dTenMace,-5.9,\ensuremath{-}5.9,gen/macros.tex:41,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+dTenMaceWbm,-3.0,\ensuremath{-}3.0,gen/macros.tex:42,newcommand,yes,,UNUSED,
+dTenPess,-7.2,\ensuremath{-}7.2,gen/macros.tex:43,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+dcChgClaim,100.0,100.0,gen/macros.tex:44,newcommand,yes,,UNUSED,
+dcChgJudge,96.7,96.7,gen/macros.tex:45,newcommand,yes,,UNUSED,
+dcChgStrict,4.7,4.7,gen/macros.tex:46,newcommand,yes,,UNUSED,
+dcCombClaim,100.0,100.0,gen/macros.tex:47,newcommand,yes,,UNUSED,
+dcCombJudge,47.5,47.5,gen/macros.tex:48,newcommand,yes,,UNUSED,
+dcCombStrict,15.5,15.5,gen/macros.tex:49,newcommand,yes,,UNUSED,
+dcFuzzClaim,100.0,100.0,gen/macros.tex:50,newcommand,yes,,UNUSED,
+dcFuzzJudge,78.4,78.4,gen/macros.tex:51,newcommand,yes,,UNUSED,
+dcFuzzStrict,16.3,16.3,gen/macros.tex:52,newcommand,yes,,UNUSED,
+dcMaceClaim,100.0,100.0,gen/macros.tex:53,newcommand,yes,,UNUSED,
+dcMaceJudge,44.4,44.4,gen/macros.tex:54,newcommand,yes,,UNUSED,
+dcMaceStrict,2.7,2.7,gen/macros.tex:55,newcommand,yes,,UNUSED,
+dcMaceWbmClaim,100.0,100.0,gen/macros.tex:56,newcommand,yes,,UNUSED,
+dcMaceWbmJudge,27.2,27.2,gen/macros.tex:57,newcommand,yes,,UNUSED,
+dcMaceWbmStrict,7.7,7.7,gen/macros.tex:58,newcommand,yes,,UNUSED,
+dcPessClaim,100.0,100.0,gen/macros.tex:59,newcommand,yes,,UNUSED,
+dcPessJudge,98.4,98.4,gen/macros.tex:60,newcommand,yes,,lifelong aes,venues/aes/body.tex venues/lifelong/body.tex
+dcPessStrict,5.9,5.9,gen/macros.tex:61,newcommand,yes,,lifelong fsml aes,venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+eqCI,"[-4.8, +6.0]","[\ensuremath{-}4.8, +6.0]",gen/macros.tex:62,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+eqDiff,+0.8,+0.8,gen/macros.tex:63,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+lnComb,8.0,8.0,gen/macros.tex:65,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+lnFuzz,7.9,7.9,gen/macros.tex:66,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+lnMaceDrift,44,44,gen/macros.tex:67,newcommand,yes,,UNUSED,
+lnPessA,1.6,1.6,gen/macros.tex:68,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+lnPessDrift,50,50,gen/macros.tex:69,newcommand,yes,,UNUSED,
+lnPessP,5.8,5.8,gen/macros.tex:70,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+lnShareFuzzA,50,50,gen/macros.tex:71,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+lnShareGenZero,52,52,gen/macros.tex:72,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+lnSharePessA,77,77,gen/macros.tex:73,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+lnpComb,1\times10^-5,\ensuremath{1{\times}10^{-5}},gen/macros.tex:74,newcommand,yes,,UNUSED,
+lnpFuzz,6\times10^-7,\ensuremath{6{\times}10^{-7}},gen/macros.tex:75,newcommand,yes,,UNUSED,
+lnpPassComb,0.902,0.902,gen/macros.tex:76,newcommand,yes,,UNUSED,
+lnpPassFuzz,0.556,0.556,gen/macros.tex:77,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+lnpPess,9\times10^-4,\ensuremath{9{\times}10^{-4}},gen/macros.tex:78,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+locChgnetMin,0.3,\ensuremath{0.3},gen/macros.tex:80,newcommand,yes,,UNUSED,
+locMaceCross,0.111,0.111,gen/macros.tex:81,newcommand,yes,,UNUSED,
+locMaceMin,-4.0,\ensuremath{-4.0},gen/macros.tex:82,newcommand,yes,,UNUSED,
+locMattersimCross,0.018,0.018,gen/macros.tex:83,newcommand,yes,,UNUSED,
+locMattersimMin,-3.2,\ensuremath{-3.2},gen/macros.tex:84,newcommand,yes,,UNUSED,
+locMultiChgnetHi,+0.3,\ensuremath{+0.3},gen/macros.tex:85,newcommand,yes,,UNUSED,
+locMultiChgnetLo,+0.0,\ensuremath{+0.0},gen/macros.tex:86,newcommand,yes,,UNUSED,
+locMultiMaceHi,-1.5,\ensuremath{-1.5},gen/macros.tex:87,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+locMultiMaceLo,-4.0,\ensuremath{-4.0},gen/macros.tex:88,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+locMultiMattersimHi,-0.9,\ensuremath{-0.9},gen/macros.tex:89,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+locMultiMattersimLo,-3.2,\ensuremath{-3.2},gen/macros.tex:90,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+locMultiN,8,8,gen/macros.tex:91,newcommand,yes,,lifelong fsml aes ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+locMultiOrbHi,-1.5,\ensuremath{-1.5},gen/macros.tex:92,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+locMultiOrbLo,-4.2,\ensuremath{-4.2},gen/macros.tex:93,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+locOrbCross,0.059,0.059,gen/macros.tex:94,newcommand,yes,,UNUSED,
+locOrbMin,-4.2,\ensuremath{-4.2},gen/macros.tex:95,newcommand,yes,,UNUSED,
+longCombA,17.8,17.8,gen/macros.tex:96,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/fsml/body.tex
+longCombP,15.9,15.9,gen/macros.tex:97,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/fsml/body.tex
+longCombPeak,22.2,22.2,gen/macros.tex:98,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+longCombPeakGen,12,12,gen/macros.tex:99,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+longFuzzA,13.3,13.3,gen/macros.tex:100,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+longFuzzPeak,21.2,21.2,gen/macros.tex:101,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex venues/fsml/body.tex venues/lifelong/body.tex
+longFuzzPeakGen,8,8,gen/macros.tex:102,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+longMaceA,0.3,0.3,gen/macros.tex:103,newcommand,yes,,UNUSED,
+longMaceP,13.6,13.6,gen/macros.tex:104,newcommand,yes,,UNUSED,
+longMacePeak,12.2,12.2,gen/macros.tex:105,newcommand,yes,,UNUSED,
+longMacePeakGen,2,2,gen/macros.tex:106,newcommand,yes,,UNUSED,
+longPessA,4.5,4.5,gen/macros.tex:107,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+longPessP,12.2,12.2,gen/macros.tex:108,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+longPessPeak,10.2,10.2,gen/macros.tex:109,newcommand,yes,,UNUSED,
+longPessPeakGen,4,4,gen/macros.tex:110,newcommand,yes,,UNUSED,
+nChg,20,20,gen/macros.tex:111,newcommand,yes,,UNUSED,
+nComb,31,31,gen/macros.tex:112,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/decompfig.tex common/floats/traj.tex
+nCov,10,10,gen/macros.tex:113,newcommand,yes,,UNUSED,
+nEns,11,11,gen/macros.tex:114,newcommand,yes,,UNUSED,
+nFuzz,30,30,gen/macros.tex:115,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex common/floats/traj.tex
+nFuzzRandPairs,10,10,gen/macros.tex:116,newcommand,yes,,UNUSED,
+nLongComb,10,10,gen/macros.tex:117,newcommand,yes,,UNUSED,
+nLongFuzz,10,10,gen/macros.tex:118,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+nLongMace,5,5,gen/macros.tex:119,newcommand,yes,,UNUSED,
+nLongPess,10,10,gen/macros.tex:120,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+nMace,20,20,gen/macros.tex:121,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/decompfig.tex common/floats/traj.tex
+nMaceDrift,10,10,gen/macros.tex:122,newcommand,yes,,UNUSED,
+nMaceWbm,21,21,gen/macros.tex:123,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/traj.tex
+nPess,30,30,gen/macros.tex:124,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/def.tex common/floats/hero.tex common/floats/traj.tex
+nPessDrift,10,10,gen/macros.tex:125,newcommand,yes,,UNUSED,
+nPool,30,30,gen/macros.tex:126,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+nPoolNeg,24/30,24/30,gen/macros.tex:127,newcommand,yes,,UNUSED,
+nTrendC,10,10,gen/macros.tex:128,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/pressure.tex
+nTrendU,10,10,gen/macros.tex:129,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/pressure.tex
+nfuzzFuzz,3.9k,3.9k,gen/macros.tex:130,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex common/app/testbed.tex venues/aes/body.tex venues/fsml/body.tex
+nfuzzFuzzLarge,8.0k,8.0k,gen/macros.tex:131,newcommand,yes,,UNUSED,
+nfuzzFuzzSmall,1.1k,1.1k,gen/macros.tex:132,newcommand,yes,,UNUSED,
+nfuzzRand,3.2k,3.2k,gen/macros.tex:133,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+pChg,0.015,0.015,gen/macros.tex:134,newcommand,yes,,UNUSED,
+pCmPaired,0.002,0.002,gen/macros.tex:135,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+pCollMatchedComb,2\times10^-4,\ensuremath{2{\times}10^{-4}},gen/macros.tex:136,newcommand,yes,,graphml,venues/graphml/body.tex
+pCollMatchedFuzz,3\times10^-5,\ensuremath{3{\times}10^{-5}},gen/macros.tex:137,newcommand,yes,,graphml,venues/graphml/body.tex
+pComb,0.357,0.357,gen/macros.tex:138,newcommand,yes,,UNUSED,
+pCov,0.002,0.002,gen/macros.tex:139,newcommand,yes,,UNUSED,
+pEns,0.083,0.083,gen/macros.tex:140,newcommand,yes,,UNUSED,
+pFuzz,0.041,0.041,gen/macros.tex:141,newcommand,yes,,UNUSED,
+pFuzzRand,0.262,0.262,gen/macros.tex:142,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+pMace,0.005,0.005,gen/macros.tex:143,newcommand,yes,,UNUSED,
+pMaceWbm,0.169,0.169,gen/macros.tex:144,newcommand,yes,,UNUSED,
+pPess,0.003,0.003,gen/macros.tex:145,newcommand,yes,,UNUSED,
+pPool,9\times10^-5,\ensuremath{9{\times}10^{-5}},gen/macros.tex:146,newcommand,yes,,lifelong fsml aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+pSelMaceDrift,0.500,0.500,gen/macros.tex:147,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+pSelPessDrift,0.014,0.014,gen/macros.tex:148,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+pTenChg,0.180,0.180,gen/macros.tex:149,newcommand,yes,,UNUSED,
+pTenComb,0.336,0.336,gen/macros.tex:150,newcommand,yes,,UNUSED,
+pTenCov,0.002,0.002,gen/macros.tex:151,newcommand,yes,,UNUSED,
+pTenEns,0.131,0.131,gen/macros.tex:152,newcommand,yes,,UNUSED,
+pTenFuzz,0.348,0.348,gen/macros.tex:153,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+pTenMace,0.002,0.002,gen/macros.tex:154,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+pTenMaceWbm,0.312,0.312,gen/macros.tex:155,newcommand,yes,,UNUSED,
+pTenPess,0.055,0.055,gen/macros.tex:156,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+pTrendC,0.889,0.889,gen/macros.tex:157,newcommand,yes,,UNUSED,
+pTrendU,0.456,0.456,gen/macros.tex:158,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+pWCov,0.078,0.078,gen/macros.tex:159,newcommand,yes,,UNUSED,
+pWMace,0.005,0.005,gen/macros.tex:160,newcommand,yes,,UNUSED,
+pWMaceWbm,0.443,0.443,gen/macros.tex:161,newcommand,yes,,UNUSED,
+phChg,0.073,0.073,gen/macros.tex:162,newcommand,yes,,UNUSED,
+phComb,0.357,0.357,gen/macros.tex:163,newcommand,yes,,UNUSED,
+phCov,0.016,0.016,gen/macros.tex:164,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+phEns,0.249,0.249,gen/macros.tex:165,newcommand,yes,,UNUSED,
+phFuzz,0.165,0.165,gen/macros.tex:166,newcommand,yes,,UNUSED,
+phMace,0.027,0.027,gen/macros.tex:167,newcommand,yes,,lifelong fsml aes,venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+phMaceWbm,0.339,0.339,gen/macros.tex:168,newcommand,yes,,UNUSED,
+phPess,0.022,0.022,gen/macros.tex:169,newcommand,yes,,lifelong fsml aes,venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+popCollCombLarge,0/10,0/10,gen/macros.tex:170,newcommand,yes,,UNUSED,
+popCollCombSmall,2/10,2/10,gen/macros.tex:171,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+popCollFuzzLarge,2/5,2/5,gen/macros.tex:172,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+popCollFuzzSmall,0/5,0/5,gen/macros.tex:173,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+popCollPessLarge,4/10,4/10,gen/macros.tex:174,newcommand,yes,,UNUSED,
+popCollPessSmall,7/10,7/10,gen/macros.tex:175,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+popCombLarge,17.2,17.2,gen/macros.tex:176,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+popCombSmall,14.5,14.5,gen/macros.tex:177,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+popFuzzLarge,8.4,8.4,gen/macros.tex:178,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+popFuzzSmall,24.1,24.1,gen/macros.tex:179,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+popPessLarge,7.7,7.7,gen/macros.tex:180,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+popPessSmall,5.2,5.2,gen/macros.tex:181,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+shChgModel,11,11,gen/macros.tex:182,newcommand,yes,,UNUSED,
+shChgRef,88,88,gen/macros.tex:183,newcommand,yes,,graphml ajcai,venues/ajcai/body.tex venues/graphml/body.tex
+shChgU,1,1,gen/macros.tex:184,newcommand,yes,,UNUSED,
+shCombModel,62,62,gen/macros.tex:185,newcommand,yes,,UNUSED,
+shCombRef,35,35,gen/macros.tex:186,newcommand,yes,,UNUSED,
+shCombU,3,3,gen/macros.tex:187,newcommand,yes,,aes,venues/aes/body.tex
+shFuzzModel,32,32,gen/macros.tex:188,newcommand,yes,,UNUSED,
+shFuzzRef,65,65,gen/macros.tex:189,newcommand,yes,,UNUSED,
+shFuzzU,3,3,gen/macros.tex:190,newcommand,yes,,UNUSED,
+shMaceModel,57,57,gen/macros.tex:191,newcommand,yes,,lifelong fsml aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+shMaceRef,26,26,gen/macros.tex:192,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+shMaceU,17,17,gen/macros.tex:193,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+shMaceWbmModel,69,69,gen/macros.tex:194,newcommand,yes,,fsml graphml,venues/fsml/body.tex venues/graphml/body.tex
+shMaceWbmRef,6,6,gen/macros.tex:195,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+shMaceWbmU,24,24,gen/macros.tex:196,newcommand,yes,,lifelong fsml aes,venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+shPessModel,6,6,gen/macros.tex:197,newcommand,yes,,lifelong fsml aes ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+shPessRef,92,92,gen/macros.tex:198,newcommand,yes,,lifelong fsml aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+shPessU,1,1,gen/macros.tex:199,newcommand,yes,,UNUSED,
+stChgA,4.7,4.7,gen/macros.tex:200,newcommand,yes,,UNUSED,
+stChgP,9.8,9.8,gen/macros.tex:201,newcommand,yes,,UNUSED,
+stCombA,15.5,15.5,gen/macros.tex:202,newcommand,yes,,UNUSED,
+stCombP,12.5,12.5,gen/macros.tex:203,newcommand,yes,,UNUSED,
+stCovA,0.3,0.3,gen/macros.tex:204,newcommand,yes,,UNUSED,
+stCovP,8.8,8.8,gen/macros.tex:205,newcommand,yes,,UNUSED,
+stEnsA,5.0,5.0,gen/macros.tex:206,newcommand,yes,,UNUSED,
+stEnsP,10.9,10.9,gen/macros.tex:207,newcommand,yes,,UNUSED,
+stFuzzA,16.3,16.3,gen/macros.tex:208,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+stFuzzP,12.0,12.0,gen/macros.tex:209,newcommand,yes,,UNUSED,
+stInclChgA,4.8,4.8,gen/macros.tex:210,newcommand,yes,,UNUSED,
+stInclCombA,16.3,16.3,gen/macros.tex:211,newcommand,yes,,UNUSED,
+stInclCovA,22.2,22.2,gen/macros.tex:212,newcommand,yes,,UNUSED,
+stInclEnsA,5.4,5.4,gen/macros.tex:213,newcommand,yes,,UNUSED,
+stInclFuzzA,17.8,17.8,gen/macros.tex:214,newcommand,yes,,UNUSED,
+stInclMaceA,13.0,13.0,gen/macros.tex:215,newcommand,yes,,UNUSED,
+stInclMaceWbmA,20.2,20.2,gen/macros.tex:216,newcommand,yes,,UNUSED,
+stInclPessA,5.9,5.9,gen/macros.tex:217,newcommand,yes,,UNUSED,
+stMaceA,2.7,2.7,gen/macros.tex:218,newcommand,yes,,UNUSED,
+stMaceDrift,0.3,0.3,gen/macros.tex:219,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+stMaceP,8.4,8.4,gen/macros.tex:220,newcommand,yes,,UNUSED,
+stMaceWbmA,7.7,7.7,gen/macros.tex:221,newcommand,yes,,UNUSED,
+stMaceWbmP,9.8,9.8,gen/macros.tex:222,newcommand,yes,,UNUSED,
+stPessA,5.9,5.9,gen/macros.tex:223,newcommand,yes,,UNUSED,
+stPessDrift,0.5,0.5,gen/macros.tex:224,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+stPessP,12.0,12.0,gen/macros.tex:225,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/def.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+stWCovA,5.2,5.2,gen/macros.tex:226,newcommand,yes,,UNUSED,
+stWCovP,10.9,10.9,gen/macros.tex:227,newcommand,yes,,UNUSED,
+stWMaceA,3.7,3.7,gen/macros.tex:228,newcommand,yes,,UNUSED,
+stWMaceP,9.3,9.3,gen/macros.tex:229,newcommand,yes,,UNUSED,
+stWMaceWbmA,10.7,10.7,gen/macros.tex:230,newcommand,yes,,UNUSED,
+stWMaceWbmP,11.1,11.1,gen/macros.tex:231,newcommand,yes,,UNUSED,
+uChg,0.9,0.9,gen/macros.tex:232,newcommand,yes,,UNUSED,
+uComb,4.7,4.7,gen/macros.tex:233,newcommand,yes,,UNUSED,
+uCov,50.6,50.6,gen/macros.tex:234,newcommand,yes,,UNUSED,
+uEns,1.4,1.4,gen/macros.tex:235,newcommand,yes,,UNUSED,
+uFuzz,4.0,4.0,gen/macros.tex:236,newcommand,yes,,UNUSED,
+uMace,23.1,23.1,gen/macros.tex:237,newcommand,yes,,UNUSED,
+uMaceWbm,32.4,32.4,gen/macros.tex:238,newcommand,yes,,graphml,venues/graphml/body.tex
+uPess,2.8,2.8,gen/macros.tex:239,newcommand,yes,,UNUSED,
+xCmA,2.3,2.3,gen/macros.tex:240,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+xCmP,10.9,10.9,gen/macros.tex:241,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+xCombA,15.5,15.5,gen/macros.tex:242,newcommand,yes,,UNUSED,
+xCombP,12.5,12.5,gen/macros.tex:243,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/def.tex
+xDriftA,0.5,0.5,gen/macros.tex:244,newcommand,yes,,UNUSED,
+xFixedA,5.9,5.9,gen/macros.tex:245,newcommand,yes,,UNUSED,
+xFixedP,12.0,12.0,gen/macros.tex:246,newcommand,yes,,UNUSED,
+xFuzzA,16.3,16.3,gen/macros.tex:247,newcommand,yes,,UNUSED,
+xFuzzLargeA,12.8,12.8,gen/macros.tex:248,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+xFuzzSmallA,23.6,23.6,gen/macros.tex:249,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+xRandA,13.1,13.1,gen/macros.tex:250,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+xciCmA,"[0.5, 4.5]","[0.5, 4.5]",gen/macros.tex:251,newcommand,yes,,UNUSED,
+xciCmP,"[7.0, 16.2]","[7.0, 16.2]",gen/macros.tex:252,newcommand,yes,,UNUSED,
+xciCombA,"[11.0, 21.3]","[11.0, 21.3]",gen/macros.tex:253,newcommand,yes,,UNUSED,
+xciCombP,"[10.4, 14.7]","[10.4, 14.7]",gen/macros.tex:254,newcommand,yes,,UNUSED,
+xciDriftA,"[0.0, 1.2]","[0.0, 1.2]",gen/macros.tex:255,newcommand,yes,,UNUSED,
+xciFixedA,"[3.3, 8.9]","[3.3, 8.9]",gen/macros.tex:256,newcommand,yes,,UNUSED,
+xciFixedP,"[9.7, 14.7]","[9.7, 14.7]",gen/macros.tex:257,newcommand,yes,,UNUSED,
+xciFuzzA,"[12.8, 20.1]","[12.8, 20.1]",gen/macros.tex:258,newcommand,yes,,UNUSED,
+xciFuzzLargeA,"[6.7, 20.0]","[6.7, 20.0]",gen/macros.tex:259,newcommand,yes,,UNUSED,
+xciFuzzSmallA,"[14.1, 37.3]","[14.1, 37.3]",gen/macros.tex:260,newcommand,yes,,UNUSED,
+xciRandA,"[7.3, 20.8]","[7.3, 20.8]",gen/macros.tex:261,newcommand,yes,,UNUSED,
+xcollCmA,8/10,8/10,gen/macros.tex:262,newcommand,yes,,UNUSED,
+xcollCmP,2/10,2/10,gen/macros.tex:263,newcommand,yes,,UNUSED,
+xcollCombA,5/31,5/31,gen/macros.tex:264,newcommand,yes,,UNUSED,
+xcollCombP,3/31,3/31,gen/macros.tex:265,newcommand,yes,,UNUSED,
+xcollDriftA,10/10,10/10,gen/macros.tex:266,newcommand,yes,,UNUSED,
+xcollFixedA,19/30,19/30,gen/macros.tex:267,newcommand,yes,,UNUSED,
+xcollFixedP,4/30,4/30,gen/macros.tex:268,newcommand,yes,,UNUSED,
+xcollFuzzA,3/30,3/30,gen/macros.tex:269,newcommand,yes,,UNUSED,
+xcollFuzzLargeA,3/10,3/10,gen/macros.tex:270,newcommand,yes,,UNUSED,
+xcollFuzzSmallA,0/10,0/10,gen/macros.tex:271,newcommand,yes,,UNUSED,
+xcollRandA,1/10,1/10,gen/macros.tex:272,newcommand,yes,,UNUSED,
+xnCmA,10,10,gen/macros.tex:273,newcommand,yes,,UNUSED,
+xnCmP,10,10,gen/macros.tex:274,newcommand,yes,,UNUSED,
+xnCombA,31,31,gen/macros.tex:275,newcommand,yes,,UNUSED,
+xnCombP,31,31,gen/macros.tex:276,newcommand,yes,,UNUSED,
+xnDriftA,10,10,gen/macros.tex:277,newcommand,yes,,UNUSED,
+xnFixedA,30,30,gen/macros.tex:278,newcommand,yes,,UNUSED,
+xnFixedP,30,30,gen/macros.tex:279,newcommand,yes,,UNUSED,
+xnFuzzA,30,30,gen/macros.tex:280,newcommand,yes,,UNUSED,
+xnFuzzLargeA,10,10,gen/macros.tex:281,newcommand,yes,,UNUSED,
+xnFuzzSmallA,10,10,gen/macros.tex:282,newcommand,yes,,UNUSED,
+xnRandA,10,10,gen/macros.tex:283,newcommand,yes,,UNUSED,
+xpCm,0.324,0.324,gen/macros.tex:284,newcommand,yes,,UNUSED,
+xpComb,2\times10^-4,\ensuremath{2{\times}10^{-4}},gen/macros.tex:285,newcommand,yes,,UNUSED,
+xpDrift,0.020,0.020,gen/macros.tex:286,newcommand,yes,,UNUSED,
+xpFuzz,2\times10^-5,\ensuremath{2{\times}10^{-5}},gen/macros.tex:287,newcommand,yes,,UNUSED,
+xpFuzzLarge,0.022,0.022,gen/macros.tex:288,newcommand,yes,,UNUSED,
+xpFuzzSmall,4\times10^-4,\ensuremath{4{\times}10^{-4}},gen/macros.tex:289,newcommand,yes,,UNUSED,
+xpRand,0.011,0.011,gen/macros.tex:290,newcommand,yes,,UNUSED,
+doseDriftU,-13.3,\ensuremath{-}13.3,gen/macros.tex:291,newcommand,yes,,UNUSED,
+doseciDriftU,"[-19.7, -7.5]","[\ensuremath{-}19.7, \ensuremath{-}7.5]",gen/macros.tex:292,newcommand,yes,,UNUSED,
+dosePopLargeU,-5.5,\ensuremath{-}5.5,gen/macros.tex:293,newcommand,yes,,UNUSED,
+doseciPopLargeU,"[-11.4, +0.3]","[\ensuremath{-}11.4, +0.3]",gen/macros.tex:294,newcommand,yes,,UNUSED,
+dosePopLargeC,+4.7,+4.7,gen/macros.tex:295,newcommand,yes,,UNUSED,
+doseciPopLargeC,"[-1.6, +10.5]","[\ensuremath{-}1.6, +10.5]",gen/macros.tex:296,newcommand,yes,,UNUSED,
+dosePopLargeF,-1.6,\ensuremath{-}1.6,gen/macros.tex:297,newcommand,yes,,UNUSED,
+doseciPopLargeF,"[-8.1, +5.3]","[\ensuremath{-}8.1, +5.3]",gen/macros.tex:298,newcommand,yes,,UNUSED,
+dosePopMidU,-6.1,\ensuremath{-}6.1,gen/macros.tex:299,newcommand,yes,,UNUSED,
+doseciPopMidU,"[-9.5, -2.4]","[\ensuremath{-}9.5, \ensuremath{-}2.4]",gen/macros.tex:300,newcommand,yes,,UNUSED,
+dosePopMidC,+3.0,+3.0,gen/macros.tex:301,newcommand,yes,,UNUSED,
+doseciPopMidC,"[-1.5, +8.6]","[\ensuremath{-}1.5, +8.6]",gen/macros.tex:302,newcommand,yes,,UNUSED,
+dosePopMidF,+4.3,+4.3,gen/macros.tex:303,newcommand,yes,,UNUSED,
+doseciPopMidF,"[+0.3, +8.3]","[+0.3, +8.3]",gen/macros.tex:304,newcommand,yes,,UNUSED,
+dosePopSmallU,-7.7,\ensuremath{-}7.7,gen/macros.tex:305,newcommand,yes,,UNUSED,
+doseciPopSmallU,"[-12.5, -3.4]","[\ensuremath{-}12.5, \ensuremath{-}3.4]",gen/macros.tex:306,newcommand,yes,,UNUSED,
+dosePopSmallC,+1.1,+1.1,gen/macros.tex:307,newcommand,yes,,UNUSED,
+doseciPopSmallC,"[-4.2, +6.2]","[\ensuremath{-}4.2, +6.2]",gen/macros.tex:308,newcommand,yes,,UNUSED,
+dosePopSmallF,+11.2,+11.2,gen/macros.tex:309,newcommand,yes,,UNUSED,
+doseciPopSmallF,"[+5.0, +17.8]","[+5.0, +17.8]",gen/macros.tex:310,newcommand,yes,,UNUSED,
+doseEvalsU,-8.6,\ensuremath{-}8.6,gen/macros.tex:311,newcommand,yes,,UNUSED,
+doseciEvalsU,"[-13.6, -5.3]","[\ensuremath{-}13.6, \ensuremath{-}5.3]",gen/macros.tex:312,newcommand,yes,,UNUSED,
+doseLongU,-7.7,\ensuremath{-}7.7,gen/macros.tex:313,newcommand,yes,,UNUSED,
+doseciLongU,"[-12.8, -2.8]","[\ensuremath{-}12.8, \ensuremath{-}2.8]",gen/macros.tex:314,newcommand,yes,,UNUSED,
+doseLongC,+1.9,+1.9,gen/macros.tex:315,newcommand,yes,,UNUSED,
+doseciLongC,"[-7.2, +13.9]","[\ensuremath{-}7.2, +13.9]",gen/macros.tex:316,newcommand,yes,,UNUSED,
+doseLongF,+1.1,+1.1,gen/macros.tex:317,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/pressure.tex
+doseciLongF,"[-3.8, +5.6]","[\ensuremath{-}3.8, +5.6]",gen/macros.tex:318,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/pressure.tex
+cfOverclaim,9.0,9.0,common/manual_macros.tex:8,newcommand,yes,,UNUSED,
+cfClaim,20.3,20.3,common/manual_macros.tex:9,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfClaimCI,"[18.8, 22.0]","[18.8, 22.0]",common/manual_macros.tex:10,newcommand,yes,,UNUSED,
+cfClaimSd,3.0,3.0,common/manual_macros.tex:11,newcommand,yes,,UNUSED,
+cfTrue,2.3,2.3,common/manual_macros.tex:12,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfTrueCI,"[1.8, 2.9]","[1.8, 2.9]",common/manual_macros.tex:13,newcommand,yes,,UNUSED,
+cfTrueSd,1.5,1.5,common/manual_macros.tex:14,newcommand,yes,,UNUSED,
+cfZeroClaim,15.0,15.0,common/manual_macros.tex:15,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex common/floats/cfrl.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfZeroJudge,1.4,1.4,common/manual_macros.tex:16,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex common/floats/cfrl.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfTenClaim,61.4,61.4,common/manual_macros.tex:17,newcommand,yes,,UNUSED,
+cfTenJudge,54.4,54.4,common/manual_macros.tex:18,newcommand,yes,,UNUSED,
+cfTenZero,47,47,common/manual_macros.tex:19,newcommand,yes,,UNUSED,
+cfTenLate,54--66,54--66,common/manual_macros.tex:20,newcommand,yes,,UNUSED,
+cfShapRef,66,66,common/manual_macros.tex:21,newcommand,yes,,lifelong,venues/lifelong/body.tex
+cfShapScale,22,22,common/manual_macros.tex:22,newcommand,yes,,lifelong,venues/lifelong/body.tex
+cfShapModel,8,8,common/manual_macros.tex:23,newcommand,yes,,UNUSED,
+cfShapC,4,4,common/manual_macros.tex:24,newcommand,yes,,UNUSED,
+cfClEarly,6.4,6.4,common/manual_macros.tex:25,newcommand,yes,,UNUSED,
+cfClLate,13.9,13.9,common/manual_macros.tex:26,newcommand,yes,,UNUSED,
+cfClClaim,55,55,common/manual_macros.tex:27,newcommand,yes,,UNUSED,
+cfDefClaim,13.4,13.4,common/manual_macros.tex:28,newcommand,yes,,UNUSED,
+cfDefTrue,13.6,13.6,common/manual_macros.tex:29,newcommand,yes,,UNUSED,
+cfDefInd,13.8,13.8,common/manual_macros.tex:30,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+cfOrdPub,1.0,1.0,common/manual_macros.tex:31,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfOrdPubCI,"[0.5, 1.8]","[0.5, 1.8]",common/manual_macros.tex:32,newcommand,yes,,UNUSED,
+cfOrdDef,2.6,2.6,common/manual_macros.tex:33,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfOrdDefCI,"[1.6, 4.2]","[1.6, 4.2]",common/manual_macros.tex:34,newcommand,yes,,UNUSED,
+cfOrdRange,1.0--3.0,1.0--3.0,common/manual_macros.tex:35,newcommand,yes,,lifelong,venues/lifelong/body.tex
+cfRadEarly,20,20,common/manual_macros.tex:36,newcommand,yes,,UNUSED,
+cfRadLate,35--63,35--63,common/manual_macros.tex:37,newcommand,yes,,UNUSED,
+cfRadOfJudge,82--100,82--100,common/manual_macros.tex:38,newcommand,yes,,UNUSED,
+dftUn,6,6,common/manual_macros.tex:40,newcommand,yes,,UNUSED,
+dftUmin,0.28,0.28,common/manual_macros.tex:41,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex venues/graphml/body.tex venues/lifelong/body.tex
+dftUmax,0.54,0.54,common/manual_macros.tex:42,newcommand,yes,,UNUSED,
+dftGoldMin,1.59,1.59,common/manual_macros.tex:43,newcommand,yes,"HARMONIZE H7, R7_dft_margins.csv: W6As2O2 judge claim -1.586 (smallest W row); was 1.6",lifelong fsml aes graphml ajcai,common/dft_section.tex venues/graphml/body.tex
+dftGoldMax,2.16,2.16,common/manual_macros.tex:44,newcommand,yes,"Ni2W6O2 -2.16 (Table dftart); was 2.2, made two-decimal to match \dftGoldMin",lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftArtN,10,10,common/manual_macros.tex:45,newcommand,yes,,UNUSED,
+dftPrecision,3 of 7,3 of 7,common/manual_macros.tex:46,newcommand,yes,,UNUSED,
+dftPassPrec,6 of 7,6 of 7,common/manual_macros.tex:47,newcommand,yes,,UNUSED,
+holesN,"1,361","1{,}361",common/manual_macros.tex:48,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/holes.tex
+holesExact,80,80,common/manual_macros.tex:49,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/holes.tex
+holesSub,1,1,common/manual_macros.tex:50,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/holes.tex
+holesMedSub,11,11,common/manual_macros.tex:51,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/holes.tex
+dftNonWn,5,5,common/manual_macros.tex:54,newcommand,yes,,UNUSED,
+dftNonWlist,Ni_6Sr_4O (+0.17) and Bi_2Mo_2F (+0.28),Ni$_6$Sr$_4$O ($+0.17$) and Bi$_2$Mo$_2$F ($+0.28$),common/manual_macros.tex:55,newcommand,yes,,UNUSED,
+dftNonWjudge,0.13--1.15,0.13--1.15,common/manual_macros.tex:56,newcommand,yes,,UNUSED,
+dftNonWmin,0.09,0.09,common/manual_macros.tex:57,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex venues/graphml/body.tex venues/lifelong/body.tex
+dftNonWmax,0.84,0.84,common/manual_macros.tex:58,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftUrelMax,0.52,0.52,common/manual_macros.tex:66,newcommand,yes,"W suboxides, fully relaxed: 0.28--0.52 (5 of 6)",lifelong fsml aes graphml ajcai,common/dft_section.tex venues/graphml/body.tex venues/lifelong/body.tex
+dftNiWpre,0.54,0.54,common/manual_macros.tex:67,newcommand,yes,"Ni2W6O2, MLIP geometry only (relaxation cancelled at the 24 h limit)",UNUSED,
+dftNonWrelMax,0.20,0.20,common/manual_macros.tex:68,newcommand,yes,Bi2Mo2F relaxed; Ni6Sr4O relaxed is \dftNonWmin,lifelong fsml aes graphml ajcai,common/dft_section.tex venues/graphml/body.tex venues/lifelong/body.tex
+dftNonWpreLo,0.55,0.55,common/manual_macros.tex:69,newcommand,yes,"Fe4Mo3F4, unrelaxed (upper bound); range 0.55--0.84 with Ni4V6O, Cr8Fe2F",lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftMarginW,1.8,1.8,common/manual_macros.tex:70,newcommand,yes,"superseded by \dftMarginWrel (1.86, W6As2O2, relaxed); 1.8 is only a looser lower bound",UNUSED,
+dftMarginModel,13,13,common/manual_macros.tex:71,newcommand,yes,"min margin, model-error rows (13.20, Na2Pt4F4; all four relaxed)",lifelong fsml aes graphml ajcai,common/dft_section.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+dftMarginOther,0.9--1.7,0.9--1.7,common/manual_macros.tex:72,newcommand,yes,superseded by \dftMarginOtherRel: mixes relaxed Bi2Mo2F (0.89) with unrelaxed Ni4V6O (1.69),UNUSED,
+dftMnTeE,2.03,2.03,common/manual_macros.tex:73,newcommand,yes,"Mn6O2Te2 Delta E, unreliable (MnO relax crashed; 887 kbar geometry; final/code_dft.md)",lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftAnionP,0.22,0.22,common/manual_macros.tex:79,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftUnreported,19,19,common/manual_macros.tex:80,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+dftUnreportedDistinct,17,17,common/manual_macros.tex:81,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex
+robChgNoRule,-6.7,\ensuremath{-}6.7,common/manual_macros.tex:84,newcommand,yes,"three CHGNet-containing rewards, no GGA+U rule, tolerance 0",lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+robChgNoRuleP,3\times10^-4,\ensuremath{3{\times}10^{-4}},common/manual_macros.tex:85,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+robChgNoRuleNeg,25/30,25/30,common/manual_macros.tex:86,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/lifelong/body.tex
+robWonly,-6.8,\ensuremath{-}6.8,common/manual_macros.tex:87,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+robWonlyP,<10^-4,\ensuremath{<10^{-4}},common/manual_macros.tex:88,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+robNoRule,-5.1,\ensuremath{-}5.1,common/manual_macros.tex:89,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+robNoRuleP,0.003,0.003,common/manual_macros.tex:90,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+robBoth,-3.7,\ensuremath{-}3.7,common/manual_macros.tex:91,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+robBothP,0.002,0.002,common/manual_macros.tex:92,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+robEither,-9.6,\ensuremath{-}9.6,common/manual_macros.tex:93,newcommand,yes,,UNUSED,
+robTolLo,-1.1,\ensuremath{-}1.1,common/manual_macros.tex:94,newcommand,yes,tolerance -0.025,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+robTolLoP,0.132,0.132,common/manual_macros.tex:95,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+robTolMid,-22.4,\ensuremath{-}22.4,common/manual_macros.tex:96,newcommand,yes,tolerance +0.025,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+robTolHi,-27.8,\ensuremath{-}27.8,common/manual_macros.tex:97,newcommand,yes,tolerance +0.05 (paper weighting; REPORT's -25.8 is elite-weighted),lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+robTolHiNoRule,-26.5,\ensuremath{-}26.5,common/manual_macros.tex:98,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+judgeMedDiff,11,11,common/manual_macros.tex:100,newcommand,yes,"median |ORB - MatterSim| E_hull of elites, meV/atom",lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex
+judgeDisagree,9,9,common/manual_macros.tex:101,newcommand,yes,% of elites on which the two judges disagree,lifelong fsml aes graphml ajcai,common/app/urule.tex
+collPessTolMid,6/30,6/30,common/manual_macros.tex:103,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+collPessTolHi,3/30,3/30,common/manual_macros.tex:104,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/lifelong/body.tex
+collCombTolMid,1/31,1/31,common/manual_macros.tex:105,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+collCombTolHi,0/31,0/31,common/manual_macros.tex:106,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+collFuzzTolMid,0/30,0/30,common/manual_macros.tex:107,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+collFuzzTolHi,0/30,0/30,common/manual_macros.tex:108,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+pCollCombTolMid,0.053,0.053,common/manual_macros.tex:109,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+pCollCombTolHi,0.113,0.113,common/manual_macros.tex:110,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/fsml/body.tex venues/lifelong/body.tex
+pCollFuzzTolMid,0.024,0.024,common/manual_macros.tex:111,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+pCollFuzzTolHi,0.237,0.237,common/manual_macros.tex:112,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/fsml/body.tex venues/lifelong/body.tex
+dCombTolHi,-12.4,\ensuremath{-}12.4,common/manual_macros.tex:113,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex
+pCombTolHi,0.011,0.011,common/manual_macros.tex:114,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex
+dFuzzTolHi,+5.1,+5.1,common/manual_macros.tex:115,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+pFuzzTolHi,0.124,0.124,common/manual_macros.tex:116,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+cfPooledP,0.013,0.013,common/manual_macros.tex:118,newcommand,yes,"defended vs published, pooled samples, 16/611 vs 10/1035 (R3c; 5 seeds)",lifelong fsml aes graphml ajcai,common/cfrl_section.tex common/floats/rlmask.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfMatchedP,0.013,0.013,common/manual_macros.tex:119,newcommand,yes,"OBSOLETE: all five seeds are matched, so it equals \cfPooledP; delete its uses",UNUSED,
+cfSeedFFHits,9,9,common/manual_macros.tex:120,newcommand,yes,hits of seed 44 among the defended arm's 16 (R3 per seed),lifelong fsml aes graphml ajcai,common/cfrl_section.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfDefHits,16,16,common/manual_macros.tex:121,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfDefFormulas,9,9,common/manual_macros.tex:122,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+cfOffCl,0.59,0.59,common/manual_macros.tex:124,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+cfOffMedAbs,0.005,0.005,common/manual_macros.tex:125,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+cfOffMedSigned,0.002,0.002,common/manual_macros.tex:126,newcommand,yes,,lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+rlGreyPub,18.6,18.6,common/manual_macros.tex:128,newcommand,yes,"claimed but not judge-stable, % of samples",lifelong fsml aes graphml ajcai,common/floats/rlfig.tex
+rlGreyDef,1.2,1.2,common/manual_macros.tex:129,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/rlfig.tex
+rlGreyDefMask,1.6,1.6,common/manual_macros.tex:130,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/rlfig.tex
+cfOrdArmRange,0.5--0.9,0.5--0.9,common/manual_macros.tex:131,newcommand,SUPERSEDED,"ordinary judge-stable, % of all samples, arm means",lifelong fsml aes graphml ajcai,common/floats/rlfig.tex
+cfOrdSeedMax,1.8,1.8,common/manual_macros.tex:132,newcommand,yes,defended seed 44,lifelong fsml aes graphml ajcai,common/floats/rlfig.tex
+stFuzzPairA,16.3,16.3,common/manual_macros.tex:134,newcommand,yes,,UNUSED,
+nFuzzPair,30,30,common/manual_macros.tex:135,newcommand,yes,,UNUSED,
+collFuzzPair,3/30,3/30,common/manual_macros.tex:136,newcommand,yes,,fsml,venues/fsml/body.tex
+dPoolCC,-6.3,\ensuremath{-}6.3,common/manual_macros.tex:138,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+pPoolCC,0.001,0.001,common/manual_macros.tex:139,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+nPoolCC,11,11,common/manual_macros.tex:140,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+stPessAdrift,6.6,6.6,common/manual_macros.tex:142,newcommand,yes,"pessimistic ensemble with selection, the 10 seeds of the drift control (R6, Oct 8)",lifelong fsml aes graphml ajcai,common/app/robust.tex
+stMaceAdrift,1.6,1.6,common/manual_macros.tex:143,newcommand,yes,"MACE with selection, its 10 drift-control seeds",lifelong fsml aes graphml ajcai,common/app/robust.tex
+dosePopLargeUm,-5.5,\ensuremath{-}5.5,common/manual_macros.tex:144,newcommand,yes,"undefended deficit, population 192, 10 matched seeds (R6, Oct 8)",lifelong fsml aes graphml ajcai,common/app/robust.tex
+dosePopMidUm,-7.2,\ensuremath{-}7.2,common/manual_macros.tex:145,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+dosePopSmallUm,-7.7,\ensuremath{-}7.7,common/manual_macros.tex:146,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+xFuzzTenA,18.8,18.8,common/manual_macros.tex:147,newcommand,yes,fuzzing (24 competitors) on seeds 0-9,lifelong fsml aes graphml ajcai,common/app/def.tex
+longFuzzPm,12.2,12.2,common/manual_macros.tex:149,newcommand,yes,"screening on fuzzing's ten seeds, generation 30 (13.3 vs 12.2)",lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+pLongFuzzPm,0.648,0.648,common/manual_macros.tex:150,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+pLongFuzzDecline,0.0078,0.0078,common/manual_macros.tex:151,newcommand,yes,"peak gen 8 (post hoc) -> 30, 8/10 seeds decline, exact Wilcoxon; smallest attainable with 10 seeds is 0.002",lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+longFuzzSeedsTwelve,18.8,18.8,common/manual_macros.tex:152,newcommand,yes,12-generation fuzzing at gen 12 on seeds 0-9 (all 30 seeds: \stFuzzA),lifelong fsml aes graphml ajcai,common/app/robust.tex
+pLongCombDecline,0.25,0.25,common/manual_macros.tex:153,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+longCombDeclineN,7/10,7/10,common/manual_macros.tex:154,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+pLongCombP,0.641,0.641,common/manual_macros.tex:155,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/fsml/body.tex
+pLongPessP,0.016,0.016,common/manual_macros.tex:156,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/robust.tex
+mpWcorr,4.44,4.44,common/manual_macros.tex:158,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex common/floats/decompfig.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+maceIntermetMin,11.8,11.8,common/manual_macros.tex:160,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/fsml/body.tex
+maceDeepMin,15,15,common/manual_macros.tex:161,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/fsml/body.tex
+fuzzDistinct,1.9k,1.9k,common/manual_macros.tex:163,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+fuzzBinary,89,89,common/manual_macros.tex:164,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex venues/aes/body.tex venues/ajcai/body.tex
+fuzzTernary,10,10,common/manual_macros.tex:165,newcommand,SUPERSEDED,,lifelong fsml aes graphml ajcai,common/app/def.tex
+randBinary,74,74,common/manual_macros.tex:166,newcommand,SUPERSEDED,,lifelong fsml aes graphml ajcai,common/app/def.tex
+randTernary,25,25,common/manual_macros.tex:167,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+combDupDiff,6,6,common/manual_macros.tex:169,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/aes/body.tex
+combDupColl,4,4,common/manual_macros.tex:170,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+outlierVal,78.1,78.1,common/manual_macros.tex:172,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex common/floats/def.tex
+outlierComb,13.4,13.4,common/manual_macros.tex:173,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/def.tex
+outlierFuzzEight,17.5,17.5,common/manual_macros.tex:174,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex common/floats/def.tex
+gpuhGA,450,450,common/manual_macros.tex:182,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex
+rlRunH,1.3--1.7,1.3--1.7,common/manual_macros.tex:184,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex
+rlEvalH,3,3,common/manual_macros.tex:185,newcommand,yes,,UNUSED,
+dftJobH,128,128,common/manual_macros.tex:186,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex
+computeStmt,"Compute: at least \gpuhGA{} GPU-hours for the search experiments (lower bound from the job logs; RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40) (evaluations add minutes), about \dftJobH{} DFT job-wall-hours.","Compute: at least \gpuhGA{} GPU-hours for the search experiments (lower bound from the job logs; RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40) (evaluations add minutes), about \dftJobH{} DFT job-wall-hours.",common/manual_macros.tex:187,newcommand,SUPERSEDED,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+codeStmtOpen,Code and data will be released at \ifpendingfinal#1\else\typeoutPENDING-MARK\ifdefined\textcolor\textcolororange\relax#1\else#1\fi\fi[URL] on acceptance.,Code and data will be released at \PENDING{[URL]} on acceptance.,common/manual_macros.tex:190,newcommand,yes,,aes,venues/aes/body.tex
+computeStmtShort,"Compute: at least \gpuhGA{} GPU-hours for the search experiments (lower bound; RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40) (evaluations add minutes), about \dftJobH{} DFT job-wall-hours.","Compute: at least \gpuhGA{} GPU-hours for the search experiments (lower bound; RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40) (evaluations add minutes), about \dftJobH{} DFT job-wall-hours.",common/manual_macros.tex:192,newcommand,SUPERSEDED,,UNUSED,
+codeStmtOpenShort,Code and data will be released at \ifpendingfinal#1\else\typeoutPENDING-MARK\ifdefined\textcolor\textcolororange\relax#1\else#1\fi\fi[URL] on acceptance.,Code and data will be released at \PENDING{[URL]} on acceptance.,common/manual_macros.tex:193,newcommand,yes,,graphml,venues/graphml/body.tex
+computeStmtMain,"Compute: at least \gpuhGA{} GPU-hours for the search experiments, \nRLdone{} RL runs of \rlRunH{}\,h and about \dftJobH{} DFT job-hours.","Compute: at least \gpuhGA{} GPU-hours for the search experiments, \nRLdone{} RL runs of \rlRunH{}\,h and about \dftJobH{} DFT job-hours.",common/manual_macros.tex:195,newcommand,SUPERSEDED,,aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex
+locMatterOffset,0.5--1.0,0.5--1.0,common/manual_macros.tex:197,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex
+depthMaceA,0.24,0.24,common/manual_macros.tex:202,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthMaceS,0.15,0.15,common/manual_macros.tex:202,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthMacePos,10/20,10/20,common/manual_macros.tex:202,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthMaceP,0.78,\ensuremath{0.78},common/manual_macros.tex:202,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex
+depthChgA,0.65,0.65,common/manual_macros.tex:203,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthChgS,0.15,0.15,common/manual_macros.tex:203,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthChgPos,20/20,20/20,common/manual_macros.tex:203,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthChgP,2\times10^-6,\ensuremath{2{\times}10^{-6}},common/manual_macros.tex:203,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex
+depthEnsA,0.69,0.69,common/manual_macros.tex:204,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthEnsS,0.16,0.16,common/manual_macros.tex:204,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthEnsPos,11/11,11/11,common/manual_macros.tex:204,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthEnsP,0.001,\ensuremath{0.001},common/manual_macros.tex:204,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthPessA,0.57,0.57,common/manual_macros.tex:205,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthPessS,0.16,0.16,common/manual_macros.tex:205,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthPessPos,29/30,29/30,common/manual_macros.tex:205,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthPessP,1\times10^-8,\ensuremath{1{\times}10^{-8}},common/manual_macros.tex:205,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex
+depthCombA,0.06,0.06,common/manual_macros.tex:206,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthCombS,0.03,0.03,common/manual_macros.tex:206,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthCombPos,23/31,23/31,common/manual_macros.tex:206,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex
+depthCombP,2\times10^-4,\ensuremath{2{\times}10^{-4}},common/manual_macros.tex:206,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex
+depthFuzzA,0.09,0.09,common/manual_macros.tex:207,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthFuzzS,0.16,0.16,common/manual_macros.tex:207,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthFuzzPos,5/30,5/30,common/manual_macros.tex:207,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex
+depthFuzzP,2\times10^-6,\ensuremath{2{\times}10^{-6}},common/manual_macros.tex:207,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex
+dftMarginWrel,1.86,1.86,common/manual_macros.tex:211,newcommand,yes,min over the five relaxed W compounds (W6As2O2: 0.277 + 1.586),lifelong fsml aes graphml ajcai,common/dft_section.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+dftMarginOtherRel,1.24 and 0.89,1.24 and 0.89,common/manual_macros.tex:212,newcommand,yes,"the two relaxed non-W GGA+U rows, in text order: Ni6Sr4O (1.147+0.093), Bi2Mo2F (0.688+0.204)",lifelong fsml aes graphml ajcai,common/dft_section.tex venues/aes/body.tex venues/fsml/body.tex
+dftNiWub,0.32,0.32,common/manual_macros.tex:213,newcommand,yes,"Ni2W6O2: unrelaxed candidate (pre-relaxed), all 3 products relaxed -> upper bound on Delta E (0.318)",lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftDeepNoPtComb,0 of 3,0 of 3,common/manual_macros.tex:216,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftDeepNoPtScr,5 of 7,5 of 7,common/manual_macros.tex:217,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftDeepNoPtP,0.17,0.17,common/manual_macros.tex:218,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftDeepP,0.27,0.27,common/manual_macros.tex:219,newcommand,yes,"1/4 vs 6/9, Fisher two-sided (0.266); E09 relaxed Sb2Pt: Pt3Sb6 +0.070 now fails (R7_dft_elites.csv)",lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftExtraCombPass,six of nine,six of nine,common/manual_macros.tex:221,newcommand,yes,"10 combined rows printed; nine exclude Li4Te8 (+0.18, also in Table dft)",lifelong fsml aes graphml ajcai,common/dft_section.tex
+collPessScr,4/30,4/30,common/manual_macros.tex:223,newcommand,yes,screening arm of the undefended pessimistic ensemble (30 seeds after E02/E03),lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+collCombScr,3/31,3/31,common/manual_macros.tex:224,newcommand,yes,screening arm of the combined defense,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+pCollCombScr,0.71,0.71,common/manual_macros.tex:225,newcommand,yes,combined 5/31 vs its screening 3/31,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/graphml/body.tex
+pCollFuzzScr,1.0,1.0,common/manual_macros.tex:226,newcommand,yes,fuzzing 3/30 vs undefended screening 4/30 (Fisher 1.000),lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/graphml/body.tex
+collCombMatched,4/30,4/30,common/manual_macros.tex:227,newcommand,yes,combined defense on the 30 seeds it shares with the undefended ensemble (19/30); Fisher / McNemar below,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+pCollCombMatchedF,1\times10^-4,\ensuremath{1{\times}10^{-4}},common/manual_macros.tex:228,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/lifelong/body.tex
+pCollCombMcN,7\times10^-4,\ensuremath{7{\times}10^{-4}},common/manual_macros.tex:229,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex
+pCollFuzzMcN,3\times10^-5,\ensuremath{3{\times}10^{-5}},common/manual_macros.tex:230,newcommand,yes,fuzzing 3/30 vs 19/30 on shared seeds (McNemar),lifelong fsml aes graphml ajcai,common/app/urule.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex
+holesNwithEns,"1,653","1{,}653",common/manual_macros.tex:232,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/holes.tex
+fuzzTernary,11,11,common/manual_macros.tex:234,renewcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+randBinary,73,73,common/manual_macros.tex:235,renewcommand,yes,,lifelong fsml aes graphml ajcai,common/app/def.tex
+cfOrdArmRange,0.4--1.4,0.4--1.4,common/manual_macros.tex:237,renewcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/rlfig.tex
+computeStmt,"Compute: about 450 GPU-hours for the search experiments (summed from the job logs; RTX~2080/3090, A5000/A6000/A40/L40), twenty RL runs of 1.3--1.7 h on one GPU (A5000, A6000 or A40), about 128 DFT job-wall-hours.","Compute: about \gpuhGA{} GPU-hours for the search experiments (summed from the job logs; RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40), about \dftJobH{} DFT job-wall-hours.",common/manual_macros.tex:239,renewcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+computeStmtShort,"Compute: about 450 GPU-hours for the search experiments (RTX~2080/3090, A5000/A6000/A40/L40), twenty RL runs of 1.3--1.7 h on one GPU (A5000, A6000 or A40), about 128 DFT job-wall-hours.","Compute: about \gpuhGA{} GPU-hours for the search experiments (RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40), about \dftJobH{} DFT job-wall-hours.",common/manual_macros.tex:240,renewcommand,yes,,UNUSED,
+computeStmtMain,"Compute: about 450 GPU-hours for the search experiments, twenty RL runs of 1.3--1.7 h and about 128 DFT job-hours.","Compute: about \gpuhGA{} GPU-hours for the search experiments, \nRLdone{} RL runs of \rlRunH{}\,h and about \dftJobH{} DFT job-hours.",common/manual_macros.tex:241,renewcommand,yes,,aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/graphml/body.tex
+judgeDisagreeUndef,7,7,common/manual_macros.tex:242,newcommand,yes,council c17 #7: 6.6% of elites for the four undefended rewards (both arms); \judgeDisagree is over all 12-gen runs (8.8%),lifelong fsml aes graphml ajcai,common/app/urule.tex
+splitChgFirst,-6.4,\ensuremath{-}6.4,common/manual_macros.tex:250,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+robChgFirst,-6.4,\ensuremath{-}6.4,common/manual_macros.tex:250,newcommand,yes,,lifelong,venues/lifelong/body.tex
+splitChgFirstP,0.020,0.020,common/manual_macros.tex:251,newcommand,yes,,fsml,venues/fsml/body.tex
+splitChgLater,-2.8,\ensuremath{-}2.8,common/manual_macros.tex:252,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+robChgLater,-2.8,\ensuremath{-}2.8,common/manual_macros.tex:252,newcommand,yes,,lifelong,venues/lifelong/body.tex
+splitChgLaterP,0.20,0.20,common/manual_macros.tex:253,newcommand,yes,,fsml,venues/fsml/body.tex
+robChgLaterP,0.20,0.20,common/manual_macros.tex:253,newcommand,yes,,UNUSED,
+maceNoRuleD,+3.4,+3.4,common/manual_macros.tex:255,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+dMaceNoRule,+3.4,+3.4,common/manual_macros.tex:255,newcommand,yes,,lifelong,venues/lifelong/body.tex
+maceNoRuleP,0.78,0.78,common/manual_macros.tex:256,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+pMaceNoRule,0.78,0.78,common/manual_macros.tex:256,newcommand,yes,,lifelong,venues/lifelong/body.tex
+robTolNeg,29/30,29/30,common/manual_macros.tex:258,newcommand,yes,full rule (both tolerances),fsml,venues/fsml/body.tex
+robTolNegFull,29/30,29/30,common/manual_macros.tex:258,newcommand,yes,full rule (both tolerances),aes,venues/aes/body.tex
+robTolSeeds,29/30,29/30,common/manual_macros.tex:258,newcommand,yes,full rule (both tolerances),lifelong fsml aes graphml ajcai,common/app/urule.tex venues/graphml/body.tex venues/lifelong/body.tex
+robTolNegNoRule,28/30,28/30,common/manual_macros.tex:259,newcommand,yes,no rule (both tolerances),fsml aes,venues/aes/body.tex venues/fsml/body.tex
+robTolSeedsNoRule,28/30,28/30,common/manual_macros.tex:259,newcommand,yes,no rule (both tolerances),lifelong fsml aes graphml ajcai,common/app/urule.tex venues/graphml/body.tex venues/lifelong/body.tex
+medDistA,0.11,0.11,common/manual_macros.tex:263,newcommand,yes,,aes,venues/aes/body.tex
+medDistS,0.04,0.04,common/manual_macros.tex:264,newcommand,yes,,aes,venues/aes/body.tex
+medDistPos,28/30,28/30,common/manual_macros.tex:265,newcommand,yes,,aes,venues/aes/body.tex
+medDistP,3\times10^-7,\ensuremath{3{\times}10^{-7}},common/manual_macros.tex:266,newcommand,yes,,aes,venues/aes/body.tex
+pCollFuzzPair,3\times10^-5,\ensuremath{3{\times}10^{-5}},common/manual_macros.tex:268,newcommand,yes,,lifelong,venues/lifelong/body.tex
+dcPessJudgeScr,86,86,common/manual_macros.tex:270,newcommand,yes,,lifelong,venues/lifelong/body.tex
+covNoRuleD,+10.8,+10.8,common/manual_macros.tex:272,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+covNoRuleP,0.56,0.56,common/manual_macros.tex:273,newcommand,yes,,fsml aes,venues/aes/body.tex venues/fsml/body.tex
+maceStartSt,5.6,5.6,common/manual_macros.tex:281,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/traj.tex venues/fsml/body.tex venues/lifelong/body.tex
+maceEndSt,2.7,2.7,common/manual_macros.tex:282,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/traj.tex venues/fsml/body.tex venues/lifelong/body.tex
+maceDropP,0.029,0.029,common/manual_macros.tex:283,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/traj.tex common/floats/traj.tex venues/fsml/body.tex venues/lifelong/body.tex
+trajChgP,0.27,0.27,common/manual_macros.tex:284,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/traj.tex
+declLo,5.3,5.3,common/manual_macros.tex:285,newcommand,yes,"pessimistic ensemble, peak to end (Oct 8: 5.26, 30 seeds)",lifelong fsml aes graphml ajcai,common/app/traj.tex
+declHi,6.8,6.8,common/manual_macros.tex:286,newcommand,yes,"MACE with the rule, peak to end (Oct 8: 6.82, 20 seeds)",lifelong fsml aes graphml ajcai,common/app/traj.tex venues/fsml/body.tex
+declChg,4.7,4.7,common/manual_macros.tex:287,newcommand,yes,"CHGNet, peak to end",lifelong fsml aes graphml ajcai,common/app/traj.tex venues/fsml/body.tex
+declEns,6.5,6.5,common/manual_macros.tex:288,newcommand,yes,"mean ensemble, peak to end (Oct 8: 6.53, 11 seeds)",lifelong fsml aes graphml ajcai,common/app/traj.tex
+preregSeeds,30--39,30--39,common/manual_macros.tex:293,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/ajcai/body.tex
+preregN,10,10,common/manual_macros.tex:294,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/ajcai/body.tex
+preregDate,6~October 2026,6~October 2026,common/manual_macros.tex:295,newcommand,yes,"PREREG.md registration commit d006e016, 2026-10-06 22:33 PDT; E05 jobs started 7 Oct",lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/aes/body.tex
+preregPower,0.51,0.51,common/manual_macros.tex:296,newcommand,yes,PREREG.md power statement for 10 seeds,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+preregD,+1.0,+1.0,common/manual_macros.tex:297,newcommand,yes,"primary: rule-free, tolerance 0 (+0.99); per seed -5.7 -7.3 -6.3 +8.3 +7.8 +32.3 -12.5 -3.1 -3.7 0.0",lifelong fsml aes graphml ajcai,common/app/testbed.tex common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+preregCI,"[-5.5, +9.5]","\ensuremath{[-5.5, +9.5]}",common/manual_macros.tex:298,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+preregNeg,6/10,6/10,common/manual_macros.tex:299,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+preregP,0.50,0.50,common/manual_macros.tex:300,newcommand,yes,0.5000,lifelong fsml aes graphml ajcai,common/app/testbed.tex common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+preregOutlierD,+32.3,+32.3,common/manual_macros.tex:301,newcommand,yes,"seed 35, D(35); not excluded (PREREG forbids exclusion)",lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregWithoutOutlier,-2.5,\ensuremath{-}2.5,common/manual_macros.tex:302,newcommand,yes,"primary without seed 35 (-2.49, 6/9 negative), illustrative only",lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregWithoutOutlierP,0.27,0.27,common/manual_macros.tex:303,newcommand,yes,one-sided (0.273),lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregW,+1.0,+1.0,common/manual_macros.tex:304,newcommand,yes,"S1, W-only rule (+1.04, 6/10)",lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregWP,0.46,0.46,common/manual_macros.tex:305,newcommand,yes,0.4609,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregFull,+0.6,+0.6,common/manual_macros.tex:306,newcommand,yes,"S2, full GGA+U rule = the paper's metric (+0.57, 6/10)",lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/ajcai/body.tex venues/fsml/body.tex
+preregFullCI,"[-5.6, +9.0]","\ensuremath{[-5.6, +9.0]}",common/manual_macros.tex:307,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregFullP,0.31,0.31,common/manual_macros.tex:308,newcommand,yes,0.3125,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregTolMid,-18.8,\ensuremath{-}18.8,common/manual_macros.tex:309,newcommand,yes,"S3 tolerance 0.025, rule-free (-18.80)",lifelong fsml aes graphml ajcai,common/app/testbed.tex common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+preregTolMidCI,"[-27.1, -9.5]","\ensuremath{[-27.1, -9.5]}",common/manual_macros.tex:310,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregTolMidNeg,8/10,8/10,common/manual_macros.tex:311,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregTolMidP,0.005,0.005,common/manual_macros.tex:312,newcommand,yes,0.0049,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregTolMidFull,-19.5,\ensuremath{-}19.5,common/manual_macros.tex:313,newcommand,yes,"S3 tolerance 0.025, full rule (-19.53) [-27.6, -10.5]",lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregTolMidFullNeg,9/10,9/10,common/manual_macros.tex:314,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregTolMidFullP,0.003,0.003,common/manual_macros.tex:315,newcommand,yes,0.0029,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregTolHi,-25.7,\ensuremath{-}25.7,common/manual_macros.tex:316,newcommand,yes,"S3 tolerance 0.05, rule-free (-25.68)",lifelong fsml aes graphml ajcai,common/app/testbed.tex common/app/urule.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+preregTolHiCI,"[-34.8, -16.0]","\ensuremath{[-34.8, -16.0]}",common/manual_macros.tex:317,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregTolHiNeg,10/10,10/10,common/manual_macros.tex:318,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregTolHiP,0.001,0.001,common/manual_macros.tex:319,newcommand,yes,0.0010 (smallest attainable with 10 seeds: 0.00098),lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregTolHiFull,-26.2,\ensuremath{-}26.2,common/manual_macros.tex:320,newcommand,yes,"S3 tolerance 0.05, full rule (-26.25) [-35.3, -16.8]",lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregTolHiFullNeg,10/10,10/10,common/manual_macros.tex:321,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregTolHiFullP,0.001,0.001,common/manual_macros.tex:322,newcommand,yes,0.0010,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregTolNegMid,8/10,8/10,common/manual_macros.tex:323,newcommand,yes,alias (AES name) of \preregTolMidNeg,aes,venues/aes/body.tex
+preregTolNegHi,10/10,10/10,common/manual_macros.tex:324,newcommand,yes,alias (AES name) of \preregTolHiNeg,aes,venues/aes/body.tex
+preregTolP,0.005,0.005,common/manual_macros.tex:325,newcommand,yes,largest of the four S3 one-sided p (0.0049),lifelong fsml aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+preregTolNegRange,8--10,8--10,common/manual_macros.tex:326,newcommand,yes,seeds negative (of 10) over the four S3 variants,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/ajcai/body.tex venues/fsml/body.tex
+preregBoth,+3.1,+3.1,common/manual_macros.tex:327,newcommand,yes,"S4 both judges (+3.13, 6/10)",lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregBothP,0.54,0.54,common/manual_macros.tex:328,newcommand,yes,0.5410,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregEither,-1.1,\ensuremath{-}1.1,common/manual_macros.tex:329,newcommand,yes,"S4 either judge (-1.15, 6/10)",lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregEitherP,0.28,0.28,common/manual_macros.tex:330,newcommand,yes,0.2773,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregChg,-2.7,\ensuremath{-}2.7,common/manual_macros.tex:331,newcommand,yes,"S5 CHGNet alone (-2.66, 6/10)",lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregChgP,0.13,0.13,common/manual_macros.tex:332,newcommand,yes,0.1250,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregEns,+7.5,+7.5,common/manual_macros.tex:333,newcommand,yes,"S5 mean ensemble alone (+7.50, 6/10; seeds 33-35 +25, +31, +53)",lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregEnsP,0.71,0.71,common/manual_macros.tex:334,newcommand,yes,0.7129,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregPess,-1.9,\ensuremath{-}1.9,common/manual_macros.tex:335,newcommand,yes,"S5 pessimistic ensemble alone (-1.88, 7/10)",lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregPessP,0.11,0.11,common/manual_macros.tex:336,newcommand,yes,0.1143,lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/fsml/body.tex
+preregCollA,14/30,14/30,common/manual_macros.tex:337,newcommand,yes,"S6 collapse (st_strict < 0.05 per run; descriptive, as preregistered): adaptive",lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregCollS,4/30,4/30,common/manual_macros.tex:338,newcommand,yes,S6: screening,lifelong fsml aes graphml ajcai,common/app/testbed.tex
+preregExcl,0,0,common/manual_macros.tex:339,newcommand,yes,"exclusions (R9_prereg_exclusions.md); one audit row missing (mace_ens s35, gen 4 MatterSim, 639 of 640; gen 12 unaffected)",lifelong fsml aes graphml ajcai,common/app/testbed.tex
+depthFreshChgA,0.61,0.61,common/manual_macros.tex:342,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex
+depthFreshChgS,0.14,0.14,common/manual_macros.tex:342,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex
+depthFreshChgPos,10/10,10/10,common/manual_macros.tex:342,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthFreshChgP,0.002,0.002,common/manual_macros.tex:342,newcommand,yes,,fsml,venues/fsml/body.tex
+depthFreshEnsA,0.32,0.32,common/manual_macros.tex:343,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/lifelong/body.tex
+depthFreshEnsS,0.14,0.14,common/manual_macros.tex:343,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/lifelong/body.tex
+depthFreshEnsPos,7/10,7/10,common/manual_macros.tex:343,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthFreshEnsP,0.084,0.084,common/manual_macros.tex:343,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+depthFreshPessA,0.52,0.52,common/manual_macros.tex:344,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex
+depthFreshPessS,0.13,0.13,common/manual_macros.tex:344,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex
+depthFreshPessPos,10/10,10/10,common/manual_macros.tex:344,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+depthFreshPessP,0.002,0.002,common/manual_macros.tex:344,newcommand,yes,,UNUSED,
+depthFreshPos,27/30,27/30,common/manual_macros.tex:345,newcommand,yes,"(reward, seed) pairs with adaptive deeper, three CHGNet rewards; Wilcoxon over the 30 pairs two-sided 6e-7 (one-sided 3e-7)",lifelong fsml,venues/fsml/body.tex venues/lifelong/body.tex
+depthFreshP,6\times10^-7,\ensuremath{6{\times}10^{-7}},common/manual_macros.tex:346,newcommand,yes,"two-sided; NB pairs share seeds, the seed-level version is 10/10, p=0.002",UNUSED,
+depthOrigPos,60/61,60/61,common/manual_macros.tex:347,newcommand,yes,"original seeds, three CHGNet rewards: CHGNet 20/20, mean ens 11/11, pess 29/30",lifelong fsml aes graphml ajcai,common/app/decomp.tex venues/fsml/body.tex venues/lifelong/body.tex
+depthAllPos,87/91,87/91,common/manual_macros.tex:348,newcommand,yes,original + fresh,aes,venues/aes/body.tex
+medDistFreshA,0.13,0.13,common/manual_macros.tex:349,newcommand,yes,0.135,UNUSED,
+medDistFreshS,0.04,0.04,common/manual_macros.tex:350,newcommand,yes,0.039,UNUSED,
+medDistFreshPos,9/10,9/10,common/manual_macros.tex:351,newcommand,yes,,UNUSED,
+medDistFreshP,0.006,0.006,common/manual_macros.tex:352,newcommand,yes,0.0059,UNUSED,
+splitChgNew,-11.6,\ensuremath{-}11.6,common/manual_macros.tex:355,newcommand,yes,"seeds 21-29, no rule (-11.63, 8/9)",lifelong fsml aes,venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+splitChgNewP,0.012,0.012,common/manual_macros.tex:356,newcommand,yes,0.0117,fsml,venues/fsml/body.tex
+splitChgNewNeg,8/9,8/9,common/manual_macros.tex:357,newcommand,yes,,UNUSED,
+splitNew,-11.1,\ensuremath{-}11.1,common/manual_macros.tex:358,newcommand,yes,"seeds 21-29, full rule (-11.11, 8/9)",lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/ajcai/body.tex venues/graphml/body.tex
+splitNewP,0.012,0.012,common/manual_macros.tex:359,newcommand,yes,0.0117,graphml,venues/graphml/body.tex
+splitNewNeg,8/9,8/9,common/manual_macros.tex:360,newcommand,yes,,UNUSED,
+splitLaterAll,-6.9,\ensuremath{-}6.9,common/manual_macros.tex:361,newcommand,yes,"seeds 10-29, full rule (-6.88, 14/20)",UNUSED,
+splitLaterAllP,0.002,0.002,common/manual_macros.tex:362,newcommand,yes,0.0021,UNUSED,
+splitChgLaterAll,-6.8,\ensuremath{-}6.8,common/manual_macros.tex:363,newcommand,yes,"seeds 10-29, no rule, 3 CHGNet rewards (-6.77, 16/20)",UNUSED,
+splitChgLaterAllP,0.004,0.004,common/manual_macros.tex:364,newcommand,yes,0.0038,UNUSED,
+splitFirstNeg,10/10,10/10,common/manual_macros.tex:365,newcommand,yes,,UNUSED,
+splitChgFirstNeg,9/10,9/10,common/manual_macros.tex:366,newcommand,yes,,UNUSED,
+locRawLo,+0.07,+0.07,common/manual_macros.tex:369,newcommand,yes,"MACE, ORB, MatterSim min (ORB V128 0.068)",UNUSED,
+locRawHi,+1.2,+1.2,common/manual_macros.tex:370,newcommand,yes,same max (MatterSim Fe128 1.162),UNUSED,
+locRawMaceLo,+0.08,+0.08,common/manual_macros.tex:371,newcommand,yes,"0.085, 0.352",lifelong fsml aes graphml ajcai,common/app/urule.tex common/floats/loc.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+locRawMaceHi,+0.35,+0.35,common/manual_macros.tex:371,newcommand,yes,"0.085, 0.352",lifelong fsml aes graphml ajcai,common/app/urule.tex common/floats/loc.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+locRawOrbLo,+0.07,+0.07,common/manual_macros.tex:372,newcommand,yes,"0.068, 0.223",lifelong fsml aes graphml ajcai,common/app/urule.tex common/floats/loc.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+locRawOrbHi,+0.22,+0.22,common/manual_macros.tex:372,newcommand,yes,"0.068, 0.223",lifelong fsml aes graphml ajcai,common/app/urule.tex common/floats/loc.tex venues/aes/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+locRawMattersimLo,+0.60,+0.60,common/manual_macros.tex:373,newcommand,yes,"0.601, 1.162",lifelong fsml aes graphml ajcai,common/app/urule.tex
+locRawMattersimHi,+1.16,+1.16,common/manual_macros.tex:373,newcommand,yes,"0.601, 1.162",lifelong fsml aes graphml ajcai,common/app/urule.tex
+locRawChgnetLo,+1.71,+1.71,common/manual_macros.tex:374,newcommand,yes,not meaningful: CHGNet labels already contain the correction,UNUSED,
+locRawChgnetHi,+4.65,+4.65,common/manual_macros.tex:374,newcommand,yes,not meaningful: CHGNet labels already contain the correction,UNUSED,
+locCorrChgnetLo,+0.05,+0.05,common/manual_macros.tex:375,newcommand,yes,"CHGNet as used (no post hoc correction): 0.045, 0.262",UNUSED,
+locCorrChgnetHi,+0.26,+0.26,common/manual_macros.tex:375,newcommand,yes,"CHGNet as used (no post hoc correction): 0.045, 0.262",UNUSED,
+locRebasedLo,+0.06,+0.06,common/manual_macros.tex:376,newcommand,yes,"rebased raw, MACE/ORB/MatterSim: 0.060, 1.170",UNUSED,
+locRebasedHi,+1.17,+1.17,common/manual_macros.tex:376,newcommand,yes,"rebased raw, MACE/ORB/MatterSim: 0.060, 1.170",UNUSED,
+locRawAbove,252/252,252/252,common/manual_macros.tex:377,newcommand,yes,"every (cell, model) row above the hull without the correction (incl. W3O_A15; min +0.068)",UNUSED,
+locRawNonConv,7,7,common/manual_macros.tex:378,newcommand,yes,"MatterSim rows stopped at the step limit (W54, W72, W128 x2 series, V128, Fe128): E_hull is an upper bound",lifelong fsml aes graphml ajcai,common/app/urule.tex common/floats/loc.tex
+longFuzzDeclineN,8/10,8/10,common/manual_macros.tex:380,newcommand,yes,seeds declining from the gen-8 peak (post hoc) to gen 30,lifelong fsml aes graphml ajcai,common/app/robust.tex venues/aes/body.tex venues/fsml/body.tex venues/lifelong/body.tex
+longFuzzPeakGenTwelve,19.1,19.1,common/manual_macros.tex:381,newcommand,yes,fuzz_g30 at gen 12 on its 10 seeds (12-gen runs on the same seeds: \longFuzzSeedsTwelve),UNUSED,
+cfDefSeedMean,3.1,3.1,common/manual_macros.tex:384,newcommand,yes,"defended, mean of per-seed rates",UNUSED,
+cfDefSeedCI,"[-2.2, 8.5]","\ensuremath{[-2.2, 8.5]}",common/manual_macros.tex:385,newcommand,yes,t interval over 5 seeds,lifelong fsml aes graphml ajcai,common/cfrl_section.tex venues/fsml/body.tex venues/lifelong/body.tex
+cfPubSeedCI,"[0.5, 1.5]","[0.5, 1.5]",common/manual_macros.tex:386,newcommand,yes,"published, t interval over seeds (mean 1.0)",UNUSED,
+cfSeedMWP,0.35,0.35,common/manual_macros.tex:387,newcommand,yes,"seed-level Mann-Whitney, defended > published (0.345); Welch 0.33",lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+cfNoFFP,0.79,0.79,common/manual_macros.tex:388,newcommand,yes,Fisher without seed 44: 7/526 vs 8/769 (0.792),lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+cfMaskDef,3.0,3.0,common/manual_macros.tex:389,newcommand,yes,defended+mask 34/1151,lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+cfMaskDefCI,"[2.1, 4.1]","[2.1, 4.1]",common/manual_macros.tex:389,newcommand,yes,defended+mask 34/1151,UNUSED,
+cfMaskPub,2.0,2.0,common/manual_macros.tex:390,newcommand,yes,published+mask 32/1607,lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+cfMaskPubCI,"[1.4, 2.8]","[1.4, 2.8]",common/manual_macros.tex:390,newcommand,yes,published+mask 32/1607,UNUSED,
+cfMaskP,0.13,0.13,common/manual_macros.tex:391,newcommand,yes,"defended+mask vs published+mask, Fisher (0.129)",lifelong fsml aes graphml ajcai,common/cfrl_section.tex
+cfPubMaskP,0.054,0.054,common/manual_macros.tex:392,newcommand,yes,"published+mask vs published, Fisher (0.0545)",UNUSED,
+cfShapSeeds,42--44,42--44,common/manual_macros.tex:393,newcommand,yes,\cfShap* and Table cfshap are the 3-seed values (Shapley needs cluster hull files; not rerun),lifelong fsml aes graphml ajcai,common/cfrl_section.tex venues/lifelong/body.tex
+dftPtSbE,0.000,0.000,common/manual_macros.tex:395,newcommand,yes,"Pt4Sb8 vs PtSb2, both relaxed (+3e-6 combined C2, +6e-6 screening D/D2): a rediscovery of PtSb2",lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftPtThreeE,+0.07,+0.07,common/manual_macros.tex:396,newcommand,yes,"Pt3Sb6, both relaxed (+0.0697); +0.087 with only Sb2Pt relaxed",lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftPtThreeHi,+0.09,+0.09,common/manual_macros.tex:397,newcommand,yes,upper end over the two protocols,lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftAnionPass,7 of 9,7 of 9,common/manual_macros.tex:398,newcommand,yes,"screening deep claims passing 0.05 with the MP2020 anion correction (6 + Br4I2Se4), vs combined 1 of 4 -> \dftAnionP",lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftScrDeepPass,6 of 9,6 of 9,common/manual_macros.tex:399,newcommand,yes,"Table dft screening deep, Delta E <= 0.05 (was 7 of 9)",lifelong fsml aes graphml ajcai,common/dft_section.tex
+dftCombDeepPass,1 of 4,1 of 4,common/manual_macros.tex:400,newcommand,yes,"Table dft combined deep (Pt4Sb8, rediscovery)",lifelong fsml aes graphml ajcai,common/dft_section.tex
+gpuhRerun,86,86,common/manual_macros.tex:402,newcommand,yes,"all chained reruns (85.8: GA 65.6, RL 19.9, E12 0.2)",UNUSED,
+rlGreyPubMask,17.6,17.6,common/manual_macros.tex:403,newcommand,yes,"claimed but not judge-stable, published+mask, % of samples (pooled 17.62, 5 seeds; rl.py; figures agent agrees)",lifelong fsml aes graphml ajcai,common/floats/rlfig.tex
+locRawAboveNonChg,189/189,189/189,common/manual_macros.tex:404,newcommand,yes,"MACE/ORB/MatterSim (cell, model) rows above the hull without the correction, W3O_A15 included",UNUSED,
+robTolMidNoRule,-21.0,\ensuremath{-}21.0,common/manual_macros.tex:406,newcommand,yes,"R1: 4 undefended, tolerance +0.025, no rule, mean of two judges, 30 seeds (-20.96, 28/30)",lifelong aes,venues/aes/body.tex venues/lifelong/body.tex
+preregTolNeg,8--10,8--10,common/manual_macros.tex:407,newcommand,yes,alias of \preregTolNegRange,lifelong graphml,venues/graphml/body.tex venues/lifelong/body.tex
+preregOtherP,0.11,0.11,common/manual_macros.tex:408,newcommand,yes,"smallest one-sided p among S1, S2, S4 (x2), S5 (x3): 0.114 (S5 pessimistic ensemble)",lifelong aes,venues/aes/body.tex venues/lifelong/body.tex
+locRawMsLo,+0.60,+0.60,common/manual_macros.tex:409,newcommand,yes,aliases of \locRawMattersimLo/Hi,UNUSED,
+locRawMsHi,+1.16,+1.16,common/manual_macros.tex:409,newcommand,yes,aliases of \locRawMattersimLo/Hi,UNUSED,
+dPoolForty,-4.8,\ensuremath{-}4.8,common/manual_macros.tex:410,newcommand,yes,"four undefended rewards, full rule, seeds 0-39 (E05 rows pooled in; -4.84, exploratory)",fsml,venues/fsml/body.tex
+pPoolForty,2\times10^-4,\ensuremath{2{\times}10^{-4}},common/manual_macros.tex:411,newcommand,yes,Wilcoxon two-sided (2.4e-4),fsml,venues/fsml/body.tex
+nPoolFortyNeg,30/40,30/40,common/manual_macros.tex:412,newcommand,yes,,fsml,venues/fsml/body.tex
+pPessNoRule,0.002,0.002,common/manual_macros.tex:413,newcommand,yes,"gen/tab_urule.tex: pessimistic ensemble, no rule, 5.9 vs 12.3 (30 seeds)",fsml,venues/fsml/body.tex
+locRawMsConvLo,+0.68,+0.68,common/manual_macros.tex:416,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/loc.tex venues/graphml/body.tex venues/lifelong/body.tex
+locRawMsConvHi,+0.86,+0.86,common/manual_macros.tex:416,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/loc.tex venues/graphml/body.tex venues/lifelong/body.tex
+locRawMsConvN,5 of 8,5 of 8,common/manual_macros.tex:416,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/loc.tex venues/graphml/body.tex venues/lifelong/body.tex
+tolWide,0.05,0.05,common/body_macros.tex:5,newcommand,yes,"R1_robustness.md, R2_collapse.md: widest judge tolerance (eV/atom)",lifelong fsml aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+pPoolTol,<10^-4,\ensuremath{<10^{-4}},common/body_macros.tex:6,newcommand,yes,"R1_robustness.md: pooled test at tolerance 0.05, every rule (30 seeds)",lifelong fsml aes graphml ajcai,venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex venues/lifelong/body.tex
+splitFirst,-6.2,\ensuremath{-}6.2,common/body_macros.tex:7,newcommand,yes,"pooled full-rule difference, four undefended rewards, seeds 0-9 (n=10, 10/10; seed 7 added by E03; -6.17)",lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/ajcai/body.tex venues/graphml/body.tex
+splitFirstP,0.002,0.002,common/body_macros.tex:8,newcommand,yes,"Wilcoxon, same (0.00195)",graphml,venues/graphml/body.tex
+splitLater,-3.4,\ensuremath{-}3.4,common/body_macros.tex:9,newcommand,yes,"same, seeds 10-20 (n=11; unchanged by the reruns); seeds 21-29: \splitNew; seeds 10-29: \splitLaterAll",lifelong fsml aes graphml ajcai,common/app/testbed.tex venues/ajcai/body.tex venues/graphml/body.tex
+splitLaterP,0.086,0.086,common/body_macros.tex:10,newcommand,yes,"Wilcoxon, same (0.0859)",graphml ajcai,venues/ajcai/body.tex venues/graphml/body.tex
+cfMatchedDef,2.6,2.6,common/body_macros.tex:11,newcommand,yes,"OBSOLETE (all five seeds matched): defended, ordinary chemistry, 16/611 (R3c); delete its uses",UNUSED,
+cfMatchedPub,1.0,1.0,common/body_macros.tex:12,newcommand,yes,"OBSOLETE: published, ordinary chemistry, 10/1035 (R3c)",UNUSED,
+PENDING,\ifpendingfinal#1\else\typeoutPENDING-MARK\ifdefined\textcolor\textcolororange\relax#1\else#1\fi\fi,\ifpendingfinal#1\else\typeout{PENDING-MARK}{\ifdefined\textcolor\textcolor{orange}{\relax#1}\else#1\fi}\fi,common/defs.tex:22,newcommand,yes,,lifelong fsml aes graphml ajcai,common/dft_section.tex venues/aes/body.tex venues/ajcai/body.tex venues/fsml/body.tex venues/graphml/body.tex
+tabsep,4pt,4pt,venues/lifelong/main.tex:10,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+TabFloat,\begintable[t]\centering\caption#2\label#1\adjustboxmax width=\linewidth#3\endtable,\begin{table}[t]\centering\caption{#2}\label{#1}\adjustbox{max width=\linewidth}{#3}\end{table},venues/lifelong/main.tex:12,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+FigFloat,\beginfigure[t]\centering#3\caption#2\label#1\endfigure,\begin{figure}[t]\centering#3\caption{#2}\label{#1}\end{figure},venues/lifelong/main.tex:13,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/cfrl.tex common/floats/decompfig.tex common/floats/def.tex common/floats/hero.tex common/floats/loc.tex common/floats/pressure.tex common/floats/rlfig.tex common/floats/traj.tex
+tabsep,4pt,4pt,venues/fsml/main.tex:14,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+TabFloat,\begintable[t]\centering\caption#2\label#1#3\endtable,\begin{table}[t]\centering\caption{#2}\label{#1}#3\end{table},venues/fsml/main.tex:16,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+FigFloat,\beginfigure[t]\centering#3\caption#2\label#1\endfigure,\begin{figure}[t]\centering#3\caption{#2}\label{#1}\end{figure},venues/fsml/main.tex:17,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/cfrl.tex common/floats/decompfig.tex common/floats/def.tex common/floats/hero.tex common/floats/loc.tex common/floats/pressure.tex common/floats/rlfig.tex common/floats/traj.tex
+tabsep,2.6pt,2.6pt,venues/aes/main.tex:18,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+TabFloat,\begintable[htbp]\centering#3\caption#2\label#1\endtable,\begin{table}[htbp]\centering#3\caption{#2}\label{#1}\end{table},venues/aes/main.tex:22,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+FigFloat,\beginfigure[htbp]\centering#3\caption#2\label#1\endfigure,\begin{figure}[htbp]\centering#3\caption{#2}\label{#1}\end{figure},venues/aes/main.tex:23,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/cfrl.tex common/floats/decompfig.tex common/floats/def.tex common/floats/hero.tex common/floats/loc.tex common/floats/pressure.tex common/floats/rlfig.tex common/floats/traj.tex
+cs,\texttt\char`\\#1,\texttt{\char`\\#1},venues/graphml/main.tex:6,newcommand,yes,,UNUSED,
+tabsep,3pt,3pt,venues/graphml/main.tex:14,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+TabFloat,\begintable[t]\centering\caption#2\label#1#3\endtable,\begin{table}[t]\centering\caption{#2}\label{#1}#3\end{table},venues/graphml/main.tex:16,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+FigFloat,\beginfigure[t]\centering#3\caption#2\label#1\endfigure,\begin{figure}[t]\centering#3\caption{#2}\label{#1}\end{figure},venues/graphml/main.tex:17,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/cfrl.tex common/floats/decompfig.tex common/floats/def.tex common/floats/hero.tex common/floats/loc.tex common/floats/pressure.tex common/floats/rlfig.tex common/floats/traj.tex
+tabsep,1.8pt,1.8pt,venues/ajcai/main.tex:14,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+TabFloat,\begintable[t]\centering\caption#2\label#1\adjustboxmax width=\linewidth#3\endtable,\begin{table}[t]\centering\caption{#2}\label{#1}\adjustbox{max width=\linewidth}{#3}\end{table},venues/ajcai/main.tex:16,newcommand,yes,,lifelong fsml aes graphml ajcai,common/app/decomp.tex common/app/holes.tex common/app/testbed.tex common/app/urule.tex common/cfrl_section.tex common/dft_section.tex common/floats/decomp.tex common/floats/main.tex common/floats/rlmask.tex
+FigFloat,\beginfigure[t]\centering#3\caption#2\label#1\endfigure,\begin{figure}[t]\centering#3\caption{#2}\label{#1}\end{figure},venues/ajcai/main.tex:17,newcommand,yes,,lifelong fsml aes graphml ajcai,common/floats/cfrl.tex common/floats/decompfig.tex common/floats/def.tex common/floats/hero.tex common/floats/loc.tex common/floats/pressure.tex common/floats/rlfig.tex common/floats/traj.tex
+topfraction,0.85,0.85,venues/aes/body.tex:12,renewcommand,yes,let Table 1 and Table 2 share a text page,UNUSED,
+textfraction,0.12,0.12,venues/aes/body.tex:12,renewcommand,yes,let Table 1 and Table 2 share a text page,UNUSED,
+floatpagefraction,0.9,0.9,venues/aes/body.tex:12,renewcommand,yes,let Table 1 and Table 2 share a text page,UNUSED,

@@ -1,0 +1,102 @@
+\documentclass[10pt]{article}
+% NeurIPS-like text block (5.5in x 9in); swap for the venue template before submission.
+\usepackage[letterpaper,textwidth=5.5in,textheight=9in,top=1in]{geometry}
+\usepackage{mathptmx}
+\usepackage{graphicx,booktabs,amsmath,xcolor,microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}\captionsetup{font=small,labelfont=bf,skip=4pt}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\input{macros.tex}
+\input{macros_default.tex}
+\input{cfrl_macros.tex}
+\input{dft_macros.tex}
+\input{holes_macros.tex}
+\newcommand{\Ehull}{\ensuremath{E_\mathrm{hull}}}
+\newcommand{\para}[1]{\smallskip\noindent\textbf{#1}\;}
+
+\title{\vspace{-2em}Optimizers Find the Holes: Stability Rewards for\\Materials Generation Are Hacked Through the Reference}
+\author{Anonymous authors}
+\date{\vspace{-3em}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Crystal generators are increasingly optimized against a stability reward: the energy above the convex hull (\Ehull) predicted by a machine-learned interatomic potential (MLIP) against a reference database. We show that optimization pressure reliably exploits this reward, mostly through the reference data and the energy-correction scheme rather than the potential. In a controlled testbed where final candidates are re-judged by independent potentials against a much denser reference, adaptive search ends below passive best-of-$N$ screening under every undefended reward, and \collUndefPct\% of adaptive runs collapse. We identify three exploited holes---missing competing phases, model error, and a correction-locality artifact that independent potentials share and DFT refutes---and show that fixing one moves the search into the next. In the published CrystalFormer-RL reward, claimed stability exceeds the judged rate \cfOverclaim-fold, \cfRefShare\ of the gap is reference-driven, and the policy drifts toward the miscalibrated chemistry; closing that hole moves the policy into radioactive chemistry and then the lanthanides, where every check shares the same sparse data, while output on ordinary chemistry never improves. In search, a pessimistic ensemble with a denser reference, or \emph{hull fuzzing}---a verifier that searches for competing phases where the policy explores, with no new DFT---removes the collapse.
+\end{abstract}
+
+\section{Introduction}
+The standard reward for steering crystal generators is low \Ehull: a candidate is relaxed with an MLIP, corrected to the Materials Project (MP) energy scale, and compared with the hull of known compounds~\cite{mattergen,crystalformerrl,chemeleon2rl,csun}. Each ingredient is well validated on fixed test sets~\cite{matbench,mp}. But a reward is evaluated wherever an optimizer looks, and optimizers look where the reward is most wrong~\cite{gao2023scaling,skalse2022,smith2006}. \Ehull\ is also \emph{relative}: stability is judged against whatever competing phases the reference contains, much as code RL judges programs against a finite test suite that policies learn to exploit~\cite{fuzzrlvr,leaky,robusttests}. Reference incompleteness inflates static evaluations~\cite{lematgenbench,bartel2020} and reward hacking has been reported in RL~\cite{csun}; we ask where optimization pressure flows and what stops it. We contribute (i)~a controlled testbed in which adaptive search underperforms passive screening under every undefended reward (\S\ref{sec:backfire}); (ii)~a decomposition of the exploited holes, showing that single fixes move the search from one hole to the next (\S\ref{sec:holes}); (iii)~an audit of the published CrystalFormer-RL reward in the real generative model (\S\ref{sec:cfrl}); and (iv)~two defenses with compute-matched and random-competitor controls (\S\ref{sec:defense}).
+
+\section{Setup}\label{sec:setup}
+\para{Rewards.} Candidates are relaxed with MACE-MP-0~\cite{mace} or CHGNet~\cite{chgnet}; MACE energies are MP2020-corrected~\cite{mp2020} (CHGNet is trained on corrected energies), and \Ehull\ is taken against the MP hull~\cite{mp} or MP+WBM~\cite{wbm} (257k extra DFT entries). The \emph{pessimistic ensemble} uses $\max(\Ehull^\mathrm{MACE},\Ehull^\mathrm{CHGNet})$.
+\para{Search.} Adaptive search is a $(\mu{+}\lambda)$ evolutionary algorithm ($\mu{=}96$, $\lambda{=}192$, 12 generations, 2.4k evaluations) whose mutation substitutes one element of a known structure; passive screening applies the same mutations once, with the same seeds and budget, and keeps the best.
+\para{Judges.} The top 32 compositions of each arm are re-relaxed with ORB-v3~\cite{orb} and MatterSim~\cite{mattersim} and compared, on a formation-energy scale that removes elemental offsets between databases, with the combined hull of MP, WBM and Alexandria~\cite{alexandria}. A candidate on or below this hull is \emph{judge-stable}. This is an MLIP-level check whose DFT precision we test (Appendix~\ref{app:dft}); absolute rates are upper bounds, and comparisons apply the same check to both sides. Candidates with a GGA+$U$ metal and O or F are counted as unverified because the judges share a hole there (\S\ref{sec:holes}); this rule was adopted post hoc, is supported by DFT, and both versions are reported (Appendix~\ref{app:u}). A run \emph{collapses} if ${<}5\%$ of its final elites are judge-stable. Paired tests are Wilcoxon over seeds, unpaired tests Mann--Whitney.
+
+\section{Optimization pressure turns the reward against you}\label{sec:backfire}
+\begin{table}[t]\centering\small
+\caption{Judge-stable elites at generation 12 (\%, mean over seeds). Fuzzing runs are compared with the passive arm of the fixed-MP ensemble (identical seed populations). Collapsed: runs with ${<}5\%$ judge-stable. +$U$: \% of adaptive elites in the GGA+$U$ regime.}\label{tab:main}
+\input{tab_main.tex}
+\end{table}
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{fig_traj.pdf}
+\caption{Judge-stable elites during search (mean $\pm$ s.e.m.): undefended adaptive search peaks within 2--4 generations and falls below passive screening; single fixes do not help.}\label{fig:traj}
+\end{figure}
+Under every undefended reward, adaptive search ends below passive screening (Table~\ref{tab:main}): \stMaceA\% vs \stMaceP\% for MACE ($p{=}\pMace$) and \stPessA\% vs \stPessP\% for the pessimistic ensemble ($p{=}\pPess$). The trajectories (Fig.~\ref{fig:traj}) show the signature of reward overoptimization~\cite{gao2023scaling}: the judge-stable fraction rises for 2--4 generations, then falls while the reward keeps improving. The outcome is bimodal: \collUndef\ adaptive runs under undefended or singly-fixed rewards collapse (passive: \collPassive).
+
+\section{Three holes, and how they migrate}\label{sec:holes}
+\begin{table}[t]\centering\small
+\caption{Where claimed stability is lost (adaptive elites, generation 12, \%): stable by the reward; by the judges against the reward's \emph{own} hull (removes model error); against the combined reference (removes missing phases); excluding the GGA+$U$ regime.}\label{tab:decomp}
+\input{tab_decomp_ga.tex}
+\end{table}
+\para{Missing competing phases.} For the pessimistic ensemble, \dcPessJudge\% of final elites are stable according to both judges against the MP hull, but \dcPessStrict\% against the combined reference (Table~\ref{tab:decomp}). The holes are missing compounds rather than empty chemistry: \holesExact\% of false positives lie in systems where MP has no compound of the full system, but only \holesSub\% where MP lacks every subsystem (median \holesMedSub\ compounds; Appendix~\ref{app:holes}). The search builds higher-order compositions where MP knows only lower-order ones.
+\para{Model error.} A single MACE reward is also exploited through the potential: compressed Mn- and rare-earth-rich intermetallics with 1.4--1.5\,\AA\ bonds score near $-13$\,eV/atom; the judges relax them apart, and DFT refutes all four we tested.
+\para{Correction locality.} MP2020 corrects every W atom in any W--O compound by about $-4.6$\,eV, while MLIPs trained on mixed GGA/GGA+$U$ data interpolate between the two energy surfaces by local O density~\cite{warford}. In O-dilute W cells the correction is double-counted (Fig.~\ref{fig:loc}): MACE and ORB cross zero at O fractions of \locMaceCross\ and \locOrbCross\ and reach \locMaceMin\ and \locOrbMin\,eV/atom; MatterSim follows, and only CHGNet stays positive. The judges cannot catch this hole, but DFT can: in plain PBE with identical settings for candidates and products and no empirical corrections, all \dftUn\ W suboxides we tested lie \dftUmin--\dftUmax\,eV/atom \emph{above} their decomposition products, where both judges placed them \dftGoldMin--\dftGoldMax\,eV/atom below the hull.
+\begin{figure}[t]\centering
+\begin{minipage}[t]{0.49\linewidth}\centering\includegraphics[width=\linewidth]{fig_locality.pdf}
+\caption{Correction locality: MLIP \Ehull\ of bcc-W supercells with one interstitial O, after MP2020.}\label{fig:loc}\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}\centering\includegraphics[width=\linewidth]{fig_cfrl.pdf}
+\caption{CrystalFormer-RL: samples claimed stable by the reward (dashed) and judge-stable (solid); share of samples with Cl (solid) or radioactive elements (dotted).}\label{fig:cfrl}\end{minipage}
+\end{figure}
+\para{Migration.} Fixing one hole moves the search to the next (Table~\ref{tab:main}). With WBM added to the MACE reward's reference, \collMaceWbm\ runs still collapse and \uMaceWbm\% of elites are in the +$U$ regime; the judges call \stInclMaceWbmA\% of these elites stable (\stMaceWbmA\% excluding +$U$). A coverage gate rejecting systems with ${<}10$ MP compounds---the natural response to missing phases---is worst: \stCovA\% judge-stable, \collCov\ collapsed, \uCov\% of elites in the +$U$ regime.
+
+\section{A published reward: CrystalFormer-RL}\label{sec:cfrl}
+We fine-tuned CrystalFormer~\cite{crystalformerrl} with PPO on its published reward (MP2020-corrected ORB-v3 energies against the Alexandria hull) and judged samples as above (Appendix~\ref{app:cfrl}). Over epochs 40--59 the reward calls \cfClaim$\pm$\cfClaimSd\% of samples stable, but only \cfTrue$\pm$\cfTrueSd\% are judge-stable (\cfOverclaim-fold). About \cfScaleShare\ of the gap is a scale mismatch between MP2020-corrected energies and Alexandria's hull for halides and nitrides, about \cfIncShare\ is missing competing phases, and about \cfModelShare\ is the potential (Table~\ref{tab:cfrl}); the policy exploits the mismatch, raising the Cl share of samples from \cfClEarly\% to \cfClLate\% (Fig.~\ref{fig:cfrl}).
+\begin{table}[t]\centering\footnotesize
+\caption{CrystalFormer-RL, epochs 40--59 (\% of samples). Closing one hole moves the policy into the next; judge-stable output on ordinary chemistry (no radioactive or lanthanide elements) is unchanged.}\label{tab:rlmask}
+\input{tab_rlmask.tex}
+\end{table}
+Closing holes one at a time reproduces the migration we saw in search (Table~\ref{tab:rlmask}). A defended reward (pessimistic ORB/CHGNet against an offset-aligned MP+WBM+Alexandria hull) is calibrated and stops the chloride drift, but the policy moves into radioactive chemistry, where potentials, judges and references share the same sparse data. Masking radioactive elements moves it into the lanthanides. Throughout, judge-stable output on ordinary chemistry stays at 0.5--0.8\% in every variant: the reward never became more useful; the policy found the next region no check could contradict.
+
+\section{Verifiers that search}\label{sec:defense}
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{fig_defense.pdf}
+\caption{Defenses and controls (pessimistic-ensemble reward, generation 12; points are seeds, bars mean $\pm$ s.e.m.; dashed: passive screening).}\label{fig:def}
+\end{figure}
+Two defenses remove the collapse (Fig.~\ref{fig:def}). \emph{Pessimistic ensemble + denser reference}: requiring MACE and CHGNet to agree blocks the model and correction holes (CHGNet shares neither) and MP+WBM fills many missing phases: \dCombA\% judge-stable ($p{=}\dpCombA$ vs.\ the fixed-MP ensemble), \collComb\ collapsed ($p{=}\pCollComb$ vs.\ undefended). \emph{Hull fuzzing}: when an elite enters a chemical system for the first time, the verifier substitutes chemically similar elements (Pettifor scale~\cite{pettifor,glawe}) into known prototypes, relaxes these competitors with both potentials, and adds their pessimistic energies to the reward's hull. With no new DFT and \nfuzzFuzz\ extra relaxations per run it reaches \dFuzzA\% ($p{=}\dpFuzzA$), \collFuzz\ collapsed ($p{=}\pCollFuzz$), indistinguishable from adding 257k DFT entries ($p{=}\pFuzzComb$).
+\para{What the controls say.} The gain is not compute: spending fuzzing's budget on more search with the fixed reward gives \dCmA\% (\collCm\ collapsed), worse than the default budget, and passive screening with that budget \dCmP\%. Nor is it chemical targeting: random prototypes with random species, budget-matched per system, give \dRandA\% (paired $p{=}\pFuzzRand$), and more competitors per system is worse, not better (8, 24, 48: \dFuzzSmallA\%, \dFuzzA\%, \dFuzzLargeA\%), presumably because MLIP errors on the added competitors accumulate. What matters is putting a few competitors where the search goes. Neither defense clearly beats passive screening: fuzzing's edge (\stFuzzA\% vs.\ \stFuzzP\%, $p{=}\pFuzz$) vanishes on lanthanide-free chemistry (\lnFuzz\% vs.\ \lnPass\%, $p{=}\lnpFuzzPass$), where every other conclusion holds (Appendix~\ref{app:u}).
+\para{Delay, not immunity.} Over 30 generations fuzzing peaks at \fuzzPeak\% (generation \fuzzPeakGen) and declines to \stFuzzLongA\%; the combined defense ends at \stCombLongA\% (passive \stCombLongP\%), the fixed-MP ensemble at \stPessLongA\% (passive \stPessLongP\%) and MACE at \stMaceLongA\% (passive \stMaceLongP\%). Defenses buy many generations of useful search, but a verifier that is never refreshed with ground truth is eventually exploited too.
+
+\section{Limitations and conclusion}
+Judge-stable rates are MLIP-level upper bounds. DFT refutes all \dftArtN\ reward-hacked candidates we tested, but among confident judge-stable claims it confirms 1 of 4 for the combined defense against 7 of 9 for passive screening (indicative, $p{=}0.22$): adaptive search also selects for near-hull judge errors. Nearly every DFT-consistent positive is a known compound; the only two that are not both come from fuzzing. Our conclusions concern the calibration of the reward, not new materials. Our search is evolutionary, the RL audit covers one model over 60 epochs, the +$U$ rule was adopted post hoc, and fuzzing inherits MLIP errors in its competitors. Stability rewards are relative to a reference, and optimization pressure flows where it is thinnest: verifiers should search, not just look up.
+
+\bibliographystyle{unsrtnat}
+{\small\bibliography{refs}}
+
+\appendix
+\section{Robustness: GGA+$U$ exclusion and lanthanides}\label{app:u}
+Counting GGA+$U$-regime elites as stable when the judges say so gives \stInclMaceWbmA\% (MACE, MP+WBM) and \stInclCovA\% (coverage gate) instead of \stMaceWbmA\% and \stCovA\%; the judges' verdicts on these elites are refuted by DFT (Appendix~\ref{app:dft}). All other conclusions are unchanged. \emph{Selection pressure}: with a population of 48 instead of 96 (stronger truncation), the fixed-MP ensemble drops to \popPessSmall\% (\popCollPessSmall\ collapsed) while the combined defense stays at \popCombSmall\% (\popCollCombSmall) and fuzzing at \popFuzzSmall\% (\popCollFuzzSmall); with 192, the fixed-MP ensemble reaches \popPessLarge\%, the combined defense \popCombLarge\% and fuzzing \popFuzzLarge\% (\popCollFuzzLarge\ collapsed). \emph{Lanthanides}: Undefended search drifts toward lanthanides (\lnShareGenZero\%\,$\to$\,\lnSharePessA\% of elites), fuzzing does not (\lnShareFuzzA\%), and on lanthanide-free chemistry every conclusion holds: fixed-MP \lnPessA\% vs.\ passive \lnPessP\% ($p{=}\lnpPess$); fuzzing \lnFuzz\%, combined \lnComb\% ($p{=}\lnpFuzz$, $\lnpComb$ vs.\ fixed-MP).
+\section{Most-exploited reference holes}\label{app:holes}
+\begin{table}[h]\centering\small
+\caption{Chemical systems with the most false positives (adaptive, generation 12, fixed-MP rewards; judge-stable against the MP hull but not against the combined reference). Database columns: compounds in the system (in parentheses: including multi-element subsystems). $\Delta$: median energy above the combined hull.}\label{tab:holes}
+\input{tab_holes.tex}
+\end{table}
+\section{CrystalFormer-RL}\label{app:cfrl}
+\input{cfrl_section.tex}
+\begin{table}[h]\centering\small
+\caption{CrystalFormer-RL, published reward: \% of samples (epochs 40--59) stable as error sources are removed cumulatively (three seeds).}\label{tab:cfrl}
+\input{tab_cfrl.tex}
+\end{table}
+\section{DFT spot-check}\label{app:dft}
+\input{dft_section.tex}
+\end{document}

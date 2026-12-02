@@ -1,0 +1,156 @@
+\begin{thebibliography}{24}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Zeni et~al.(2025)]{mattergen}
+Claudio Zeni et~al.
+\newblock A generative model for inorganic materials design.
+\newblock \emph{Nature}, 639:\penalty0 624--632, 2025.
+
+\bibitem[Cao and Wang(2025)]{crystalformerrl}
+Zhendong Cao and Lei Wang.
+\newblock Reinforcement fine-tuning for materials design.
+\newblock \emph{arXiv:2504.02367}, 2025.
+\newblock VERIFY authors; also Phys. Rev. B.
+
+\bibitem[che(2026)]{chemeleon2rl}
+Guiding generative models to uncover diverse and novel crystals via
+  reinforcement learning.
+\newblock \emph{Nature Machine Intelligence}, 2026.
+\newblock arXiv:2511.07158; VERIFY authors.
+
+\bibitem[csu(2025)]{csun}
+csun.
+\newblock \emph{arXiv:2510.12405}, 2025.
+\newblock VERIFY title and authors.
+
+\bibitem[Riebesell et~al.(2025)Riebesell, Goodall, Benner, Chiang, Deng, Ceder,
+  Asta, Lee, Jain, and Persson]{matbench}
+Janosh Riebesell, Rhys E.~A. Goodall, Philipp Benner, Yuan Chiang, Bowen Deng,
+  Gerbrand Ceder, Mark Asta, Alpha~A. Lee, Anubhav Jain, and Kristin~A.
+  Persson.
+\newblock A framework to evaluate machine learning crystal stability
+  predictions.
+\newblock \emph{Nature Machine Intelligence}, 2025.
+
+\bibitem[Jain et~al.(2013)Jain, Ong, Hautier, Chen, Richards, Dacek, Cholia,
+  Gunter, Skinner, Ceder, and Persson]{mp}
+Anubhav Jain, Shyue~Ping Ong, Geoffroy Hautier, Wei Chen, William~Davidson
+  Richards, Stephen Dacek, Shreyas Cholia, Dan Gunter, David Skinner, Gerbrand
+  Ceder, and Kristin~A. Persson.
+\newblock Commentary: The {Materials Project}: A materials genome approach to
+  accelerating materials innovation.
+\newblock \emph{APL Materials}, 1:\penalty0 011002, 2013.
+
+\bibitem[Gao et~al.(2023)Gao, Schulman, and Hilton]{gao2023scaling}
+Leo Gao, John Schulman, and Jacob Hilton.
+\newblock Scaling laws for reward model overoptimization.
+\newblock In \emph{ICML}, 2023.
+
+\bibitem[Skalse et~al.(2022)Skalse, Howe, Krasheninnikov, and
+  Krueger]{skalse2022}
+Joar Skalse, Nikolaus H.~R. Howe, Dmitrii Krasheninnikov, and David Krueger.
+\newblock Defining and characterizing reward hacking.
+\newblock In \emph{NeurIPS}, 2022.
+
+\bibitem[Smith and Winkler(2006)]{smith2006}
+James~E. Smith and Robert~L. Winkler.
+\newblock The optimizer's curse: Skepticism and postdecision surprise in
+  decision analysis.
+\newblock \emph{Management Science}, 52\penalty0 (3):\penalty0 311--322, 2006.
+
+\bibitem[fuz(2026)]{fuzzrlvr}
+Fuzzing {RLVR} verifiers.
+\newblock \emph{arXiv:2606.01066}, 2026.
+\newblock VERIFY title and authors.
+
+\bibitem[lea(2026)]{leaky}
+Leaky reward suite.
+\newblock \emph{arXiv:2607.11022}, 2026.
+\newblock VERIFY title and authors.
+
+\bibitem[rob(2026)]{robusttests}
+{RobustTests}.
+\newblock \emph{arXiv:2608.24135}, 2026.
+\newblock VERIFY title and authors.
+
+\bibitem[lem(2025)]{lematgenbench}
+{LeMat-GenBench}: A unified evaluation framework for crystal generative models.
+\newblock \emph{arXiv:2512.04562}, 2025.
+\newblock VERIFY authors.
+
+\bibitem[Bartel et~al.(2020)Bartel, Trewartha, Wang, Dunn, Jain, and
+  Ceder]{bartel2020}
+Christopher~J. Bartel, Amalie Trewartha, Qi~Wang, Alexander Dunn, Anubhav Jain,
+  and Gerbrand Ceder.
+\newblock A critical examination of compound stability predictions from
+  machine-learned formation energies.
+\newblock \emph{npj Computational Materials}, 6:\penalty0 97, 2020.
+
+\bibitem[Batatia et~al.(2023)]{mace}
+Ilyes Batatia et~al.
+\newblock A foundation model for atomistic materials chemistry.
+\newblock \emph{arXiv:2401.00096}, 2023.
+
+\bibitem[Deng et~al.(2023)Deng, Zhong, Jun, Riebesell, Han, Bartel, and
+  Ceder]{chgnet}
+Bowen Deng, Peichen Zhong, KyuJung Jun, Janosh Riebesell, Kevin Han,
+  Christopher~J. Bartel, and Gerbrand Ceder.
+\newblock {CHGNet} as a pretrained universal neural network potential for
+  charge-informed atomistic modelling.
+\newblock \emph{Nature Machine Intelligence}, 5:\penalty0 1031--1041, 2023.
+
+\bibitem[Wang et~al.(2021{\natexlab{a}})Wang, Kingsbury, McDermott, Horton,
+  Jain, Ong, Dwaraknath, and Persson]{mp2020}
+Amalie Wang, Ryan Kingsbury, Matthew McDermott, Matthew Horton, Anubhav Jain,
+  Shyue~Ping Ong, Shyam Dwaraknath, and Kristin~A. Persson.
+\newblock A framework for quantifying uncertainty in {DFT} energy corrections.
+\newblock \emph{Scientific Reports}, 11:\penalty0 15496, 2021{\natexlab{a}}.
+
+\bibitem[Wang et~al.(2021{\natexlab{b}})Wang, Botti, and Marques]{wbm}
+Hai-Chen Wang, Silvana Botti, and Miguel A.~L. Marques.
+\newblock Predicting stable crystalline compounds using chemical similarity.
+\newblock \emph{npj Computational Materials}, 7:\penalty0 12,
+  2021{\natexlab{b}}.
+
+\bibitem[Rhodes et~al.(2025)]{orb}
+Benjamin Rhodes et~al.
+\newblock Orb-v3: atomistic simulation at scale.
+\newblock \emph{arXiv:2504.06231}, 2025.
+\newblock VERIFY.
+
+\bibitem[Yang et~al.(2024)]{mattersim}
+Han Yang et~al.
+\newblock {MatterSim}: A deep learning atomistic model across elements,
+  temperatures and pressures.
+\newblock \emph{arXiv:2405.04967}, 2024.
+
+\bibitem[Schmidt et~al.(2024)Schmidt, Cerqueira, Romero, Loew, J{\"a}ger, Wang,
+  Botti, and Marques]{alexandria}
+Jonathan Schmidt, Tiago F.~T. Cerqueira, Aldo~H. Romero, Antoine Loew, Fabian
+  J{\"a}ger, Hai-Chen Wang, Silvana Botti, and Miguel A.~L. Marques.
+\newblock Improving machine-learning models in materials science through large
+  datasets.
+\newblock \emph{Materials Today Physics}, 48:\penalty0 101560, 2024.
+
+\bibitem[Warford et~al.(2026)Warford, Thiemann, and Cs{\'a}nyi]{warford}
+Thomas Warford, Fabian~L. Thiemann, and G{\'a}bor Cs{\'a}nyi.
+\newblock Better without {U}.
+\newblock \emph{arXiv:2601.21056}, 2026.
+\newblock Machine Learning: Science and Technology; VERIFY full title.
+
+\bibitem[Pettifor(1984)]{pettifor}
+D.~G. Pettifor.
+\newblock A chemical scale for crystal-structure maps.
+\newblock \emph{Solid State Communications}, 51:\penalty0 31--34, 1984.
+
+\bibitem[Glawe et~al.(2016)Glawe, Sanna, Gross, and Marques]{glawe}
+Henning Glawe, Antonio Sanna, E.~K.~U. Gross, and Miguel A.~L. Marques.
+\newblock The optimal one dimensional periodic table: a modified {Pettifor}
+  chemical scale from data mining.
+\newblock \emph{New Journal of Physics}, 18:\penalty0 093011, 2016.
+
+\end{thebibliography}

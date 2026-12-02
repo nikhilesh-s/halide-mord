@@ -1,0 +1,1 @@
+{"id": "cand_U2_tier2_Fe4Mo3F4_e90", "role": "candidate", "formula": "Fe4Mo3F4", "natoms": 11, "magnetic": true, "kpts": [9, 9, 1], "kspacing": 0.25, "calc": "vc-relax", "ecut": [90.0, 1080.0], "returncode": 0, "seconds": 10624.18806552887, "bfgs_converged": false, "scf_failed": true, "error": "AssertionError(((2, 0), 41))"}

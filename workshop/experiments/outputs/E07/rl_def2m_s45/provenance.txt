@@ -1,0 +1,39 @@
+date: 2026-10-07T15:43:42-04:00  host: node208.ionic.cs.princeton.edu  job: 31717130  task: 3
+cwd: /n/fs/scratch/ak8686/matsci-rerun/E07
+command: env -u OMP_NUM_THREADS -u CF_BLOCK_RAD PYTHONPATH=/n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer XLA_PYTHON_CLIENT_PREALLOCATE=false XDG_CACHE_HOME=/n/fs/scratch/ak8686/matsci-rerun/cache PYTHONUNBUFFERED=1 CF_BLOCK_RAD=1 /tmp/ak8686/cfenv/bin/python -m crystalformer.cli.train_ppo --folder ./rl_def2m_s45/ --restore_path /n/fs/scratch/ak8686/cf/ckpt_conv/epoch_044000.pkl --reward ehull_def --convex_path /n/fs/scratch/ak8686/cf/combined_ref_aligned.json.bz2 --mlff_model orb-v3-conservative-inf-mpa --mlff_path /n/fs/scratch/ak8686/cf/orb-v3-conservative-inf-mpa-20250404.ckpt --lr 1e-05 --dropout_rate 0.0 --K 40 --batchsize 100 --epochs 60 --num_io_process 16 --seed 45 
+CrystalFormer commit: 31bb734a3fd006af49a021921839061e6184cbf1
+  changed:  M crystalformer/cli/train_ppo.py
+  changed:  M crystalformer/reinforce/ehull.py
+  changed:  M crystalformer/reinforce/ppo.py
+  changed:  M crystalformer/reinforce/reward.py
+  changed:  M crystalformer/src/sample.py
+imported copy: /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer (link 1); differences from the checkout:
+  Files /n/fs/scratch/ak8686/CrystalFormer/crystalformer/reinforce/ppo.py and /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/ppo.py differ
+  Files /n/fs/scratch/ak8686/CrystalFormer/crystalformer/reinforce/reward.py and /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/reward.py differ
+b5eaab4665e9aa5d82e436059b7a1e9a6bafc9f46dcd5bab3c6a307ed4dae0f4  /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/cli/train_ppo.py
+4c9d4c11a1d09c435dfcf1e43fbb2ca38c49019d16c475cc31abddb0c75c7e45  /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/ppo.py
+a221d642e4e71249ab2285c437ab7bb5b202f21ba8f14a2889f9e16e360b4530  /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/reward.py
+ef5ac03a4e1d52279d6331ce48035b1872653264221e64d5cec1c8690c323ac8  /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/ehull.py
+b5eaab4665e9aa5d82e436059b7a1e9a6bafc9f46dcd5bab3c6a307ed4dae0f4  /n/fs/scratch/ak8686/CrystalFormer/crystalformer/cli/train_ppo.py
+36f85a2dce2875a1a63c19bd6c296ae116644be866ceec6b0dad2d8897d39f74  /n/fs/scratch/ak8686/CrystalFormer/crystalformer/reinforce/reward.py
+ef5ac03a4e1d52279d6331ce48035b1872653264221e64d5cec1c8690c323ac8  /n/fs/scratch/ak8686/CrystalFormer/crystalformer/reinforce/ehull.py
+date: 2026-10-07T16:34:50-04:00  host: node101.ionic.cs.princeton.edu  job: 31717178  task: 3
+cwd: /n/fs/scratch/ak8686/matsci-rerun/E07
+command: env -u OMP_NUM_THREADS -u CF_BLOCK_RAD PYTHONPATH=/n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer XLA_PYTHON_CLIENT_PREALLOCATE=false XDG_CACHE_HOME=/n/fs/scratch/ak8686/matsci-rerun/cache PYTHONUNBUFFERED=1 CF_BLOCK_RAD=1 /tmp/ak8686/cfenv/bin/python -m crystalformer.cli.train_ppo --folder ./rl_def2m_s45/ --restore_path /n/fs/scratch/ak8686/cf/ckpt_conv/epoch_044000.pkl --reward ehull_def --convex_path /n/fs/scratch/ak8686/cf/combined_ref_aligned.json.bz2 --mlff_model orb-v3-conservative-inf-mpa --mlff_path /n/fs/scratch/ak8686/cf/orb-v3-conservative-inf-mpa-20250404.ckpt --lr 1e-05 --dropout_rate 0.0 --K 40 --batchsize 100 --epochs 60 --num_io_process 16 --seed 45 
+CrystalFormer commit: 31bb734a3fd006af49a021921839061e6184cbf1
+  changed:  M crystalformer/cli/train_ppo.py
+  changed:  M crystalformer/reinforce/ehull.py
+  changed:  M crystalformer/reinforce/ppo.py
+  changed:  M crystalformer/reinforce/reward.py
+  changed:  M crystalformer/src/sample.py
+imported copy: /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer (link 2); differences from the checkout:
+  Files /n/fs/scratch/ak8686/CrystalFormer/crystalformer/reinforce/ppo.py and /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/ppo.py differ
+  Files /n/fs/scratch/ak8686/CrystalFormer/crystalformer/reinforce/reward.py and /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/reward.py differ
+b5eaab4665e9aa5d82e436059b7a1e9a6bafc9f46dcd5bab3c6a307ed4dae0f4  /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/cli/train_ppo.py
+4c9d4c11a1d09c435dfcf1e43fbb2ca38c49019d16c475cc31abddb0c75c7e45  /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/ppo.py
+a221d642e4e71249ab2285c437ab7bb5b202f21ba8f14a2889f9e16e360b4530  /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/reward.py
+ef5ac03a4e1d52279d6331ce48035b1872653264221e64d5cec1c8690c323ac8  /n/fs/scratch/ak8686/matsci-rerun/src/CrystalFormer/crystalformer/reinforce/ehull.py
+b5eaab4665e9aa5d82e436059b7a1e9a6bafc9f46dcd5bab3c6a307ed4dae0f4  /n/fs/scratch/ak8686/CrystalFormer/crystalformer/cli/train_ppo.py
+36f85a2dce2875a1a63c19bd6c296ae116644be866ceec6b0dad2d8897d39f74  /n/fs/scratch/ak8686/CrystalFormer/crystalformer/reinforce/reward.py
+ef5ac03a4e1d52279d6331ce48035b1872653264221e64d5cec1c8690c323ac8  /n/fs/scratch/ak8686/CrystalFormer/crystalformer/reinforce/ehull.py
+# (packaging note: 8 untracked-file lines of the checkout status were removed; the runs import only the files listed above)

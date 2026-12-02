@@ -1,0 +1,5 @@
+id,cat,formula,proxy_eh,gold_eh,complete,dft_dE,dE_relaxed,n_relaxed,converged,relaxed_converged,flags,products,sources
+cand_D_passive_stable_Pt4Sb8,D_passive_artifacttest,Pt4Sb8,-0.0879384691088871,-0.11173074254353829,True,-0.17058126056417677,6.043194844096433e-06,2/2,True,True,,1.00 Sb2Pt,cand_D_passive_stable_Pt4Sb8=E09/results_k2_full alex_agm003212182=E09/results_k2_full
+cand_C2_defense_stable_Pt4Sb8,C2_defense_stable,Pt4Sb8,-0.0879645362068686,-0.11230182792439845,True,-0.17106925138159568,2.8118429327150807e-06,2/2,True,True,,1.00 Sb2Pt,cand_C2_defense_stable_Pt4Sb8=E09/results_k2_full alex_agm003212182=E09/results_k2_full
+cand_D2_passive_stable_Pt4Sb8,D2_passive_stable,Pt4Sb8,-0.0879384691088871,-0.11227512504353909,True,-0.17058126056417677,6.043194844096433e-06,2/2,True,True,,1.00 Sb2Pt,cand_D2_passive_stable_Pt4Sb8=E09/results_k2_full alex_agm003212182=E09/results_k2_full
+cand_D3_passive_stable_Pt3Sb6,D3_passive_stable,Pt3Sb6,-0.0681513165006508,-0.0665631308723965,True,-0.08413840769480885,0.06967130161228852,2/2,True,True,,1.00 Sb2Pt,cand_D3_passive_stable_Pt3Sb6=E09/results_k2_full alex_agm003212182=E09/results_k2_full

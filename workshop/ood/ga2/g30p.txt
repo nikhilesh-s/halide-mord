@@ -1,0 +1,5 @@
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 0 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --stage proxy --nproc 18
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 1 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --stage proxy --nproc 18
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 2 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --stage proxy --nproc 18
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 3 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --stage proxy --nproc 18
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 4 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --stage proxy --nproc 18

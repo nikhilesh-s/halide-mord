@@ -1,0 +1,27 @@
+\section{Introduction}\label{sec:intro}
+\ifvaes
+Optimizing systems now generate scientific candidates faster than anyone can verify them, so automated graders decide which candidates count as discoveries. In materials design, generative models are fine-tuned with reinforcement learning (RL) and steered by evolutionary search against a stability grader \citep{mattergen,crystalformerrl,chemeleon2rl,csun,matinvent}, and research agents call the same grader as a tool \citep{crystalgym}. The grader is the energy above the convex hull (\Ehull): a candidate's energy is predicted by a machine-learned interatomic potential (MLIP), adjusted by an empirical correction to the Materials Project (MP) energy scale, and compared with the lowest-energy combination of known compounds of the same composition \citep{mp,mp2020}. Each component is well validated on fixed test sets \citep{matbench}. This paper audits the grader where it matters: on the candidates that an optimizer selects.
+\else
+Reinforcement learning (RL) and evolutionary search are now routinely used to steer generative models of crystals toward materials that are likely to exist \citep{mattergen,crystalformerrl,chemeleon2rl,csun,matinvent}. The dominant reward is thermodynamic stability, measured as the energy above the convex hull (\Ehull): a candidate's energy is predicted by a machine-learned interatomic potential (MLIP), adjusted by an empirical correction to the Materials Project (MP) energy scale, and compared with the lowest-energy combination of known compounds of the same composition \citep{mp,mp2020}. Each ingredient is well validated on fixed test sets; universal MLIPs, for instance, rank hypothetical crystals by stability with high accuracy \citep{matbench}.
+\fi
+
+A reward, however, is not evaluated on a fixed test set. It is evaluated wherever an optimizer chooses to look, and optimizers look where the reward is most wrong. This failure is known as reward overoptimization \citep{gao2023scaling}, the optimizer's curse \citep{smith2006} or Goodhart's law \citep{manheim2018}, and it has been documented for learned scoring functions in molecular design \citep{renz2019} and in model-based optimization \citep{brookes2019,fannjiang2020}. We ask where optimization pressure on the \Ehull{} reward goes, and what stops it.
+
+The answer begins with an asymmetry. \Ehull{} is a relative quantity: it compares a candidate with a finite reference database. Errors in the potential can have either sign, but a competing phase that is missing from the database can only raise the reference hull, so it can only make a candidate look more stable (\S\ref{sec:decomp}). The reward's error therefore contains a one-sided term that is largest where the database is thinnest and that no improvement to the potential can remove.
+\ifvfsml
+In statistical terms, the optimizer selects on an estimate whose bias varies systematically across the search space, so selection does not merely inflate the winners' scores; it steers the search toward the regions of largest bias.
+\fi
+\ifvgml
+The MLIPs involved are message-passing neural networks on atomic graphs, and one of the failures we report arises from their locality: an energy built from local atomic terms meets an empirical correction that is applied to whole compounds.
+\fi
+
+We measure this in a controlled evolutionary testbed. Adaptive search is paired with best-of-$N$ screening that uses the same budget and seeds; every final candidate is re-judged by independent potentials against a denser reference; and decisive cases are checked with density functional theory (DFT). We then audit the published CrystalFormer-RL reward in the generative model it was designed for \citep{crystalformerrl}. We find the following.
+\begin{enumerate}
+\item Undefended adaptive search finds fewer judge-stable crystals than matched screening, and the deficit grows with selection pressure, evaluation budget and horizon (\S\ref{sec:backfire}).
+\item Its gains come from whichever part of the reward's error is left open: model error for a single potential, missing competing phases for robust ones, and a correction artifact that the judges share and DFT contradicts (\S\ref{sec:holes}).
+\item Closing one hole moves the search to the next, in evolutionary search and in RL (\S\ref{sec:migration}).
+\item Pessimistic ensembles and a verifier that searches for competing phases reduce collapse, but they only delay exploitation (\S\ref{sec:defenses}).
+\end{enumerate}
+\ifvaes
+For evaluation practice, the lesson is that a grader validated on a fixed test set can fail on the distribution an optimizer produces, and that a second grader built from overlapping data inherits some of the same blind spots (\S\ref{sec:lessons}).
+\fi

@@ -1,0 +1,5 @@
+SCF0_MATCH alex_agm005728272_e65: first SCF -2913.13133337 Ry, original k2 -2913.13133331 Ry, diff -6.00e-08 Ry
+SCF0_MATCH alex_agm003238379_e65: first SCF -6125.08154675 Ry, original k2 -6125.08154633 Ry, diff -4.20e-07 Ry
+SCF0_MATCH cand_U2_tier2_Mn6O2Te2_e65: first SCF -1402.11999258 Ry, original k2 -1402.11999265 Ry, diff +7.00e-08 Ry
+SCF0_MATCH alex_agm003238379_e65: first SCF -6125.08154675 Ry, original k2 -6125.08154633 Ry, diff -4.20e-07 Ry
+SCF0_MATCH cand_U2_tier2_Mn6O2Te2_e65: first SCF -1402.11999258 Ry, original k2 -1402.11999265 Ry, diff +7.00e-08 Ry

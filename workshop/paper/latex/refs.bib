@@ -1,0 +1,451 @@
+% refs.bib -- verified 2026-09-29 against arXiv abstract pages (arxiv.org/abs/<id>),
+% publisher pages (nature.com, proceedings.mlr.press, proceedings.neurips.cc,
+% proceedings.iclr.cc, colmweb.org) and, where the publisher page blocked automated access
+% (APS, AIP, IOP, RSC, Elsevier, INFORMS, Springer), the DOI registry record (Crossref) plus
+% web-search snippets of the publisher page.
+% Author lists with more than 12 authors: first 10 authors, then "and others".
+
+% ======================================================================
+% arXiv-identified entries
+% ======================================================================
+
+@article{crystalformerrl,
+  author        = {Cao, Zhendong and Wang, Lei},
+  title         = {Reinforcement fine-tuning for materials design},
+  journal       = {Physical Review B},
+  volume        = {113},
+  pages         = {024106},
+  year          = {2026},
+  doi           = {10.1103/45zh-44bg},
+  eprint        = {2504.02367},
+  archivePrefix = {arXiv}
+}
+
+@article{chemeleon2rl,
+  author        = {Park, Hyunsoo and Walsh, Aron},
+  title         = {Guiding generative models to uncover diverse and novel crystals via reinforcement learning},
+  journal       = {Nature Machine Intelligence},
+  volume        = {8},
+  number        = {7},
+  pages         = {1087--1099},
+  year          = {2026},
+  doi           = {10.1038/s42256-026-01262-4},
+  eprint        = {2511.07158},
+  archivePrefix = {arXiv}
+}
+
+@article{csun,
+  author        = {Negishi, Masahiro and Park, Hyunsoo and Mastej, Kinga Oliwia and Walsh, Aron},
+  title         = {Continuous {SUN} (stable, unique, and novel) metric for generative modeling of inorganic crystals},
+  journal       = {Machine Learning: Science and Technology},
+  volume        = {7},
+  number        = {3},
+  pages         = {035064},
+  year          = {2026},
+  doi           = {10.1088/2632-2153/ae7d85},
+  eprint        = {2510.12405},
+  archivePrefix = {arXiv}
+}
+
+% An earlier workshop version with a different title ("LeMat-GenBench: Bridging the gap between
+% crystal generation and materials discovery") appeared at the NeurIPS 2025 AI4Mat workshop;
+% no archival journal/conference version of this arXiv paper was found.
+@misc{lematgenbench,
+  author        = {Betala, Siddharth and Gleason, Samuel P. and Ramlaoui, Ali and Xu, Andy and Channing, Georgia and Levy, Daniel and Fourrier, Cl{\'e}mentine and Kazeev, Nikita and Joshi, Chaitanya K. and Kaba, S{\'e}kou-Oumar and others},
+  title         = {{LeMat-GenBench}: A Unified Evaluation Framework for Crystal Generative Models},
+  howpublished  = {arXiv:2512.04562},
+  year          = {2025},
+  eprint        = {2512.04562},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2512.04562}
+}
+
+@article{warford,
+  author        = {Warford, Thomas and Thiemann, Fabian L. and Cs{\'a}nyi, G{\'a}bor},
+  title         = {Better without {$U$}: impact of selective {Hubbard} {$U$} correction on foundational {MLIPs}},
+  journal       = {Machine Learning: Science and Technology},
+  volume        = {7},
+  number        = {3},
+  pages         = {035033},
+  year          = {2026},
+  doi           = {10.1088/2632-2153/ae6be5},
+  eprint        = {2601.21056},
+  archivePrefix = {arXiv}
+}
+
+% Title on the arXiv abstract page lacks a space after the colon ("Bug:Fuzzing"); the PDF has it.
+@misc{fuzzrlvr,
+  author        = {Ray, Jaideep},
+  title         = {Before the Model Learns the Bug: Fuzzing {RLVR} Verifiers},
+  howpublished  = {arXiv:2606.01066},
+  year          = {2026},
+  eprint        = {2606.01066},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2606.01066}
+}
+
+@misc{leaky,
+  author        = {Zhang, Chuyifei},
+  title         = {When the Reward Suite Is Leaky: A Preregistered Causal Contrast of Natural Verifier False Positives in {RLVR}},
+  howpublished  = {arXiv:2607.11022},
+  year          = {2026},
+  eprint        = {2607.11022},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2607.11022}
+}
+
+% Unverified: EMNLP 2026 proceedings version (booktitle, pages). Acceptance is stated only in
+% the arXiv comments ("Accepted by EMNLP 2026"); the conference (Oct 24-29, 2026) has not yet
+% taken place, so it is cited as a preprint.
+@misc{robusttests,
+  author        = {Zhang, Yiwen and Yan, Xiaodong and Huang, Zhenyu and Zhao, Deng and Jiang, Liang and Cui, Qing and Wen, Zujie and Zhang, Zhiqiang and Zhou, Jun},
+  title         = {Robust Code {RL} via Faulty-Code-Driven Test case Synthesis and Dense Reward Shaping},
+  howpublished  = {arXiv:2608.24135},
+  note          = {Accepted at EMNLP 2026},
+  year          = {2026},
+  eprint        = {2608.24135},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2608.24135}
+}
+
+@misc{orb,
+  author        = {Rhodes, Benjamin and Vandenhaute, Sander and {\v{S}}imkus, Vaidotas and Gin, James and Godwin, Jonathan and Duignan, Tim and Neumann, Mark},
+  title         = {{Orb-v3}: atomistic simulation at scale},
+  howpublished  = {arXiv:2504.06231},
+  year          = {2025},
+  eprint        = {2504.06231},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2504.06231}
+}
+
+@misc{mattersim,
+  author        = {Yang, Han and Hu, Chenxi and Zhou, Yichi and Liu, Xixian and Shi, Yu and Li, Jielan and Li, Guanzhi and Chen, Zekun and Chen, Shuizhou and Zeni, Claudio and others},
+  title         = {{MatterSim}: A Deep Learning Atomistic Model Across Elements, Temperatures and Pressures},
+  howpublished  = {arXiv:2405.04967},
+  year          = {2024},
+  eprint        = {2405.04967},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2405.04967}
+}
+
+@article{mace,
+  author        = {Batatia, Ilyes and Benner, Philipp and Chiang, Yuan and Elena, Alin M. and Kov{\'a}cs, D{\'a}vid P. and Riebesell, Janosh and Advincula, Xavier R. and Asta, Mark and Avaylon, Matthew and Baldwin, William J. and others},
+  title         = {A foundation model for atomistic materials chemistry},
+  journal       = {The Journal of Chemical Physics},
+  volume        = {163},
+  number        = {18},
+  pages         = {184110},
+  year          = {2025},
+  doi           = {10.1063/5.0297006},
+  eprint        = {2401.00096},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{eisenstein2023,
+  author        = {Eisenstein, Jacob and Nagpal, Chirag and Agarwal, Alekh and Beirami, Ahmad and D'Amour, Alexander and Dvijotham, Krishnamurthy Dj and Fisch, Adam and Heller, Katherine A. and Pfohl, Stephen R. and Ramachandran, Deepak and Shaw, Peter and Berant, Jonathan},
+  title         = {Helping or Herding? {Reward} Model Ensembles Mitigate but do not Eliminate Reward Hacking},
+  booktitle     = {First Conference on Language Modeling (COLM 2024)},
+  year          = {2024},
+  url           = {https://openreview.net/forum?id=5u1GpUkKtG},
+  eprint        = {2312.09244},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{coste2024,
+  author        = {Coste, Thomas and Anwar, Usman and Kirk, Robert and Krueger, David},
+  title         = {Reward Model Ensembles Help Mitigate Overoptimization},
+  booktitle     = {International Conference on Learning Representations (ICLR 2024)},
+  pages         = {50905--50931},
+  year          = {2024},
+  eprint        = {2310.02743},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{fannjiang2020,
+  author        = {Fannjiang, Clara and Listgarten, Jennifer},
+  title         = {Autofocused oracles for model-based design},
+  booktitle     = {Advances in Neural Information Processing Systems},
+  volume        = {33},
+  pages         = {12945--12956},
+  publisher     = {Curran Associates, Inc.},
+  year          = {2020},
+  eprint        = {2006.08052},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{brookes2019,
+  author        = {Brookes, David H. and Park, Hahnbeom and Listgarten, Jennifer},
+  title         = {Conditioning by adaptive sampling for robust design},
+  booktitle     = {Proceedings of the 36th International Conference on Machine Learning},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {97},
+  pages         = {773--782},
+  publisher     = {PMLR},
+  year          = {2019},
+  eprint        = {1901.10060},
+  archivePrefix = {arXiv}
+}
+
+@inproceedings{trabucco2021,
+  author        = {Trabucco, Brandon and Kumar, Aviral and Geng, Xinyang and Levine, Sergey},
+  title         = {Conservative Objective Models for Effective Offline Model-Based Optimization},
+  booktitle     = {Proceedings of the 38th International Conference on Machine Learning},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {139},
+  pages         = {10358--10368},
+  publisher     = {PMLR},
+  year          = {2021},
+  eprint        = {2107.06882},
+  archivePrefix = {arXiv}
+}
+
+@misc{manheim2018,
+  author        = {Manheim, David and Garrabrant, Scott},
+  title         = {Categorizing Variants of {Goodhart's} Law},
+  howpublished  = {arXiv:1803.04585},
+  year          = {2018},
+  eprint        = {1803.04585},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/1803.04585}
+}
+
+@article{szymanski2025,
+  author        = {Szymanski, Nathan J. and Bartel, Christopher J.},
+  title         = {Establishing baselines for generative discovery of inorganic crystals},
+  journal       = {Materials Horizons},
+  volume        = {12},
+  number        = {19},
+  pages         = {8000--8011},
+  year          = {2025},
+  doi           = {10.1039/d5mh00010f},
+  eprint        = {2501.02144},
+  archivePrefix = {arXiv}
+}
+
+% Unverified: journal version. The authors' Zenodo software record (Sep. 2026) states the
+% manuscript was "accepted by Nature Machine Intelligence", but no published article (volume,
+% pages, DOI) could be found, so it is cited as a preprint.
+@misc{matinvent,
+  author        = {Chen, Junwu and Guo, Jeff and Fako, Edvin and Schwaller, Philippe},
+  title         = {Accelerating inverse materials design using generative diffusion models with reinforcement learning},
+  howpublished  = {arXiv:2511.03112},
+  year          = {2025},
+  eprint        = {2511.03112},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2511.03112}
+}
+
+% An earlier version was presented at the ICLR 2025 AI4Mat workshop (non-archival); no archival
+% journal/conference version of this arXiv paper was found.
+@misc{crystalgym,
+  author        = {Govindarajan, Prashant and Reymond, Mathieu and Clavaud, Antoine and Phielipp, Mariano and Miret, Santiago and Chandar, Sarath},
+  title         = {{CrystalGym}: A New Benchmark for Materials Discovery Using Reinforcement Learning},
+  howpublished  = {arXiv:2509.23156},
+  year          = {2025},
+  eprint        = {2509.23156},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2509.23156}
+}
+
+@inproceedings{gao2023scaling,
+  author        = {Gao, Leo and Schulman, John and Hilton, Jacob},
+  title         = {Scaling Laws for Reward Model Overoptimization},
+  booktitle     = {Proceedings of the 40th International Conference on Machine Learning},
+  series        = {Proceedings of Machine Learning Research},
+  volume        = {202},
+  pages         = {10835--10866},
+  publisher     = {PMLR},
+  year          = {2023},
+  eprint        = {2210.10760},
+  archivePrefix = {arXiv}
+}
+
+% Title follows the paper PDF in the NeurIPS proceedings and arXiv ("Reward Hacking"); the
+% NeurIPS proceedings index/BibTeX lists the earlier title "Defining and Characterizing Reward Gaming".
+@inproceedings{skalse2022,
+  author        = {Skalse, Joar and Howe, Nikolaus H. R. and Krasheninnikov, Dmitrii and Krueger, David},
+  title         = {Defining and Characterizing Reward Hacking},
+  booktitle     = {Advances in Neural Information Processing Systems},
+  volume        = {35},
+  pages         = {9460--9471},
+  publisher     = {Curran Associates, Inc.},
+  year          = {2022},
+  doi           = {10.52202/068431-0687},
+  eprint        = {2209.13085},
+  archivePrefix = {arXiv}
+}
+
+% ======================================================================
+% Journal / classic entries
+% ======================================================================
+
+@article{mp,
+  author        = {Jain, Anubhav and Ong, Shyue Ping and Hautier, Geoffroy and Chen, Wei and Richards, William Davidson and Dacek, Stephen and Cholia, Shreyas and Gunter, Dan and Skinner, David and Ceder, Gerbrand and Persson, Kristin A.},
+  title         = {Commentary: The {Materials Project}: A materials genome approach to accelerating materials innovation},
+  journal       = {APL Materials},
+  volume        = {1},
+  number        = {1},
+  pages         = {011002},
+  year          = {2013},
+  doi           = {10.1063/1.4812323}
+}
+
+@article{mp2020,
+  author        = {Wang, Amanda and Kingsbury, Ryan and McDermott, Matthew and Horton, Matthew and Jain, Anubhav and Ong, Shyue Ping and Dwaraknath, Shyam and Persson, Kristin A.},
+  title         = {A framework for quantifying uncertainty in {DFT} energy corrections},
+  journal       = {Scientific Reports},
+  volume        = {11},
+  pages         = {15496},
+  year          = {2021},
+  doi           = {10.1038/s41598-021-94550-5}
+}
+
+@article{wbm,
+  author        = {Wang, Hai-Chen and Botti, Silvana and Marques, Miguel A. L.},
+  title         = {Predicting stable crystalline compounds using chemical similarity},
+  journal       = {npj Computational Materials},
+  volume        = {7},
+  pages         = {12},
+  year          = {2021},
+  doi           = {10.1038/s41524-020-00481-6}
+}
+
+@article{alexandria,
+  author        = {Schmidt, Jonathan and Cerqueira, Tiago F. T. and Romero, Aldo H. and Loew, Antoine and J{\"a}ger, Fabian and Wang, Hai-Chen and Botti, Silvana and Marques, Miguel A. L.},
+  title         = {Improving machine-learning models in materials science through large datasets},
+  journal       = {Materials Today Physics},
+  volume        = {48},
+  pages         = {101560},
+  year          = {2024},
+  doi           = {10.1016/j.mtphys.2024.101560}
+}
+
+@article{matbench,
+  author        = {Riebesell, Janosh and Goodall, Rhys E. A. and Benner, Philipp and Chiang, Yuan and Deng, Bowen and Ceder, Gerbrand and Asta, Mark and Lee, Alpha A. and Jain, Anubhav and Persson, Kristin A.},
+  title         = {A framework to evaluate machine learning crystal stability predictions},
+  journal       = {Nature Machine Intelligence},
+  volume        = {7},
+  number        = {6},
+  pages         = {836--847},
+  year          = {2025},
+  doi           = {10.1038/s42256-025-01055-1}
+}
+
+@article{chgnet,
+  author        = {Deng, Bowen and Zhong, Peichen and Jun, KyuJung and Riebesell, Janosh and Han, Kevin and Bartel, Christopher J. and Ceder, Gerbrand},
+  title         = {{CHGNet} as a pretrained universal neural network potential for charge-informed atomistic modelling},
+  journal       = {Nature Machine Intelligence},
+  volume        = {5},
+  number        = {9},
+  pages         = {1031--1041},
+  year          = {2023},
+  doi           = {10.1038/s42256-023-00716-3}
+}
+
+@article{mattergen,
+  author        = {Zeni, Claudio and Pinsler, Robert and Z{\"u}gner, Daniel and Fowler, Andrew and Horton, Matthew and Fu, Xiang and Wang, Zilong and Shysheya, Aliaksandra and Crabb{\'e}, Jonathan and Ueda, Shoko and others},
+  title         = {A generative model for inorganic materials design},
+  journal       = {Nature},
+  volume        = {639},
+  number        = {8055},
+  pages         = {624--632},
+  year          = {2025},
+  doi           = {10.1038/s41586-025-08628-5}
+}
+
+@article{gnome,
+  author        = {Merchant, Amil and Batzner, Simon and Schoenholz, Samuel S. and Aykol, Muratahan and Cheon, Gowoon and Cubuk, Ekin Dogus},
+  title         = {Scaling deep learning for materials discovery},
+  journal       = {Nature},
+  volume        = {624},
+  number        = {7990},
+  pages         = {80--85},
+  year          = {2023},
+  doi           = {10.1038/s41586-023-06735-9}
+}
+
+@article{bartel2020,
+  author        = {Bartel, Christopher J. and Trewartha, Amalie and Wang, Qi and Dunn, Alexander and Jain, Anubhav and Ceder, Gerbrand},
+  title         = {A critical examination of compound stability predictions from machine-learned formation energies},
+  journal       = {npj Computational Materials},
+  volume        = {6},
+  pages         = {97},
+  year          = {2020},
+  doi           = {10.1038/s41524-020-00362-y}
+}
+
+@article{jain2011,
+  author        = {Jain, Anubhav and Hautier, Geoffroy and Ong, Shyue Ping and Moore, Charles J. and Fischer, Christopher C. and Persson, Kristin A. and Ceder, Gerbrand},
+  title         = {Formation enthalpies by mixing {GGA} and {GGA+$U$} calculations},
+  journal       = {Physical Review B},
+  volume        = {84},
+  number        = {4},
+  pages         = {045115},
+  year          = {2011},
+  doi           = {10.1103/PhysRevB.84.045115}
+}
+
+% Volume 32-33 is the December 2019 issue; the article itself was published online in 2020.
+@article{renz2019,
+  author        = {Renz, Philipp and Van Rompaey, Dries and Wegner, J{\"o}rg Kurt and Hochreiter, Sepp and Klambauer, G{\"u}nter},
+  title         = {On failure modes in molecule generation and optimization},
+  journal       = {Drug Discovery Today: Technologies},
+  volume        = {32--33},
+  pages         = {55--63},
+  year          = {2019},
+  doi           = {10.1016/j.ddtec.2020.09.003}
+}
+
+@article{langevin2022,
+  author        = {Langevin, Maxime and Vuilleumier, Rodolphe and Bianciotto, Marc},
+  title         = {Explaining and avoiding failure modes in goal-directed generation of small molecules},
+  journal       = {Journal of Cheminformatics},
+  volume        = {14},
+  pages         = {20},
+  year          = {2022},
+  doi           = {10.1186/s13321-022-00601-y}
+}
+
+@article{smith2006,
+  author        = {Smith, James E. and Winkler, Robert L.},
+  title         = {The Optimizer's Curse: Skepticism and Postdecision Surprise in Decision Analysis},
+  journal       = {Management Science},
+  volume        = {52},
+  number        = {3},
+  pages         = {311--322},
+  year          = {2006},
+  doi           = {10.1287/mnsc.1050.0451}
+}
+
+@article{pettifor,
+  author        = {Pettifor, D. G.},
+  title         = {A chemical scale for crystal-structure maps},
+  journal       = {Solid State Communications},
+  volume        = {51},
+  number        = {1},
+  pages         = {31--34},
+  year          = {1984},
+  doi           = {10.1016/0038-1098(84)90765-8}
+}
+
+@article{glawe,
+  author        = {Glawe, Henning and Sanna, Antonio and Gross, E. K. U. and Marques, Miguel A. L.},
+  title         = {The optimal one dimensional periodic table: a modified {Pettifor} chemical scale from data mining},
+  journal       = {New Journal of Physics},
+  volume        = {18},
+  number        = {9},
+  pages         = {093011},
+  year          = {2016},
+  doi           = {10.1088/1367-2630/18/9/093011}
+}
+
+@article{efron1965,
+  author        = {Efron, Bradley},
+  title         = {Increasing Properties of {P}{\'o}lya Frequency Function},
+  journal       = {The Annals of Mathematical Statistics},
+  volume        = {36},
+  number        = {1},
+  pages         = {272--279},
+  year          = {1965},
+  doi           = {10.1214/aoms/1177700288}
+}

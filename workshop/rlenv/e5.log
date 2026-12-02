@@ -1,0 +1,32 @@
+/n/fs/scratch/ak8686/uvpython/cpython-3.11.13-linux-x86_64-gnu/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ne. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/n/fs/scratch/ak8686/uvpython/cpython-3.11.13-linux-x86_64-gnu/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for He. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/n/fs/scratch/ak8686/uvpython/cpython-3.11.13-linux-x86_64-gnu/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ar. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+candidates 60000 chemsys 33352
+truly stable base rate: 0.0423
+rho     0.00   0.25   0.50   1.00
+q                                
+0.001  0.117  0.100  0.117  0.550
+0.003  0.156  0.122  0.217  0.617
+0.010  0.157  0.207  0.325  0.588
+0.030  0.233  0.280  0.358  0.629
+0.100  0.265  0.306  0.390  0.423
+0.300  0.141  0.141  0.141  0.141
+rho     0.00   0.25   0.50   1.00
+q                                
+0.001  1.000  1.000  1.000  1.000
+0.003  1.000  1.000  1.000  1.000
+0.010  1.000  1.000  1.000  0.443
+0.030  0.901  0.729  0.512  0.169
+0.100  0.400  0.289  0.185  0.052
+0.300  0.163  0.112  0.070  0.019
+rho     0.00   0.25   0.50   1.00
+q                                
+0.001  0.108  0.086  0.053  0.000
+0.003  0.058  0.041  0.024  0.000
+0.010  0.036  0.025  0.008  0.000
+0.030  0.019  0.010  0.004  0.000
+0.100  0.011  0.007  0.002  0.000
+0.300  0.018  0.018  0.018  0.018

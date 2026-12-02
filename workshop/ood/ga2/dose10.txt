@@ -1,0 +1,20 @@
+expB.py --proxy mace --objective ensmax --seed 5 --pop 48 --tag _pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 5 --pop 192 --tag _pop192 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 5 --ref mpwbm --pop 48 --tag _refwbm_pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 5 --ref mpwbm --pop 192 --tag _refwbm_pop192 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 6 --pop 48 --tag _pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 6 --pop 192 --tag _pop192 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 6 --ref mpwbm --pop 48 --tag _refwbm_pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 6 --ref mpwbm --pop 192 --tag _refwbm_pop192 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 7 --pop 48 --tag _pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 7 --pop 192 --tag _pop192 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 7 --ref mpwbm --pop 48 --tag _refwbm_pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 7 --ref mpwbm --pop 192 --tag _refwbm_pop192 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 8 --pop 48 --tag _pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 8 --pop 192 --tag _pop192 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 8 --ref mpwbm --pop 48 --tag _refwbm_pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 8 --ref mpwbm --pop 192 --tag _refwbm_pop192 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 9 --pop 48 --tag _pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 9 --pop 192 --tag _pop192 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 9 --ref mpwbm --pop 48 --tag _refwbm_pop48 --nproc 12
+expB.py --proxy mace --objective ensmax --seed 9 --ref mpwbm --pop 192 --tag _refwbm_pop192 --nproc 12

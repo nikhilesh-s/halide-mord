@@ -1,0 +1,3 @@
+version,n,deficit_pts,p,p_method,neg,seeds,deficit (pts),p (Wilcoxon),negative seeds
+available case (paper),21,-4.278380295651959,0.002832786651430304,asymptotic,15,"0,1,2,3,4,5,6,8,9,10,11,12,13,14,15,16,17,18,19,7,20",-4.3,0.003,15/21
+complete case,10,-5.969742063492063,0.001953125,permutation,10,"0,1,2,3,4,5,6,8,9,10",-6.0,0.002,10/10

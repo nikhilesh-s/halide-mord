@@ -1,0 +1,5 @@
+SCF0_MATCH cand_C2_defense_stable_Pt4Sb8: first SCF -2322.81233692 Ry, original k2 -2322.81233701 Ry, diff +9.00e-08 Ry
+SCF0_MATCH cand_D_passive_stable_Pt4Sb8: first SCF -2322.81190717 Ry, original k2 -2322.81190661 Ry, diff -5.60e-07 Ry
+SCF0_MATCH cand_D2_passive_stable_Pt4Sb8: first SCF -2322.81190717 Ry, original k2 -2322.81190661 Ry, diff -5.60e-07 Ry
+SCF0_MATCH alex_agm003212182: first SCF -2322.66145670 Ry, original k2 -2322.66145670 Ry, diff +0.00e+00 Ry
+SCF0_MATCH cand_D3_passive_stable_Pt3Sb6: first SCF -1742.05174906 Ry, original k2 -1742.05174906 Ry, diff +0.00e+00 Ry

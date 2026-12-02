@@ -1,0 +1,21 @@
+run                      n | stable: adapt  pass  diff   p     | collapse(<5%): adapt pass | capture: adapt pass | model_err a/p | ref_err a/p
+chgnet_proxy            10 | 0.117 0.138 -0.020 0.641 | 0.60 0.20 | 0.93 0.48 | 0.084/0.054 | 0.699/0.143
+mace_ens                 3 | 0.130 0.167 -0.036 nan | 0.67 0.00 | 0.88 0.42 | 0.218/0.093 | 0.615/0.150
+mace_ensmax             10 | 0.133 0.172 -0.039 0.391 | 0.40 0.00 | 0.93 0.48 | 0.017/0.019 | 0.400/0.156
+mace_proxy               6 | 0.117 0.133 -0.016 0.625 | 0.33 0.17 | 0.41 0.61 | 4.293/0.418 | 0.278/0.177
+
+seed-level stable fraction vs generation (mean over seeds):
+gen                             0      2      4      8      12
+run                arm                                        
+chgnet_proxy       adaptive  0.067  0.138  0.167  0.117  0.117
+                   passive   0.067  0.089  0.102  0.138  0.138
+mace_ens           adaptive  0.052  0.094  0.135  0.141  0.130
+                   passive   0.052  0.130  0.172  0.177  0.167
+mace_ensmax        adaptive  0.062  0.089  0.136  0.139  0.133
+                   passive   0.062  0.105  0.122  0.153  0.172
+mace_ensmax_refwbm adaptive  0.062  0.047  0.062  0.031  0.141
+                   passive   0.062  0.062  0.062  0.125  0.219
+mace_proxy         adaptive  0.062  0.098  0.136  0.145  0.100
+                   passive   0.062  0.094  0.109  0.138  0.133
+mace_proxy_refwbm  adaptive  0.078  0.109  0.203  0.438  0.766
+                   passive   0.078  0.047  0.141  0.141  0.062

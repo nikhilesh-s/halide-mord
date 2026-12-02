@@ -1,0 +1,44 @@
+% Lifelong Agents Workshop @ AIAS 2026 (deadline 10 Oct 2026 AoE; OpenReview). Short paper, at most 5 pages of main
+% text excluding references and appendices; the main text must be self-contained. EasyChair template; double-blind;
+% non-archival.
+\documentclass{easychair}
+\usepackage[T1]{fontenc}
+\usepackage{amssymb,booktabs,microtype,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\newif\ifvfsml \newif\ifvaes \newif\ifvgml \newif\ifvajcai \newif\ifvlla \vllatrue
+\newcommand{\tablefont}{\footnotesize}
+\newcommand{\tabsep}{4pt}
+\newcommand{\figlocwidth}{\linewidth}
+\newcommand{\TabFloat}[3]{\begin{table}[t]\centering\caption{#2}\label{#1}\adjustbox{max width=\linewidth}{#3}\end{table}}
+\newcommand{\FigFloat}[3]{\begin{figure}[t]\centering#3\caption{#2}\label{#1}\end{figure}}
+\usepackage{placeins}
+\usepackage[font=small]{caption}
+\setlength{\emergencystretch}{1.5em}\raggedbottom
+\setlength{\textfloatsep}{10pt plus 2pt minus 4pt}\setlength{\floatsep}{8pt plus 2pt minus 2pt}\setlength{\abovecaptionskip}{4pt}
+\input{../../common/venue_common}
+\input{../../common/defs}
+\pendingfinaltrue% submission copy: E10/E11 text reads "running"/"not yet merged", which is true at submission
+\renewcommand{\codeStmtAnon}{Code and data will be released on acceptance.}% no anonymized archive exists yet, so do not promise one
+\title{\TITLE}
+\titlerunning{\SHORTTITLE}
+\author{Anonymous Author(s)}
+\authorrunning{Anonymous}
+\institute{}
+\begin{document}
+\maketitle
+\input{body}
+\FloatBarrier
+\bibliographystyle{plainnat}
+\BodyEnd
+\bibliography{../../common/refs}
+\appendix
+\input{../../common/app/testbed}
+\input{../../common/app/traj}
+\input{../../common/app/urule}
+\input{../../common/app/robust}
+\input{../../common/app/def}
+\input{../../common/app/decomp}
+\input{../../common/app/holes}
+\input{../../common/app/cfrl}
+\input{../../common/app/dft}
+\end{document}

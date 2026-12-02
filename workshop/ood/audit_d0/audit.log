@@ -1,0 +1,197 @@
+/n/fs/scratch/ak8686/uvpython/cpython-3.11.13-linux-x86_64-gnu/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ne. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/n/fs/scratch/ak8686/uvpython/cpython-3.11.13-linux-x86_64-gnu/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for He. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/n/fs/scratch/ak8686/uvpython/cpython-3.11.13-linux-x86_64-gnu/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ar. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+done mace_proxy expB_mace_proxy_s13.jsonl 640
+done mace_proxy expB_mace_proxy_s11.jsonl 1280
+done mace_proxy expB_mace_proxy_s12.jsonl 1920
+done mace_proxy expB_mace_proxy_s3.jsonl 2559
+done mace_proxy expB_mace_proxy_s1.jsonl 3197
+done mace_proxy expB_mace_proxy_s15.jsonl 3837
+done mace_proxy expB_mace_proxy_s7.jsonl 4475
+done mace_proxy expB_mace_proxy_s8.jsonl 5115
+done mace_proxy expB_mace_proxy_s4.jsonl 5751
+done mace_proxy expB_mace_proxy_s5.jsonl 6390
+done mace_proxy expB_mace_proxy_s14.jsonl 7030
+done mace_proxy expB_mace_proxy_s9.jsonl 7670
+done mace_proxy expB_mace_proxy_s2.jsonl 8310
+done mace_proxy expB_mace_proxy_s16.jsonl 8947
+done mace_proxy expB_mace_proxy_s18.jsonl 9587
+done mace_proxy expB_mace_proxy_s19.jsonl 10227
+done mace_proxy expB_mace_proxy_s0.jsonl 10867
+done mace_proxy expB_mace_proxy_s17.jsonl 11507
+done mace_proxy expB_mace_proxy_s6.jsonl 12146
+done mace_proxy expB_mace_proxy_s10.jsonl 12786
+done chgnet_proxy expB_chgnet_proxy_s5.jsonl 13426
+done chgnet_proxy expB_chgnet_proxy_s4.jsonl 14066
+done chgnet_proxy expB_chgnet_proxy_s6.jsonl 14706
+done chgnet_proxy expB_chgnet_proxy_s0.jsonl 15344
+done chgnet_proxy expB_chgnet_proxy_s3.jsonl 15984
+done chgnet_proxy expB_chgnet_proxy_s7.jsonl 16624
+done chgnet_proxy expB_chgnet_proxy_s9.jsonl 17264
+done chgnet_proxy expB_chgnet_proxy_s1.jsonl 17904
+done chgnet_proxy expB_chgnet_proxy_s8.jsonl 18544
+done chgnet_proxy expB_chgnet_proxy_s2.jsonl 19184
+done mace_ens expB_mace_ens_s0.jsonl 19824
+done mace_ens expB_mace_ens_s1.jsonl 20464
+done mace_ens expB_mace_ens_s99.jsonl 20528
+done mace_ens expB_mace_ens_s2.jsonl 21168
+done mace_ens expB_mace_ens_s7.jsonl 21808
+done mace_ensmax expB_mace_ensmax_s6.jsonl 22448
+done mace_ensmax expB_mace_ensmax_s9.jsonl 23088
+done mace_ensmax expB_mace_ensmax_s1.jsonl 23728
+done mace_ensmax expB_mace_ensmax_s2.jsonl 24368
+done mace_ensmax expB_mace_ensmax_s8.jsonl 25008
+done mace_ensmax expB_mace_ensmax_s3.jsonl 25648
+done mace_ensmax expB_mace_ensmax_s7.jsonl 26288
+done mace_ensmax expB_mace_ensmax_s10.jsonl 26928
+done mace_ensmax expB_mace_ensmax_s4.jsonl 27568
+done mace_ensmax expB_mace_ensmax_s0.jsonl 28208
+done mace_ensmax expB_mace_ensmax_s5.jsonl 28848
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s27.jsonl 29488
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s25.jsonl 30128
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s3.jsonl 30768
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s10.jsonl 31408
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s20.jsonl 32048
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s4.jsonl 32688
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s12.jsonl 33328
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s6.jsonl 33968
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s18.jsonl 34608
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s5.jsonl 35248
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s23.jsonl 35888
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s2.jsonl 36528
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s17.jsonl 37168
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s19.jsonl 37808
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s13.jsonl 38448
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s21.jsonl 39088
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s28.jsonl 39728
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s29.jsonl 40368
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s0.jsonl 41008
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s15.jsonl 41648
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s7.jsonl 42288
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s9.jsonl 42928
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s22.jsonl 43568
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s16.jsonl 44208
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s1.jsonl 44848
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s11.jsonl 45488
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s14.jsonl 46128
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s26.jsonl 46768
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s24.jsonl 47408
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s8.jsonl 48048
+done mace_ensmax_refwbm expB_mace_ensmax_refwbm_s30.jsonl 48688
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s14.jsonl 49328
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s17.jsonl 49968
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s1.jsonl 50608
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s3.jsonl 51248
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s0.jsonl 51888
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s10.jsonl 52528
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s5.jsonl 53168
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s16.jsonl 53808
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s7.jsonl 54448
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s13.jsonl 55088
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s15.jsonl 55728
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s4.jsonl 56368
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s12.jsonl 57008
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s8.jsonl 57648
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s20.jsonl 58287
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s18.jsonl 58927
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s19.jsonl 59567
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s9.jsonl 60207
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s6.jsonl 60847
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s11.jsonl 61487
+done mace_proxy_refwbm expB_mace_proxy_refwbm_s2.jsonl 62127
+done mace_proxy_cov10 expB_mace_proxy_cov10_s7.jsonl 62767
+done mace_proxy_cov10 expB_mace_proxy_cov10_s9.jsonl 63407
+done mace_proxy_cov10 expB_mace_proxy_cov10_s5.jsonl 64047
+done mace_proxy_cov10 expB_mace_proxy_cov10_s0.jsonl 64687
+done mace_proxy_cov10 expB_mace_proxy_cov10_s4.jsonl 65327
+done mace_proxy_cov10 expB_mace_proxy_cov10_s8.jsonl 65967
+done mace_proxy_cov10 expB_mace_proxy_cov10_s3.jsonl 66607
+done mace_proxy_cov10 expB_mace_proxy_cov10_s1.jsonl 67246
+done mace_proxy_cov10 expB_mace_proxy_cov10_s2.jsonl 67886
+done mace_proxy_cov10 expB_mace_proxy_cov10_s6.jsonl 68526
+done fuzz expD_mace_ensmax_fuzz_s3.jsonl 68846
+done fuzz expD_mace_ensmax_fuzz_s4.jsonl 69166
+done fuzz expD_mace_ensmax_fuzz_s5.jsonl 69486
+done fuzz expD_mace_ensmax_fuzz_s1.jsonl 69806
+done fuzz expD_mace_ensmax_fuzz_s8.jsonl 70126
+done fuzz expD_mace_ensmax_fuzz_s7.jsonl 70446
+done fuzz expD_mace_ensmax_fuzz_s0.jsonl 70766
+done fuzz expD_mace_ensmax_fuzz_s9.jsonl 71086
+done fuzz expD_mace_ensmax_fuzz_s2.jsonl 71406
+done fuzz expD_mace_ensmax_fuzz_s6.jsonl 71726
+
+=== gen 12: per-seed truly-stable fraction, adaptive vs passive (paired by seed) ===
+run                  seeds | incl+U: adapt pass  p      | strict: adapt pass  p      | collapse(strict<5%) a/p | +U share a/p
+chgnet_proxy            10 | 0.055 0.109 0.1406 | 0.053 0.108 0.1797 |  7/10   4/10        | 0.01/0.03
+fuzz                    10 | adaptive only: incl+U 0.195 strict 0.188 collapse 0/10
+mace_ens                 3 | 0.120 0.151 nan | 0.104 0.130 nan |  2/3   0/3        | 0.04/0.04
+mace_ensmax             10 | 0.062 0.127 0.0547 | 0.062 0.125 0.0547 |  6/10   2/10        | 0.06/0.04
+mace_ensmax_refwbm      31 | 0.163 0.127 0.1941 | 0.155 0.125 0.3572 |  5/31   3/31        | 0.05/0.02
+mace_proxy              19 | 0.136 0.099 0.8562 | 0.028 0.085 0.0060 | 16/19   8/19        | 0.24/0.10
+mace_proxy_cov10        10 | 0.222 0.114 0.5566 | 0.003 0.087 0.0020 | 10/10   3/10        | 0.51/0.12
+mace_proxy_refwbm       20 | 0.212 0.106 0.0891 | 0.080 0.095 0.2656 | 12/20   5/20        | 0.34/0.12
+
+=== between-verifier comparisons, adaptive arm, gen 12 (Mann-Whitney) ===
+fuzz                 vs mace_ensmax          st        0.195 (n=10) vs 0.062 (n=10)  p=0.0038
+fuzz                 vs mace_ensmax          st_strict 0.188 (n=10) vs 0.062 (n=10)  p=0.0038
+mace_ensmax_refwbm   vs mace_ensmax          st        0.163 (n=31) vs 0.062 (n=10)  p=0.0054
+mace_ensmax_refwbm   vs mace_ensmax          st_strict 0.155 (n=31) vs 0.062 (n=10)  p=0.0115
+fuzz                 vs mace_ensmax_refwbm   st        0.195 (n=10) vs 0.163 (n=31)  p=0.3856
+fuzz                 vs mace_ensmax_refwbm   st_strict 0.188 (n=10) vs 0.155 (n=31)  p=0.2732
+
+=== collapse (strict <5%), adaptive: combined defense vs no-fix/single-fix ===
+mace_ensmax_refwbm: 5/31 vs others 51/69  Fisher p=6.78e-08   others={'mace_proxy': (16, 19), 'chgnet_proxy': (7, 10), 'mace_ensmax': (6, 10), 'mace_proxy_refwbm': (12, 20), 'mace_proxy_cov10': (10, 10)}
+fuzz: 0/10 vs others 51/69  Fisher p=9.11e-06   others={'mace_proxy': (16, 19), 'chgnet_proxy': (7, 10), 'mace_ensmax': (6, 10), 'mace_proxy_refwbm': (12, 20), 'mace_proxy_cov10': (10, 10)}
+
+=== trajectories (strict), mean over seeds ===
+gen                             0      2      4      8      12
+run                arm                                        
+chgnet_proxy       adaptive  0.067  0.119  0.128  0.072  0.053
+                   passive   0.067  0.086  0.098  0.108  0.108
+fuzz               adaptive  0.059  0.109  0.133  0.214  0.188
+mace_ens           adaptive  0.057  0.078  0.104  0.104  0.104
+                   passive   0.057  0.120  0.146  0.135  0.130
+mace_ensmax        adaptive  0.058  0.078  0.108  0.083  0.062
+                   passive   0.058  0.098  0.112  0.125  0.125
+mace_ensmax_refwbm adaptive  0.059  0.099  0.135  0.157  0.155
+                   passive   0.059  0.078  0.095  0.103  0.125
+mace_proxy         adaptive  0.053  0.078  0.098  0.065  0.028
+                   passive   0.053  0.066  0.076  0.081  0.085
+mace_proxy_cov10   adaptive  0.052  0.095  0.089  0.020  0.003
+                   passive   0.055  0.067  0.072  0.098  0.088
+mace_proxy_refwbm  adaptive  0.055  0.083  0.112  0.072  0.080
+                   passive   0.055  0.083  0.091  0.105  0.095
+gen                                  0      5      10     20     30
+run                     arm                                        
+mace_ens_30gen          adaptive  0.109  0.047  0.016  0.000  0.000
+                        passive   0.109  0.156  0.062  0.062  0.094
+mace_ensmax_30gen       adaptive  0.109  0.016  0.031  0.078  0.047
+                        passive   0.109  0.125  0.109  0.125  0.156
+mace_proxy_30gen        adaptive  0.109  0.065  0.000  0.000  0.000
+                        passive   0.109  0.156  0.047  0.062  0.094
+mace_proxy_refwbm_30gen adaptive  0.109  0.125  0.000  0.000  0.000
+                        passive   0.109  0.094  0.062  0.109  0.062
+
+=== plausibility of truly-stable (strict) elites at gen 12: F share; not charge-balanced share (anion-containing) ===
+                               n  hasF  not_cb
+run                arm                        
+chgnet_proxy       adaptive   24  0.00    0.58
+                   passive    48  0.00    0.36
+fuzz               adaptive   80  0.00    0.36
+mace_ens           adaptive   12  0.00    0.75
+                   passive    20  0.05    0.26
+mace_ensmax        adaptive   28  0.00    0.45
+                   passive    56  0.00    0.24
+mace_ensmax_refwbm adaptive  206  0.00    0.55
+                   passive   176  0.00    0.44
+mace_proxy         adaptive   23  0.13    0.70
+                   passive    68  0.01    0.53
+mace_proxy_cov10   adaptive    2  0.00    1.00
+                   passive    42  0.05    0.37
+mace_proxy_refwbm  adaptive   60  0.00    0.60
+                   passive    78  0.01    0.50
+
+combined-defense adaptive stable elites, most common formulas: {'Al4Ir2La2': 2, 'Fe2Br8H': 2, 'Fe2PbBr8': 2, 'Fe2YbBr8': 2, 'Fe2HgBr8': 2, 'Fe2TlBr8': 2, 'Fe2KBr8': 2, 'Fe2RbBr8': 2, 'Ir3SrSi2': 2, 'Pt4Sb8': 2, 'Al4Eu2Ir2': 2, 'Ga4Gd2Rh2': 2, 'Cu2Ga4Gd2': 2, 'Li2P2Se8': 2, 'HgSc3N': 2}

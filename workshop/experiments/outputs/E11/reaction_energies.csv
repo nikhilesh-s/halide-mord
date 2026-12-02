@@ -1,0 +1,2 @@
+id,cat,formula,proxy_eh,gold_eh,complete,dft_dE,dE_relaxed,n_relaxed,converged,relaxed_converged,flags,products,sources
+cand_U2_tier2_Mn6O2Te2_e65,U2_tier2,Mn6O2Te2,nan,-0.31019552791446614,True,2.0319195249282984,-0.025513477492268066,2/4,True,True,,0.60 Mn3Te2O + 0.20 Mn + 0.20 MnO,cand_U2_tier2_Mn6O2Te2_e65=E11/results_k2_full alex_agm005728272_e65=E11/results_k2_full alex_agm003238379_e65=dft/results_k2 alex_agm002176638_e65=E11/results_k2

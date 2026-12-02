@@ -1,0 +1,123 @@
+ciEns|[-11.9, +1.1]|[-11.9, +0.1]
+ciFuzz|[+2.1, +11.8]|[+0.2, +8.3]
+ciMaceWbm|[-6.6, +4.6]|[-7.3, +3.6]
+ciMace|[-9.5, -2.2]|[-9.3, -2.3]
+ciPess|[-7.2, +1.2]|[-9.5, -2.6]
+ciPool|[-7.1, -1.9]|[-9.3, -4.2]
+collEns|8/10|9/11
+collMaceWbm|12/20|13/21
+collMace|16/19|17/20
+collPassive|29/99|30/112
+collPessPct|55|63
+collPess|11/20|19/30
+collUndefPct|72|73
+collUndef|71/99|82/112
+dEns|-5.5|-6.0
+dFuzz|+6.9|+4.3
+dMaceWbm|-1.5|-2.2
+dPess|-3.0|-6.1
+dPoolAbs|4.3|6.6
+dPool|-4.3|-6.6
+dTenEns|-5.6|-6.1
+dTenFuzz|+7.6|+5.0
+dTenMaceWbm|-1.6|-3.0
+dTenMace|-6.1|-5.9
+dTenPess|-5.6|-7.2
+dcMaceJudge|43.9|44.4
+dcMaceStrict|2.8|2.7
+dcMaceWbmJudge|28.6|27.2
+dcMaceWbmStrict|8.0|7.7
+dcPessJudge|98.0|98.4
+dcPessStrict|7.3|5.9
+doseDriftU|-12.0|-13.3
+doseLongF|+0.3|+1.1
+dosePopMidF|+6.9|+4.3
+dosePopMidU|-3.0|-6.1
+doseciDriftU|[-18.9, -6.2]|[-19.7, -7.5]
+doseciLongF|[-5.6, +5.6]|[-3.8, +5.6]
+doseciPopMidF|[+2.3, +11.8]|[+0.3, +8.3]
+doseciPopMidU|[-7.0, +1.2]|[-9.5, -2.4]
+lnPessP|5.5|5.8
+lnSharePessA|72|77
+lnpComb|1{\times10^{-4}}|1{\times10^{-5}}
+lnpFuzz|1{\times10^{-5}}|6{\times10^{-7}}
+lnpPassComb|1.000|0.902
+lnpPassFuzz|0.497|0.556
+lnpPess|0.008|9{\times10^{-4}}
+longFuzzA|15.9|13.3
+longFuzzPeak|27.2|21.2
+nEns|10|11
+nLongFuzz|5|10
+nMaceWbm|20|21
+nMace|19|20
+nPess|20|30
+nPoolNeg|15/21|24/30
+nPool|21|30
+nTrendU|9|10
+pCollMatchedComb|0.005|2{\times10^{-4}}
+pCollMatchedFuzz|9{\times10^{-4}}|3{\times10^{-5}}
+pEns|0.133|0.083
+pFuzz|0.015|0.041
+pMaceWbm|0.266|0.169
+pMace|0.006|0.005
+pPess|0.120|0.003
+pPool|0.003|9{\times10^{-5}}
+pSelPessDrift|0.023|0.014
+pTenEns|0.199|0.131
+pTenFuzz|0.148|0.348
+pTenMaceWbm|0.469|0.312
+pTenMace|0.004|0.002
+pTenPess|0.109|0.055
+pTrendU|0.546|0.456
+pWMaceWbm|0.643|0.443
+pWMace|0.007|0.005
+phChg|0.087|0.073
+phComb|0.531|0.357
+phEns|0.479|0.249
+phFuzz|0.087|0.165
+phMaceWbm|0.531|0.339
+phMace|0.042|0.027
+phPess|0.479|0.022
+shMaceRef|25|26
+shMaceU|18|17
+shMaceWbmModel|68|69
+shMaceWbmRef|7|6
+shMaceWbmU|26|24
+shPessModel|7|6
+shPessRef|91|92
+shPessU|2|1
+stEnsA|5.5|5.0
+stFuzzP|10.3|12.0
+stInclEnsA|5.9|5.4
+stInclMaceA|13.6|13.0
+stInclMaceWbmA|21.2|20.2
+stInclPessA|7.3|5.9
+stMaceA|2.8|2.7
+stMaceP|8.5|8.4
+stMaceWbmA|8.0|7.7
+stMaceWbmP|9.5|9.8
+stPessA|7.3|5.9
+stPessP|10.3|12.0
+stWMaceA|3.9|3.7
+stWMaceP|9.5|9.3
+stWMaceWbmA|11.2|10.7
+stWMaceWbmP|10.5|11.1
+uEns|1.2|1.4
+uMaceWbm|34.1|32.4
+uMace|24.2|23.1
+uPess|4.2|2.8
+xFixedA|7.3|5.9
+xFixedP|10.3|12.0
+xciFixedA|[3.8, 11.2]|[3.3, 8.9]
+xciFixedP|[7.6, 13.8]|[9.7, 14.7]
+xcollFixedA|11/20|19/30
+xcollFixedP|4/20|4/30
+xnFixedA|20|30
+xnFixedP|20|30
+xpCm|0.098|0.324
+xpComb|0.006|2{\times10^{-4}}
+xpDrift|0.004|0.020
+xpFuzzLarge|0.114|0.022
+xpFuzzSmall|0.003|4{\times10^{-4}}
+xpFuzz|8{\times10^{-4}}|2{\times10^{-5}}
+xpRand|0.062|0.011

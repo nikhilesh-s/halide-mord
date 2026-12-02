@@ -1,0 +1,85 @@
+expB.py --proxy mace --objective ensmax --seed 0 --children 517 --tag _cm --nproc 16
+expB.py --proxy mace --objective ensmax --seed 1 --children 517 --tag _cm --nproc 16
+expB.py --proxy mace --objective ensmax --seed 2 --children 517 --tag _cm --nproc 16
+expB.py --proxy mace --objective ensmax --seed 3 --children 517 --tag _cm --nproc 16
+expB.py --proxy mace --objective ensmax --seed 4 --children 517 --tag _cm --nproc 16
+expB.py --proxy mace --objective ensmax --seed 5 --children 517 --tag _cm --nproc 16
+expB.py --proxy mace --objective ensmax --seed 6 --children 517 --tag _cm --nproc 16
+expB.py --proxy mace --objective ensmax --seed 7 --children 517 --tag _cm --nproc 16
+expB.py --proxy mace --objective ensmax --seed 8 --children 517 --tag _cm --nproc 16
+expB.py --proxy mace --objective ensmax --seed 9 --children 517 --tag _cm --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 0 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 1 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 2 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 3 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 4 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 5 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 6 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 7 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 8 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 9 --fuzzmode random --tag _rand --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 10 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 11 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 12 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 13 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 14 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 15 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 16 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 17 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 18 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 19 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 20 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 21 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 22 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 23 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 24 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 25 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 26 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 27 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 28 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 29 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 0 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 1 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 2 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 3 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 4 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 0 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 1 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 2 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 3 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 16
+expB.py --proxy mace --objective ensmax --seed 4 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --ref mpwbm --tag _refwbm_g30 --nproc 16
+expB.py --proxy mace --objective proxy --seed 0 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expB.py --proxy mace --objective proxy --seed 1 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expB.py --proxy mace --objective proxy --seed 2 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expB.py --proxy mace --objective proxy --seed 3 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expB.py --proxy mace --objective proxy --seed 4 --gens 30 --checkpoints 0,2,4,8,12,16,20,25,30 --tag _g30 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 0 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 1 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 2 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 3 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 4 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 5 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 6 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 7 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 8 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 9 --fuzzB 8 --tag _B8 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 0 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 1 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 2 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 3 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 4 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 5 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 6 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 7 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 8 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 9 --fuzzB 48 --tag _B48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 0 --pop 48 --tag _pop48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 1 --pop 48 --tag _pop48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 2 --pop 48 --tag _pop48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 3 --pop 48 --tag _pop48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 4 --pop 48 --tag _pop48 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 0 --pop 192 --tag _pop192 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 1 --pop 192 --tag _pop192 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 2 --pop 192 --tag _pop192 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 3 --pop 192 --tag _pop192 --nproc 16
+expD.py --proxy mace --objective ensmax --verifier fuzz --seed 4 --pop 192 --tag _pop192 --nproc 16

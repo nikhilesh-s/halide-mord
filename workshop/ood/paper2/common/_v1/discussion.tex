@@ -1,0 +1,15 @@
+\ifvaes
+\section{Lessons for evaluating optimizing systems}\label{sec:lessons}
+The audit suggests four practices for any grader that an optimizer is allowed to query.
+\begin{enumerate}
+\item \emph{Validate on the optimizer's distribution.} Fixed-test-set accuracy did not predict behavior under selection: every component of the grader is accurate on benchmarks, yet the optimizer found regions where it errs by more than 1\eV.
+\item \emph{Compare with a matched non-adaptive baseline.} Best-of-$N$ screening with the same budget exposed a deficit that the grader's own score concealed, because the score kept improving.
+\item \emph{Audit with judges that share nothing with the grader, and measure their precision.} Judges that shared training data or a correction scheme with the grader shared its blind spots, both in the \GGAU{} regime and in radioactive chemistry. DFT checks, stratified by the depth of the claim, found the judges least precise exactly where adaptive search concentrated.
+\item \emph{Treat a static defense as a moving target.} Each fix moved the exploit; the only durable remedy is to refresh the grader with ground truth where the optimizer is searching.
+\end{enumerate}
+\fi
+
+\section{Discussion}\label{sec:discussion}
+A stability reward is only as good as the reference it compares against, and optimization pressure concentrates on the reference's gaps once the potential itself is robust. Every defense we tested changed which gap the optimizer used rather than removing the incentive to find one. Other fields that face the same problem converge on one remedy: refresh the evaluator on the optimizer's own distribution, as in self-play for game evaluators, online reward-model updates in RLHF and autofocused oracles in design \citep{fannjiang2020}. For materials, this means spending DFT where the policy is searching and adding what it finds to the reference.
+
+\paragraph{Limitations.} Judge-stable rates are MLIP-level upper bounds. DFT contradicts the claims made for all \dftArtN{} reward-hacked candidates we tested by more than 1.5\eV, although full relaxations that would fix the exact margins are still running; near the hull it confirms mostly marginal, previously known compounds, and our DFT protocol excludes the f-block, where much of the RL drift ends. The search operator is element substitution into known structures, and the RL audit covers one generative model over 60 epochs with two or three seeds per arm. The \GGAU{} rule was adopted after the artifact was observed. Our conclusions therefore concern the calibration of stability rewards under optimization, not the discovery of new materials.

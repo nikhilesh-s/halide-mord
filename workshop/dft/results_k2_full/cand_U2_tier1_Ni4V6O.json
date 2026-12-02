@@ -1,0 +1,1 @@
+{"id": "cand_U2_tier1_Ni4V6O", "role": "candidate", "formula": "Ni4V6O", "natoms": 11, "magnetic": true, "kpts": [9, 4, 2], "kspacing": 0.25, "calc": "vc-relax", "ecut": [60.0, 480.0], "returncode": 0, "seconds": 32812.01792192459, "bfgs_converged": false, "scf_failed": true, "error": "AssertionError(((2, 0), 38))"}

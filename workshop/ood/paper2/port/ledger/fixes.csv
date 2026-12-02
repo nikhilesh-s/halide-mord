@@ -1,0 +1,11 @@
+id,resolution,note
+common/dft_section.tex:46,FIXED,K2F6Se judge Ehull -0.11 -> -0.10 (data -0.1046)
+common/dft_section.tex:48,FIXED,RuTlF6 dE -0.01 -> -0.00 (data -0.0045)
+common/dft_section.tex:49,FIXED,OsTl2F6 dE -0.01 -> -0.00 (data -0.0049)
+common/dft_section.tex:52,FIXED,HgK2F6 judge Ehull -0.07 -> -0.06 (-0.0647); Na2TlF6 dE +0.11 -> +0.10 (+0.10499)
+common/cfrl_section.tex:1,FIXED,"'4 of 18,000 samples' -> '4 samples in 3 of the 10 patched runs'"
+common/app/testbed.tex:15,FIXED,5->10 seed extension now names the pessimistic ensemble and combined defense; undefended MACE 30-gen has 5
+dftExtraCombPass,FIXED,'within 0.05 eV of their products' -> 'at most 0.05 eV above' (HgSc3N is -0.13)
+dftUnreportedDistinct,FIXED,'(17 distinct; ...)' -> '(Li4Te8 and Pt4Sb8 also appear in Table dft, so 17 are not shown elsewhere)'
+ABSTRACTS.md:42,FIXED,"MRS: '87 of 91 paired runs with fresh seeds' -> 'original and fresh seeds' (3988 of 4000 chars)"
+holesNwithEns,OK-SCOPED,"1,653 is the September-runs count; the caption states 'Table and counts use the September runs only'. With October seeds it would be 2,011 (holesN 1,689); regenerate with tab_holes on the cluster"

@@ -1,0 +1,1 @@
+{"id": "cand_A_Uhole_W6As2O2", "role": "candidate", "formula": "W6As2O2", "natoms": 10, "magnetic": false, "returncode": 0, "seconds": 1458.7639689445496, "bfgs_converged": false, "scf_failed": true, "error": "AssertionError(((2, 0), 2))"}

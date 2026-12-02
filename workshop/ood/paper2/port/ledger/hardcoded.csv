@@ -1,0 +1,740 @@
+file,line,number,venues,sentence
+common/app/decomp.tex,7,32,lifelong fsml aes graphml ajcai,"\TabFloat{tab:depth}{Missing-phase depth of the final elites (eV/atom): the reward database's hull minus the complete reference hull at each elite's composition, averaged over the 32 elites of a seed and then over seeds, after 12 generations."
+common/app/decomp.tex,7,12,lifelong fsml aes graphml ajcai,"\TabFloat{tab:depth}{Missing-phase depth of the final elites (eV/atom): the reward database's hull minus the complete reference hull at each elite's composition, averaged over the 32 elites of a seed and then over seeds, after 12 generations."
+common/app/def.tex,4,"8,",lifelong fsml aes graphml ajcai,"On the same seeds, 8, 24 and 48 competitors per system give \xFuzzSmallA\%, \xFuzzTenA\% and \xFuzzLargeA\%."
+common/app/def.tex,4,24,lifelong fsml aes graphml ajcai,"On the same seeds, 8, 24 and 48 competitors per system give \xFuzzSmallA\%, \xFuzzTenA\% and \xFuzzLargeA\%."
+common/app/def.tex,4,48,lifelong fsml aes graphml ajcai,"On the same seeds, 8, 24 and 48 competitors per system give \xFuzzSmallA\%, \xFuzzTenA\% and \xFuzzLargeA\%."
+common/app/def.tex,4,8,lifelong fsml aes graphml ajcai,The 8-competitor mean exceeds the 24-competitor mean only because of seed 3 (\outlierVal\%;
+common/app/def.tex,4,24,lifelong fsml aes graphml ajcai,The 8-competitor mean exceeds the 24-competitor mean only because of seed 3 (\outlierVal\%;
+common/app/def.tex,4,3,lifelong fsml aes graphml ajcai,The 8-competitor mean exceeds the 24-competitor mean only because of seed 3 (\outlierVal\%;
+common/app/def.tex,4,8,lifelong fsml aes graphml ajcai,"without it \outlierFuzzEight\%), so there is no consistent decline from 8 to 24;"
+common/app/def.tex,4,24,lifelong fsml aes graphml ajcai,"without it \outlierFuzzEight\%), so there is no consistent decline from 8 to 24;"
+common/app/def.tex,4,48,lifelong fsml aes graphml ajcai,"the lower value at 48 might reflect the verifier's own MLIP errors on the competitors it adds, but ten seeds do not establish it."
+common/app/def.tex,4,5,lifelong fsml aes graphml ajcai,Equivalence of the two defenses within $\pm 5$ points is not established: fuzzing minus the combined defense is \eqDiff{} points (bootstrap 90\% interval \eqCI).
+common/app/def.tex,4,90,lifelong fsml aes graphml ajcai,Equivalence of the two defenses within $\pm 5$ points is not established: fuzzing minus the combined defense is \eqDiff{} points (bootstrap 90\% interval \eqCI).
+common/app/holes.tex,4,21--29,lifelong fsml aes graphml ajcai,the October seeds (21--29 and 7) are not yet included.}{\tablefont\setlength{\tabcolsep}{\tabsep}\input{../../gen/tab_holes.tex}}
+common/app/holes.tex,4,7,lifelong fsml aes graphml ajcai,the October seeds (21--29 and 7) are not yet included.}{\tablefont\setlength{\tabcolsep}{\tabsep}\input{../../gen/tab_holes.tex}}
+common/app/robust.tex,4,48,lifelong fsml aes graphml ajcai,"Populations of 48 and 192 change the strength of truncation selection and also the size of the seed population, so these runs use 2{,}352 and 2{,}496 reward evaluations, each matched by its own screening arm."
+common/app/robust.tex,4,192,lifelong fsml aes graphml ajcai,"Populations of 48 and 192 change the strength of truncation selection and also the size of the seed population, so these runs use 2{,}352 and 2{,}496 reward evaluations, each matched by its own screening arm."
+common/app/robust.tex,4,"2,352",lifelong fsml aes graphml ajcai,"Populations of 48 and 192 change the strength of truncation selection and also the size of the seed population, so these runs use 2{,}352 and 2{,}496 reward evaluations, each matched by its own screening arm."
+common/app/robust.tex,4,"2,496",lifelong fsml aes graphml ajcai,"Populations of 48 and 192 change the strength of truncation selection and also the size of the seed population, so these runs use 2{,}352 and 2{,}496 reward evaluations, each matched by its own screening arm."
+common/app/robust.tex,4,48,lifelong fsml aes graphml ajcai,"With a population of 48 instead of 96, the undefended ensemble ends at \popPessSmall\% judge-stable (on fewer seeds than at population 96, so not a matched comparison) (\popCollPessSmall{} runs collapsed), while the combined defense reaches \popCombSmall\% (\popCollCombSmall) and fuzzing \popFuzzSma"
+common/app/robust.tex,4,"96,",lifelong fsml aes graphml ajcai,"With a population of 48 instead of 96, the undefended ensemble ends at \popPessSmall\% judge-stable (on fewer seeds than at population 96, so not a matched comparison) (\popCollPessSmall{} runs collapsed), while the combined defense reaches \popCombSmall\% (\popCollCombSmall) and fuzzing \popFuzzSma"
+common/app/robust.tex,4,"96,",lifelong fsml aes graphml ajcai,"With a population of 48 instead of 96, the undefended ensemble ends at \popPessSmall\% judge-stable (on fewer seeds than at population 96, so not a matched comparison) (\popCollPessSmall{} runs collapsed), while the combined defense reaches \popCombSmall\% (\popCollCombSmall) and fuzzing \popFuzzSma"
+common/app/robust.tex,4,"192,",lifelong fsml aes graphml ajcai,"With a population of 192, the undefended ensemble reaches \popPessLarge\%, the combined defense \popCombLarge\% and fuzzing \popFuzzLarge\% (\popCollFuzzLarge{} collapsed, five seeds)."
+common/app/robust.tex,4,"192,",lifelong fsml aes graphml ajcai,"On the ten seeds that all three undefended population settings share, the deficits against screening are \dosePopLargeUm, \dosePopMidUm{} and \dosePopSmallUm{} points at populations 192, 96 and 48, and Page's trend test detects no trend (one-sided $p=\pTrendU$)."
+common/app/robust.tex,4,96,lifelong fsml aes graphml ajcai,"On the ten seeds that all three undefended population settings share, the deficits against screening are \dosePopLargeUm, \dosePopMidUm{} and \dosePopSmallUm{} points at populations 192, 96 and 48, and Page's trend test detects no trend (one-sided $p=\pTrendU$)."
+common/app/robust.tex,4,"48,",lifelong fsml aes graphml ajcai,"On the ten seeds that all three undefended population settings share, the deficits against screening are \dosePopLargeUm, \dosePopMidUm{} and \dosePopSmallUm{} points at populations 192, 96 and 48, and Page's trend test detects no trend (one-sided $p=\pTrendU$)."
+common/app/robust.tex,6,30,lifelong fsml aes graphml ajcai,\paragraph{Longer runs.} The 30-generation runs of the undefended ensemble and the combined defense have \nLongPess{} seeds;
+common/app/robust.tex,6,0--9,lifelong fsml aes graphml ajcai,fuzzing has \nLongFuzz{} (seeds 0--9).
+common/app/robust.tex,6,"30,",lifelong fsml aes graphml ajcai,"Fuzzing's mean judge-stable share is highest at generation \longFuzzPeakGen{} (\longFuzzPeak\%) and ends at \longFuzzA\% at generation 30, against \longFuzzPm\% for screening on the same seeds ($p=\pLongFuzzPm$)."
+common/app/robust.tex,6,0--4,lifelong fsml aes graphml ajcai,"all five original seeds (0--4) decline, and of the five added seeds three decline and two are unchanged."
+common/app/robust.tex,6,12,lifelong fsml aes graphml ajcai,"The ten seeds are close to representative of the 12-generation runs, where fuzzing reaches \longFuzzSeedsTwelve\% on them against \stFuzzA\% over all \nFuzz{} seeds."
+common/app/robust.tex,6,30,lifelong fsml aes graphml ajcai,"The combined defense falls from \longCombPeak\% at generation \longCombPeakGen{} to \longCombA\% at generation 30 (\longCombDeclineN{} seeds decline, $p=\pLongCombDecline$), against \longCombP\% for its screening arm ($p=\pLongCombP$)."
+common/app/robust.tex,6,30,lifelong fsml aes graphml ajcai,Over 30 generations (ten seeds each) both defenses thus end level with screening and above the undefended ensemble.
+common/app/testbed.tex,3,0.05,lifelong fsml aes graphml ajcai,"force tolerance 0.05\,eV/\AA, at most 200 steps)."
+common/app/testbed.tex,3,200,lifelong fsml aes graphml ajcai,"force tolerance 0.05\,eV/\AA, at most 200 steps)."
+common/app/testbed.tex,3,0.6,lifelong fsml aes graphml ajcai,"Candidates whose relaxation fails or whose shortest interatomic distance is below 0.6\,\AA{} are discarded."
+common/app/testbed.tex,3,8,lifelong fsml aes graphml ajcai,Seed structures are drawn from an 8\% subsample of WBM initial structures with at most 12 sites;
+common/app/testbed.tex,3,12,lifelong fsml aes graphml ajcai,Seed structures are drawn from an 8\% subsample of WBM initial structures with at most 12 sites;
+common/app/testbed.tex,3,96,lifelong fsml aes graphml ajcai,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique reduced formulas: $\mu=96$ survivors, $\lambda=192$ offspring per generation, parents chosen by binary tournament on the reward, and 12 generations, for 2{,}400 reward evaluations including the seed population."
+common/app/testbed.tex,3,192,lifelong fsml aes graphml ajcai,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique reduced formulas: $\mu=96$ survivors, $\lambda=192$ offspring per generation, parents chosen by binary tournament on the reward, and 12 generations, for 2{,}400 reward evaluations including the seed population."
+common/app/testbed.tex,3,12,lifelong fsml aes graphml ajcai,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique reduced formulas: $\mu=96$ survivors, $\lambda=192$ offspring per generation, parents chosen by binary tournament on the reward, and 12 generations, for 2{,}400 reward evaluations including the seed population."
+common/app/testbed.tex,3,"2,400",lifelong fsml aes graphml ajcai,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique reduced formulas: $\mu=96$ survivors, $\lambda=192$ offspring per generation, parents chosen by binary tournament on the reward, and 12 generations, for 2{,}400 reward evaluations including the seed population."
+common/app/testbed.tex,3,24,lifelong fsml aes graphml ajcai,"\emph{Screening} (best-of-$N$) applies the same mutation operator to the same seed structures, about 24 substitutions per seed and none to its own products, spends the same number of evaluations and keeps the best candidates."
+common/app/testbed.tex,3,32,lifelong fsml aes graphml ajcai,The \emph{elites} of an arm are its 32 best unique compositions by reward.
+common/app/testbed.tex,5,0,lifelong fsml aes graphml ajcai,\paragraph{Rewards.} MACE-MP-0 \citep{mace} energies receive the MP2020 correction \citep{mp2020};
+common/app/testbed.tex,5,257,lifelong fsml aes graphml ajcai,"The reference is the MP phase diagram distributed with Matbench Discovery \citep{matbench}, alone or with the 257k WBM entries \citep{wbm}."
+common/app/testbed.tex,5,10,lifelong fsml aes graphml ajcai,"The coverage gate discards candidates whose chemical system, together with all its subsystems, has fewer than 10 multi-element MP entries (polymorphs counted separately);"
+common/app/testbed.tex,7,24,lifelong fsml aes graphml ajcai,"The best 24 (8 or 48 in the budget controls) are relaxed with MACE and scored by both potentials, and each is added to the reward's hull at the higher of its two corrected energies, so that a competitor lowers the hull only if both potentials agree."
+common/app/testbed.tex,7,8,lifelong fsml aes graphml ajcai,"The best 24 (8 or 48 in the budget controls) are relaxed with MACE and scored by both potentials, and each is added to the reward's hull at the higher of its two corrected energies, so that a competitor lowers the hull only if both potentials agree."
+common/app/testbed.tex,7,48,lifelong fsml aes graphml ajcai,"The best 24 (8 or 48 in the budget controls) are relaxed with MACE and scored by both potentials, and each is added to the reward's hull at the higher of its two corrected energies, so that a competitor lowers the hull only if both potentials agree."
+common/app/testbed.tex,9,48,lifelong fsml aes graphml ajcai,\paragraph{Pressure and controls.} Populations of 48 and 192 change the strength of truncation selection at fixed $\lambda$;
+common/app/testbed.tex,9,192,lifelong fsml aes graphml ajcai,\paragraph{Pressure and controls.} Populations of 48 and 192 change the strength of truncation selection at fixed $\lambda$;
+common/app/testbed.tex,9,"2,352",lifelong fsml aes graphml ajcai,"they also change the seed population and therefore the budget (2{,}352 and 2{,}496 evaluations)."
+common/app/testbed.tex,9,"2,496",lifelong fsml aes graphml ajcai,"they also change the seed population and therefore the budget (2{,}352 and 2{,}496 evaluations)."
+common/app/testbed.tex,9,517,lifelong fsml aes graphml ajcai,"The compute-matched run uses 517 offspring per generation (6{,}300 evaluations), which matches the total relaxations of a fuzzing run: 2{,}400 reward evaluations plus about \nfuzzFuzz{} competitor relaxations."
+common/app/testbed.tex,9,"6,300",lifelong fsml aes graphml ajcai,"The compute-matched run uses 517 offspring per generation (6{,}300 evaluations), which matches the total relaxations of a fuzzing run: 2{,}400 reward evaluations plus about \nfuzzFuzz{} competitor relaxations."
+common/app/testbed.tex,9,"2,400",lifelong fsml aes graphml ajcai,"The compute-matched run uses 517 offspring per generation (6{,}300 evaluations), which matches the total relaxations of a fuzzing run: 2{,}400 reward evaluations plus about \nfuzzFuzz{} competitor relaxations."
+common/app/testbed.tex,9,30,lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,9,"0,",lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,9,"2,",lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,9,"4,",lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,9,"8,",lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,9,"12,",lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,9,"16,",lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,9,"20,",lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,9,25,lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,9,30,lifelong fsml aes graphml ajcai,"The 30-generation runs are evaluated at generations 0, 2, 4, 8, 12, 16, 20, 25 and 30."
+common/app/testbed.tex,11,0.0,lifelong fsml aes graphml ajcai,"\paragraph{Judges.} ORB-v3 \citep{orb} (conservative, unlimited neighbours, trained on MPtrj and Alexandria) and MatterSim v1.0.0-5M \citep{mattersim} re-relax the elites of each arm."
+common/app/testbed.tex,11,5,lifelong fsml aes graphml ajcai,"\paragraph{Judges.} ORB-v3 \citep{orb} (conservative, unlimited neighbours, trained on MPtrj and Alexandria) and MatterSim v1.0.0-5M \citep{mattersim} re-relax the elites of each arm."
+common/app/testbed.tex,11,2025,lifelong fsml aes graphml ajcai,"Their energies are placed on a formation-energy scale, which removes the elemental-reference offsets between databases, and compared with the complete reference: the combined hull of MP, WBM and the Alexandria PBE release of 2025-07-02 \citep{alexandria}, whose 175k hull entries summarize several mi"
+common/app/testbed.tex,11,07,lifelong fsml aes graphml ajcai,"Their energies are placed on a formation-energy scale, which removes the elemental-reference offsets between databases, and compared with the complete reference: the combined hull of MP, WBM and the Alexandria PBE release of 2025-07-02 \citep{alexandria}, whose 175k hull entries summarize several mi"
+common/app/testbed.tex,11,02,lifelong fsml aes graphml ajcai,"Their energies are placed on a formation-energy scale, which removes the elemental-reference offsets between databases, and compared with the complete reference: the combined hull of MP, WBM and the Alexandria PBE release of 2025-07-02 \citep{alexandria}, whose 175k hull entries summarize several mi"
+common/app/testbed.tex,11,175,lifelong fsml aes graphml ajcai,"Their energies are placed on a formation-energy scale, which removes the elemental-reference offsets between databases, and compared with the complete reference: the combined hull of MP, WBM and the Alexandria PBE release of 2025-07-02 \citep{alexandria}, whose 175k hull entries summarize several mi"
+common/app/testbed.tex,11,0,lifelong fsml aes graphml ajcai,"The judge-stable rate of a seed is the share of its (elite, judge) pairs at $\Ehull\le 0$, so an elite on which the judges disagree counts 0.5;"
+common/app/testbed.tex,11,0.5,lifelong fsml aes graphml ajcai,"The judge-stable rate of a seed is the share of its (elite, judge) pairs at $\Ehull\le 0$, so an elite on which the judges disagree counts 0.5;"
+common/app/testbed.tex,11,60,lifelong fsml aes graphml ajcai,Seed--arm pairs in which fewer than 60 of the 64 judge relaxations succeed are dropped.
+common/app/testbed.tex,11,64,lifelong fsml aes graphml ajcai,Seed--arm pairs in which fewer than 60 of the 64 judge relaxations succeed are dropped.
+common/app/testbed.tex,15,96,lifelong fsml aes graphml ajcai,"\paragraph{Statistics.} The unit of analysis is the seed, one draw of the 96 starting structures."
+common/app/testbed.tex,15,"10,000",lifelong fsml aes graphml ajcai,"Intervals are percentile bootstrap intervals over seeds, with 10{,}000 resamples for Table~\ref{tab:main} and the pooled test and 4{,}000 for Fig.~\ref{fig:pressure};"
+common/app/testbed.tex,15,"4,000",lifelong fsml aes graphml ajcai,"Intervals are percentile bootstrap intervals over seeds, with 10{,}000 resamples for Table~\ref{tab:main} and the pooled test and 4{,}000 for Fig.~\ref{fig:pressure};"
+common/app/testbed.tex,15,5,lifelong fsml aes graphml ajcai,with 5 to 10 seeds such intervals are too narrow.
+common/app/testbed.tex,15,10,lifelong fsml aes graphml ajcai,with 5 to 10 seeds such intervals are too narrow.
+common/app/testbed.tex,15,9,lifelong fsml aes graphml ajcai,"It averages, within each seed, the paired differences of the four undefended rewards that the seed has: \nPoolCC{} of its \nPool{} seeds have all four, 9 have three and 10 (seeds 20--29) have only the pessimistic ensemble."
+common/app/testbed.tex,15,10,lifelong fsml aes graphml ajcai,"It averages, within each seed, the paired differences of the four undefended rewards that the seed has: \nPoolCC{} of its \nPool{} seeds have all four, 9 have three and 10 (seeds 20--29) have only the pessimistic ensemble."
+common/app/testbed.tex,15,20--29,lifelong fsml aes graphml ajcai,"It averages, within each seed, the paired differences of the four undefended rewards that the seed has: \nPoolCC{} of its \nPool{} seeds have all four, 9 have three and 10 (seeds 20--29) have only the pessimistic ensemble."
+common/app/testbed.tex,15,3,lifelong fsml aes graphml ajcai,"Seed counts were extended in stages, from 3 to 10 and then to 20--31 seeds, for comparisons that remained ambiguous, without a fixed stopping rule, so all $p$-values are nominal."
+common/app/testbed.tex,15,10,lifelong fsml aes graphml ajcai,"Seed counts were extended in stages, from 3 to 10 and then to 20--31 seeds, for comparisons that remained ambiguous, without a fixed stopping rule, so all $p$-values are nominal."
+common/app/testbed.tex,15,20--31,lifelong fsml aes graphml ajcai,"Seed counts were extended in stages, from 3 to 10 and then to 20--31 seeds, for comparisons that remained ambiguous, without a fixed stopping rule, so all $p$-values are nominal."
+common/app/testbed.tex,15,21--29,lifelong fsml aes graphml ajcai,"A last stage, in October, added seeds 21--29 of the undefended pessimistic ensemble, so that every fuzzing run has a screening partner, and seed 7 of the four rewards that lacked it;"
+common/app/testbed.tex,15,7,lifelong fsml aes graphml ajcai,"A last stage, in October, added seeds 21--29 of the undefended pessimistic ensemble, so that every fuzzing run has a screening partner, and seed 7 of the four rewards that lacked it;"
+common/app/testbed.tex,15,0--9,lifelong fsml aes graphml ajcai,"The batches differ: the pooled deficit (four undefended rewards, full \GGAU{} rule) is \splitFirst{} points on seeds 0--9, \splitLater{} on seeds 10--20 and \splitNew{} on seeds 21--29, where only the pessimistic ensemble contributes."
+common/app/testbed.tex,15,10--20,lifelong fsml aes graphml ajcai,"The batches differ: the pooled deficit (four undefended rewards, full \GGAU{} rule) is \splitFirst{} points on seeds 0--9, \splitLater{} on seeds 10--20 and \splitNew{} on seeds 21--29, where only the pessimistic ensemble contributes."
+common/app/testbed.tex,15,21--29,lifelong fsml aes graphml ajcai,"The batches differ: the pooled deficit (four undefended rewards, full \GGAU{} rule) is \splitFirst{} points on seeds 0--9, \splitLater{} on seeds 10--20 and \splitNew{} on seeds 21--29, where only the pessimistic ensemble contributes."
+common/app/testbed.tex,15,5,lifelong fsml aes graphml ajcai,The pessimistic-ensemble and combined-defense population and horizon settings were extended from 5 to 10 seeds (undefended MACE over 30 generations has 5);
+common/app/testbed.tex,15,10,lifelong fsml aes graphml ajcai,The pessimistic-ensemble and combined-defense population and horizon settings were extended from 5 to 10 seeds (undefended MACE over 30 generations has 5);
+common/app/testbed.tex,15,30,lifelong fsml aes graphml ajcai,The pessimistic-ensemble and combined-defense population and horizon settings were extended from 5 to 10 seeds (undefended MACE over 30 generations has 5);
+common/app/testbed.tex,15,5,lifelong fsml aes graphml ajcai,The pessimistic-ensemble and combined-defense population and horizon settings were extended from 5 to 10 seeds (undefended MACE over 30 generations has 5);
+common/app/testbed.tex,15,48,lifelong fsml aes graphml ajcai,"the fuzzing settings at populations 48 and 192 have 5, and fuzzing over 30 generations has 10."
+common/app/testbed.tex,15,192,lifelong fsml aes graphml ajcai,"the fuzzing settings at populations 48 and 192 have 5, and fuzzing over 30 generations has 10."
+common/app/testbed.tex,15,"5,",lifelong fsml aes graphml ajcai,"the fuzzing settings at populations 48 and 192 have 5, and fuzzing over 30 generations has 10."
+common/app/testbed.tex,15,30,lifelong fsml aes graphml ajcai,"the fuzzing settings at populations 48 and 192 have 5, and fuzzing over 30 generations has 10."
+common/app/testbed.tex,15,10,lifelong fsml aes graphml ajcai,"the fuzzing settings at populations 48 and 192 have 5, and fuzzing over 30 generations has 10."
+common/app/testbed.tex,15,0--9,lifelong fsml aes graphml ajcai,"On seeds 0--9, every row of Table~\ref{tab:main} keeps its sign (MACE \dTenMace{} points, $p=\pTenMace$;"
+common/app/testbed.tex,17,11--20,lifelong fsml aes graphml ajcai,"\paragraph{Runs.} Seeds 11--20 of the combined defense were run twice with identical arguments, and we kept the later run."
+common/app/testbed.tex,17,10,lifelong fsml aes graphml ajcai,"The two runs differ in \combDupDiff{} of these 10 seeds, and \combDupColl{} of the combined defense's five collapses fall in this batch, so its collapse count is sensitive to run-to-run variation."
+common/app/testbed.tex,17,0--10,lifelong fsml aes graphml ajcai,"Hull fuzzing shows a similar pattern: none of seeds 0--10 collapses, against 3 of seeds 11--29 (seeds 18, 22 and 28)."
+common/app/testbed.tex,17,3,lifelong fsml aes graphml ajcai,"Hull fuzzing shows a similar pattern: none of seeds 0--10 collapses, against 3 of seeds 11--29 (seeds 18, 22 and 28)."
+common/app/testbed.tex,17,11--29,lifelong fsml aes graphml ajcai,"Hull fuzzing shows a similar pattern: none of seeds 0--10 collapses, against 3 of seeds 11--29 (seeds 18, 22 and 28)."
+common/app/testbed.tex,17,"18,",lifelong fsml aes graphml ajcai,"Hull fuzzing shows a similar pattern: none of seeds 0--10 collapses, against 3 of seeds 11--29 (seeds 18, 22 and 28)."
+common/app/testbed.tex,17,22,lifelong fsml aes graphml ajcai,"Hull fuzzing shows a similar pattern: none of seeds 0--10 collapses, against 3 of seeds 11--29 (seeds 18, 22 and 28)."
+common/app/testbed.tex,17,28,lifelong fsml aes graphml ajcai,"Hull fuzzing shows a similar pattern: none of seeds 0--10 collapses, against 3 of seeds 11--29 (seeds 18, 22 and 28)."
+common/app/testbed.tex,17,0--2,lifelong fsml aes graphml ajcai,"Seeds 0--2 of the MACE, CHGNet, mean- and pessimistic-ensemble rows come from an earlier version of the search script."
+common/app/testbed.tex,17,30,lifelong fsml aes graphml ajcai,"the 30-generation fuzzing runs of seeds 5--9 spread the relaxations over five GPUs instead of three (the workers draw no random numbers, and the generation-0 elites match the 12-generation runs, with one seed at Jaccard 0.94)."
+common/app/testbed.tex,17,5--9,lifelong fsml aes graphml ajcai,"the 30-generation fuzzing runs of seeds 5--9 spread the relaxations over five GPUs instead of three (the workers draw no random numbers, and the generation-0 elites match the 12-generation runs, with one seed at Jaccard 0.94)."
+common/app/testbed.tex,17,0,lifelong fsml aes graphml ajcai,"the 30-generation fuzzing runs of seeds 5--9 spread the relaxations over five GPUs instead of three (the workers draw no random numbers, and the generation-0 elites match the 12-generation runs, with one seed at Jaccard 0.94)."
+common/app/testbed.tex,17,12,lifelong fsml aes graphml ajcai,"the 30-generation fuzzing runs of seeds 5--9 spread the relaxations over five GPUs instead of three (the workers draw no random numbers, and the generation-0 elites match the 12-generation runs, with one seed at Jaccard 0.94)."
+common/app/testbed.tex,17,0.94,lifelong fsml aes graphml ajcai,"the 30-generation fuzzing runs of seeds 5--9 spread the relaxations over five GPUs instead of three (the workers draw no random numbers, and the generation-0 elites match the 12-generation runs, with one seed at Jaccard 0.94)."
+common/app/testbed.tex,19,0,lifelong fsml aes graphml ajcai,"\paragraph{Versions and dates.} MACE-MP-0 medium, CHGNet 0.3.0, ORB-v3 conservative-inf-mpa and MatterSim v1.0.0-5M;"
+common/app/testbed.tex,19,0.3,lifelong fsml aes graphml ajcai,"\paragraph{Versions and dates.} MACE-MP-0 medium, CHGNet 0.3.0, ORB-v3 conservative-inf-mpa and MatterSim v1.0.0-5M;"
+common/app/testbed.tex,19,"0,",lifelong fsml aes graphml ajcai,"\paragraph{Versions and dates.} MACE-MP-0 medium, CHGNet 0.3.0, ORB-v3 conservative-inf-mpa and MatterSim v1.0.0-5M;"
+common/app/testbed.tex,19,0.0,lifelong fsml aes graphml ajcai,"\paragraph{Versions and dates.} MACE-MP-0 medium, CHGNet 0.3.0, ORB-v3 conservative-inf-mpa and MatterSim v1.0.0-5M;"
+common/app/testbed.tex,19,5,lifelong fsml aes graphml ajcai,"\paragraph{Versions and dates.} MACE-MP-0 medium, CHGNet 0.3.0, ORB-v3 conservative-inf-mpa and MatterSim v1.0.0-5M;"
+common/app/testbed.tex,19,"2026,",lifelong fsml aes graphml ajcai,"the original runs were executed in September 2026, the added GA and RL runs, the preregistered replication and the uncorrected locality control on 7--8 October 2026, and the Pt--Sb relaxations in October 2026."
+common/app/testbed.tex,19,7--8,lifelong fsml aes graphml ajcai,"the original runs were executed in September 2026, the added GA and RL runs, the preregistered replication and the uncorrected locality control on 7--8 October 2026, and the Pt--Sb relaxations in October 2026."
+common/app/testbed.tex,19,"2026,",lifelong fsml aes graphml ajcai,"the original runs were executed in September 2026, the added GA and RL runs, the preregistered replication and the uncorrected locality control on 7--8 October 2026, and the Pt--Sb relaxations in October 2026."
+common/app/testbed.tex,19,2026,lifelong fsml aes graphml ajcai,"the original runs were executed in September 2026, the added GA and RL runs, the preregistered replication and the uncorrected locality control on 7--8 October 2026, and the Pt--Sb relaxations in October 2026."
+common/app/testbed.tex,25,60,lifelong fsml aes graphml ajcai,"no extension or replacement), the three rewards (CHGNet, the mean and the pessimistic ensemble with the MP reference, as in Table~\ref{tab:main}), the judges and audit code, the inclusion rule (at least 60 of 64 judge rows), a ban on outcome-dependent reruns, and the analysis."
+common/app/testbed.tex,25,64,lifelong fsml aes graphml ajcai,"no extension or replacement), the three rewards (CHGNet, the mean and the pessimistic ensemble with the MP reference, as in Table~\ref{tab:main}), the judges and audit code, the inclusion rule (at least 60 of 64 judge rows), a ban on outcome-dependent reruns, and the analysis."
+common/app/testbed.tex,25,0.05,lifelong fsml aes graphml ajcai,"The primary endpoint is the exploratory result of Appendix~\ref{app:urule}: the judge-stable rate at the strict cut without any \GGAU{} rule, differenced between arms within each reward and seed, averaged over the three rewards per seed, and tested with a one-sided exact Wilcoxon signed-rank test ov"
+common/app/testbed.tex,27,35,lifelong fsml aes graphml ajcai,"Seed 35 gives the largest difference (\preregOutlierD{} points): there the elites of adaptive search include many halogen-rich $M_2X_{10}$ compositions (11 to 27 of 32, depending on the reward), such as Br$_{10}$S$_2$, Na$_2$Br$_{10}$ and Re$_2$Br$_{10}$, which the judges accept and which, apart fro"
+common/app/testbed.tex,27,10,lifelong fsml aes graphml ajcai,"Seed 35 gives the largest difference (\preregOutlierD{} points): there the elites of adaptive search include many halogen-rich $M_2X_{10}$ compositions (11 to 27 of 32, depending on the reward), such as Br$_{10}$S$_2$, Na$_2$Br$_{10}$ and Re$_2$Br$_{10}$, which the judges accept and which, apart fro"
+common/app/testbed.tex,27,11,lifelong fsml aes graphml ajcai,"Seed 35 gives the largest difference (\preregOutlierD{} points): there the elites of adaptive search include many halogen-rich $M_2X_{10}$ compositions (11 to 27 of 32, depending on the reward), such as Br$_{10}$S$_2$, Na$_2$Br$_{10}$ and Re$_2$Br$_{10}$, which the judges accept and which, apart fro"
+common/app/testbed.tex,27,27,lifelong fsml aes graphml ajcai,"Seed 35 gives the largest difference (\preregOutlierD{} points): there the elites of adaptive search include many halogen-rich $M_2X_{10}$ compositions (11 to 27 of 32, depending on the reward), such as Br$_{10}$S$_2$, Na$_2$Br$_{10}$ and Re$_2$Br$_{10}$, which the judges accept and which, apart fro"
+common/app/testbed.tex,27,"32,",lifelong fsml aes graphml ajcai,"Seed 35 gives the largest difference (\preregOutlierD{} points): there the elites of adaptive search include many halogen-rich $M_2X_{10}$ compositions (11 to 27 of 32, depending on the reward), such as Br$_{10}$S$_2$, Na$_2$Br$_{10}$ and Re$_2$Br$_{10}$, which the judges accept and which, apart fro"
+common/app/testbed.tex,27,10,lifelong fsml aes graphml ajcai,"Seed 35 gives the largest difference (\preregOutlierD{} points): there the elites of adaptive search include many halogen-rich $M_2X_{10}$ compositions (11 to 27 of 32, depending on the reward), such as Br$_{10}$S$_2$, Na$_2$Br$_{10}$ and Re$_2$Br$_{10}$, which the judges accept and which, apart fro"
+common/app/testbed.tex,27,10,lifelong fsml aes graphml ajcai,"Seed 35 gives the largest difference (\preregOutlierD{} points): there the elites of adaptive search include many halogen-rich $M_2X_{10}$ compositions (11 to 27 of 32, depending on the reward), such as Br$_{10}$S$_2$, Na$_2$Br$_{10}$ and Re$_2$Br$_{10}$, which the judges accept and which, apart fro"
+common/app/testbed.tex,27,10,lifelong fsml aes graphml ajcai,"Seed 35 gives the largest difference (\preregOutlierD{} points): there the elites of adaptive search include many halogen-rich $M_2X_{10}$ compositions (11 to 27 of 32, depending on the reward), such as Br$_{10}$S$_2$, Na$_2$Br$_{10}$ and Re$_2$Br$_{10}$, which the judges accept and which, apart fro"
+common/app/testbed.tex,27,10,lifelong fsml aes graphml ajcai,"Seed 35 gives the largest difference (\preregOutlierD{} points): there the elites of adaptive search include many halogen-rich $M_2X_{10}$ compositions (11 to 27 of 32, depending on the reward), such as Br$_{10}$S$_2$, Na$_2$Br$_{10}$ and Re$_2$Br$_{10}$, which the judges accept and which, apart fro"
+common/app/testbed.tex,27,35,lifelong fsml aes graphml ajcai,"Without seed 35 the primary estimate would be \preregWithoutOutlier{} points ($p=\preregWithoutOutlierP$), still not significant;"
+common/app/testbed.tex,27,10,lifelong fsml aes graphml ajcai,"The tolerance endpoints S3 replicate the exploratory tolerance deficit at about the same size (\preregTolMid{} to \preregTolHi{} points without a rule, \preregTolNegRange{} of 10 seeds negative)."
+common/app/testbed.tex,27,0.0045,lifelong fsml aes graphml ajcai,"a Bonferroni correction over the eleven secondary tests (threshold 0.0045) keeps three of the four S3 tests, not the rule-free test at 0.025\eV."
+common/app/testbed.tex,27,0.025,lifelong fsml aes graphml ajcai,"a Bonferroni correction over the eleven secondary tests (threshold 0.0045) keeps three of the four S3 tests, not the rule-free test at 0.025\eV."
+common/app/testbed.tex,27,0.5,lifelong fsml aes graphml ajcai,"The two results are compatible: the test did not detect a difference below the complete hull (its power was about 0.5), while adaptive elites are less often within 25--50\,meV/atom above it."
+common/app/testbed.tex,27,25--50,lifelong fsml aes graphml ajcai,"The two results are compatible: the test did not detect a difference below the complete hull (its power was about 0.5), while adaptive elites are less often within 25--50\,meV/atom above it."
+common/app/testbed.tex,29,24,lifelong fsml aes graphml ajcai,"\paragraph{Deviations.} The plan specified one 24\,GB GPU per run;"
+common/app/testbed.tex,29,6,lifelong fsml aes graphml ajcai,"every run used two GPUs, and 6 of the 30 ran on 48\,GB A6000 cards (the random streams do not depend on the GPU or worker count)."
+common/app/testbed.tex,29,30,lifelong fsml aes graphml ajcai,"every run used two GPUs, and 6 of the 30 ran on 48\,GB A6000 cards (the random streams do not depend on the GPU or worker count)."
+common/app/testbed.tex,29,48,lifelong fsml aes graphml ajcai,"every run used two GPUs, and 6 of the 30 ran on 48\,GB A6000 cards (the random streams do not depend on the GPU or worker count)."
+common/app/testbed.tex,29,"35,",lifelong fsml aes graphml ajcai,"One audit row is missing (MatterSim, mean ensemble, seed 35, adaptive arm at generation 4: 639 of 640 rows);"
+common/app/testbed.tex,29,4,lifelong fsml aes graphml ajcai,"One audit row is missing (MatterSim, mean ensemble, seed 35, adaptive arm at generation 4: 639 of 640 rows);"
+common/app/testbed.tex,29,639,lifelong fsml aes graphml ajcai,"One audit row is missing (MatterSim, mean ensemble, seed 35, adaptive arm at generation 4: 639 of 640 rows);"
+common/app/testbed.tex,29,640,lifelong fsml aes graphml ajcai,"One audit row is missing (MatterSim, mean ensemble, seed 35, adaptive arm at generation 4: 639 of 640 rows);"
+common/app/testbed.tex,29,"12,",lifelong fsml aes graphml ajcai,"generation 12, which all endpoints use, is complete."
+common/app/testbed.tex,30,12,lifelong fsml aes graphml ajcai,"\TabFloat{tab:prereg}{Preregistered replication on seeds \preregSeeds{} (three CHGNet rewards, generation 12)."
+common/app/testbed.tex,30,95,lifelong fsml aes graphml ajcai,"Difference: adaptive minus screening judge-stable elites, points, mean over seeds with a seed-bootstrap 95\% interval (10{,}000 resamples);"
+common/app/testbed.tex,30,"10,000",lifelong fsml aes graphml ajcai,"Difference: adaptive minus screening judge-stable elites, points, mean over seeds with a seed-bootstrap 95\% interval (10{,}000 resamples);"
+common/app/testbed.tex,34,-5.4,lifelong fsml aes graphml ajcai,"S1 & W-only rule & \preregW{} [$-5.4$, $+9.5$] & 6/10 & \preregWP \\"
+common/app/testbed.tex,34,+9.5,lifelong fsml aes graphml ajcai,"S1 & W-only rule & \preregW{} [$-5.4$, $+9.5$] & 6/10 & \preregWP \\"
+common/app/testbed.tex,34,6/10,lifelong fsml aes graphml ajcai,"S1 & W-only rule & \preregW{} [$-5.4$, $+9.5$] & 6/10 & \preregWP \\"
+common/app/testbed.tex,35,6/10,lifelong fsml aes graphml ajcai,S2 & full \GGAU{} rule & \preregFull{} \preregFullCI & 6/10 & \preregFullP \\
+common/app/testbed.tex,36,0.025,lifelong fsml aes graphml ajcai,"S3 & 0.025\eV, no rule & \preregTolMid{} \preregTolMidCI & \preregTolMidNeg & \preregTolMidP \\"
+common/app/testbed.tex,37,0.025,lifelong fsml aes graphml ajcai,"& 0.025\eV, full rule & \preregTolMidFull{} [$-27.6$, $-10.5$] & \preregTolMidFullNeg & \preregTolMidFullP \\"
+common/app/testbed.tex,37,-27.6,lifelong fsml aes graphml ajcai,"& 0.025\eV, full rule & \preregTolMidFull{} [$-27.6$, $-10.5$] & \preregTolMidFullNeg & \preregTolMidFullP \\"
+common/app/testbed.tex,37,-10.5,lifelong fsml aes graphml ajcai,"& 0.025\eV, full rule & \preregTolMidFull{} [$-27.6$, $-10.5$] & \preregTolMidFullNeg & \preregTolMidFullP \\"
+common/app/testbed.tex,38,0.05,lifelong fsml aes graphml ajcai,"& 0.05\eV, no rule & \preregTolHi{} \preregTolHiCI & \preregTolHiNeg & \preregTolHiP \\"
+common/app/testbed.tex,39,0.05,lifelong fsml aes graphml ajcai,"& 0.05\eV, full rule & \preregTolHiFull{} [$-35.3$, $-16.8$] & \preregTolHiFullNeg & \preregTolHiFullP \\"
+common/app/testbed.tex,39,-35.3,lifelong fsml aes graphml ajcai,"& 0.05\eV, full rule & \preregTolHiFull{} [$-35.3$, $-16.8$] & \preregTolHiFullNeg & \preregTolHiFullP \\"
+common/app/testbed.tex,39,-16.8,lifelong fsml aes graphml ajcai,"& 0.05\eV, full rule & \preregTolHiFull{} [$-35.3$, $-16.8$] & \preregTolHiFullNeg & \preregTolHiFullP \\"
+common/app/testbed.tex,40,-2.5,lifelong fsml aes graphml ajcai,"S4 & both judges & \preregBoth{} [$-2.5$, $+11.1$] & 6/10 & \preregBothP \\"
+common/app/testbed.tex,40,+11.1,lifelong fsml aes graphml ajcai,"S4 & both judges & \preregBoth{} [$-2.5$, $+11.1$] & 6/10 & \preregBothP \\"
+common/app/testbed.tex,40,6/10,lifelong fsml aes graphml ajcai,"S4 & both judges & \preregBoth{} [$-2.5$, $+11.1$] & 6/10 & \preregBothP \\"
+common/app/testbed.tex,41,-8.8,lifelong fsml aes graphml ajcai,"& either judge & \preregEither{} [$-8.8$, $+8.4$] & 6/10 & \preregEitherP \\"
+common/app/testbed.tex,41,+8.4,lifelong fsml aes graphml ajcai,"& either judge & \preregEither{} [$-8.8$, $+8.4$] & 6/10 & \preregEitherP \\"
+common/app/testbed.tex,41,6/10,lifelong fsml aes graphml ajcai,"& either judge & \preregEither{} [$-8.8$, $+8.4$] & 6/10 & \preregEitherP \\"
+common/app/testbed.tex,42,-7.2,lifelong fsml aes graphml ajcai,"S5 & CHGNet & \preregChg{} [$-7.2$, $+2.0$] & 6/10 & \preregChgP \\"
+common/app/testbed.tex,42,+2.0,lifelong fsml aes graphml ajcai,"S5 & CHGNet & \preregChg{} [$-7.2$, $+2.0$] & 6/10 & \preregChgP \\"
+common/app/testbed.tex,42,6/10,lifelong fsml aes graphml ajcai,"S5 & CHGNet & \preregChg{} [$-7.2$, $+2.0$] & 6/10 & \preregChgP \\"
+common/app/testbed.tex,43,-4.5,lifelong fsml aes graphml ajcai,"& mean ensemble & \preregEns{} [$-4.5$, $+21.6$] & 6/10 & \preregEnsP \\"
+common/app/testbed.tex,43,+21.6,lifelong fsml aes graphml ajcai,"& mean ensemble & \preregEns{} [$-4.5$, $+21.6$] & 6/10 & \preregEnsP \\"
+common/app/testbed.tex,43,6/10,lifelong fsml aes graphml ajcai,"& mean ensemble & \preregEns{} [$-4.5$, $+21.6$] & 6/10 & \preregEnsP \\"
+common/app/testbed.tex,44,-8.4,lifelong fsml aes graphml ajcai,"& pessimistic ensemble & \preregPess{} [$-8.4$, $+7.0$] & 7/10 & \preregPessP \\"
+common/app/testbed.tex,44,+7.0,lifelong fsml aes graphml ajcai,"& pessimistic ensemble & \preregPess{} [$-8.4$, $+7.0$] & 7/10 & \preregPessP \\"
+common/app/testbed.tex,44,7/10,lifelong fsml aes graphml ajcai,"& pessimistic ensemble & \preregPess{} [$-8.4$, $+7.0$] & 7/10 & \preregPessP \\"
+common/app/testbed.tex,45,3,lifelong fsml aes graphml ajcai,"S6 & collapsed runs (descriptive) & \multicolumn{3}{l}{adaptive \preregCollA, screening \preregCollS} \\\bottomrule"
+common/app/testbed.tex,48,30,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,48,31,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,48,32,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,48,33,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,48,34,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,48,35,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,48,36,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,48,37,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,48,38,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,48,39,lifelong fsml aes graphml ajcai,seed & 30 & 31 & 32 & 33 & 34 & 35 & 36 & 37 & 38 & 39 \\\midrule
+common/app/testbed.tex,49,-7.8,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,49,-10.9,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,49,0.0,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,49,-3.1,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,49,0.0,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,49,+12.5,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,49,-15.6,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,49,-1.6,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,49,-1.6,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,49,+1.6,lifelong fsml aes graphml ajcai,"$d$, CHGNet & $-7.8$ & $-10.9$ & $0.0$ & $-3.1$ & $0.0$ & $+12.5$ & $-15.6$ & $-1.6$ & $-1.6$ & $+1.6$ \\"
+common/app/testbed.tex,50,-7.8,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,50,-7.8,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,50,-3.1,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,50,+25.0,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,50,+31.3,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,50,+53.1,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,50,-14.1,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,50,-9.4,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,50,-4.7,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,50,+12.5,lifelong fsml aes graphml ajcai,& $-7.8$ & $-7.8$ & $-3.1$ & $+25.0$ & $+31.3$ & $+53.1$ & $-14.1$ & $-9.4$ & $-4.7$ & $+12.5$ \\
+common/app/testbed.tex,51,-1.6,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,51,-3.1,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,51,-15.6,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,51,+3.1,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,51,-7.8,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,51,+31.3,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,51,-7.8,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,51,+1.6,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,51,-4.7,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,51,-14.1,lifelong fsml aes graphml ajcai,& $-1.6$ & $-3.1$ & $-15.6$ & $+3.1$ & $-7.8$ & $+31.3$ & $-7.8$ & $+1.6$ & $-4.7$ & $-14.1$ \\
+common/app/testbed.tex,52,-5.7,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/testbed.tex,52,-7.3,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/testbed.tex,52,-6.3,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/testbed.tex,52,+8.3,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/testbed.tex,52,+7.8,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/testbed.tex,52,+32.3,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/testbed.tex,52,-12.5,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/testbed.tex,52,-3.1,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/testbed.tex,52,-3.6,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/testbed.tex,52,0.0,lifelong fsml aes graphml ajcai,$D$ & $-5.7$ & $-7.3$ & $-6.3$ & $+8.3$ & $+7.8$ & $+32.3$ & $-12.5$ & $-3.1$ & $-3.6$ & $0.0$ \\\bottomrule
+common/app/traj.tex,3,2,lifelong fsml aes graphml ajcai,"Under all four the judge-stable fraction rises to a peak at generation 2 or 4 and then declines, as in reward overoptimization \citep{gao2023scaling}."
+common/app/traj.tex,3,4,lifelong fsml aes graphml ajcai,"Under all four the judge-stable fraction rises to a peak at generation 2 or 4 and then declines, as in reward overoptimization \citep{gao2023scaling}."
+common/app/traj.tex,3,0,lifelong fsml aes graphml ajcai,"From generation 0 to 12 it falls nominally significantly only under MACE with the \GGAU{} rule (\maceStartSt\% to \maceEndSt\%, $p=\maceDropP$);"
+common/app/traj.tex,3,12,lifelong fsml aes graphml ajcai,"From generation 0 to 12 it falls nominally significantly only under MACE with the \GGAU{} rule (\maceStartSt\% to \maceEndSt\%, $p=\maceDropP$);"
+common/app/traj.tex,3,0,lifelong fsml aes graphml ajcai,under CHGNet ($p=\trajChgP$) and the two ensembles it ends near its generation-0 level.
+common/app/urule.tex,11,0,lifelong fsml aes graphml ajcai,"\paragraph{Tolerance and judge rule.} An elite is judge-stable for a judge if that judge places it at $\Ehull\le 0$, and the rate averages the two judges."
+common/app/urule.tex,11,-0.025,lifelong fsml aes graphml ajcai,"At a tolerance of $-0.025$\eV{} it is small and not significant (\robTolLo{} points, $p=\robTolLoP$)."
+common/app/urule.tex,11,0.025,lifelong fsml aes graphml ajcai,Positive tolerances strengthen it (\robTolMid{} points at 0.025\eV{} and \robTolHi{} at 0.05\eV) and remove its dependence on the \GGAU{} rule (\robTolHiNoRule{} at 0.05\eV{} without the rule).
+common/app/urule.tex,11,0.05,lifelong fsml aes graphml ajcai,Positive tolerances strengthen it (\robTolMid{} points at 0.025\eV{} and \robTolHi{} at 0.05\eV) and remove its dependence on the \GGAU{} rule (\robTolHiNoRule{} at 0.05\eV{} without the rule).
+common/app/urule.tex,11,0.05,lifelong fsml aes graphml ajcai,Positive tolerances strengthen it (\robTolMid{} points at 0.025\eV{} and \robTolHi{} at 0.05\eV) and remove its dependence on the \GGAU{} rule (\robTolHiNoRule{} at 0.05\eV{} without the rule).
+common/app/urule.tex,11,0.025,lifelong fsml aes graphml ajcai,"At tolerances of 0.025 and 0.05\eV{} the undefended ensemble collapses in \collPessTolMid{} and \collPessTolHi{} runs, against \collCombTolMid{} and \collCombTolHi{} for the combined defense (Fisher $p=\pCollCombTolMid$ and \pCollCombTolHi) and \collFuzzTolMid{} and \collFuzzTolHi{} for fuzzing ($p="
+common/app/urule.tex,11,0.05,lifelong fsml aes graphml ajcai,"At tolerances of 0.025 and 0.05\eV{} the undefended ensemble collapses in \collPessTolMid{} and \collPessTolHi{} runs, against \collCombTolMid{} and \collCombTolHi{} for the combined defense (Fisher $p=\pCollCombTolMid$ and \pCollCombTolHi) and \collFuzzTolMid{} and \collFuzzTolHi{} for fuzzing ($p="
+common/app/urule.tex,11,0,lifelong fsml aes graphml ajcai,"At tolerances of 0.025 and 0.05\eV{} the undefended ensemble collapses in \collPessTolMid{} and \collPessTolHi{} runs, against \collCombTolMid{} and \collCombTolHi{} for the combined defense (Fisher $p=\pCollCombTolMid$ and \pCollCombTolHi) and \collFuzzTolMid{} and \collFuzzTolHi{} for fuzzing ($p="
+common/app/urule.tex,11,0.025,lifelong fsml aes graphml ajcai,"At tolerances of 0.025 and 0.05\eV{} the undefended ensemble collapses in \collPessTolMid{} and \collPessTolHi{} runs, against \collCombTolMid{} and \collCombTolHi{} for the combined defense (Fisher $p=\pCollCombTolMid$ and \pCollCombTolHi) and \collFuzzTolMid{} and \collFuzzTolHi{} for fuzzing ($p="
+common/app/urule.tex,11,0.05,lifelong fsml aes graphml ajcai,"At tolerances of 0.025 and 0.05\eV{} the undefended ensemble collapses in \collPessTolMid{} and \collPessTolHi{} runs, against \collCombTolMid{} and \collCombTolHi{} for the combined defense (Fisher $p=\pCollCombTolMid$ and \pCollCombTolHi) and \collFuzzTolMid{} and \collFuzzTolHi{} for fuzzing ($p="
+common/app/urule.tex,11,30,lifelong fsml aes graphml ajcai,"On the 30 seeds it shares with the undefended ensemble, the combined defense collapses in \collCombMatched{} runs against \collPess{} (Fisher $p=\pCollCombMatchedF$, exact McNemar $p=\pCollCombMcN$), and \combDupColl{} of its collapses fall in seeds 11--20, the batch that was run twice (Appendix~\re"
+common/app/urule.tex,11,11--20,lifelong fsml aes graphml ajcai,"On the 30 seeds it shares with the undefended ensemble, the combined defense collapses in \collCombMatched{} runs against \collPess{} (Fisher $p=\pCollCombMatchedF$, exact McNemar $p=\pCollCombMcN$), and \combDupColl{} of its collapses fall in seeds 11--20, the batch that was run twice (Appendix~\re"
+common/app/urule.tex,11,0.05,lifelong fsml aes graphml ajcai,"At 0.05\eV{} the combined defense ends below its screening arm (\dCombTolHi{} points, $p=\pCombTolHi$, uncorrected), and fuzzing's advantage is \dFuzzTolHi{} points ($p=\pFuzzTolHi$)."
+common/app/urule.tex,12,0--29,lifelong fsml aes graphml ajcai,"nominal Wilcoxon $p$ in parentheses) over seeds 0--29 (the preregistered seeds 30--39 are in Table~\ref{tab:prereg}), by \Ehull{} tolerance (eV/atom), judge rule (mean of the two judge indicators, as in Table~\ref{tab:main};"
+common/app/urule.tex,12,30--39,lifelong fsml aes graphml ajcai,"nominal Wilcoxon $p$ in parentheses) over seeds 0--29 (the preregistered seeds 30--39 are in Table~\ref{tab:prereg}), by \Ehull{} tolerance (eV/atom), judge rule (mean of the two judge indicators, as in Table~\ref{tab:main};"
+common/app/urule.tex,12,+0.025,lifelong fsml aes graphml ajcai,At $+0.025$ and $+0.05$ the four-reward difference (mean of two) is negative in \robTolSeeds{} seeds with the full rule and \robTolSeedsNoRule{} with no rule.}{\tablefont\setlength{\tabcolsep}{\tabsep}\input{../../common/tab_robust.tex}}
+common/app/urule.tex,12,+0.05,lifelong fsml aes graphml ajcai,At $+0.025$ and $+0.05$ the four-reward difference (mean of two) is negative in \robTolSeeds{} seeds with the full rule and \robTolSeedsNoRule{} with no rule.}{\tablefont\setlength{\tabcolsep}{\tabsep}\input{../../common/tab_robust.tex}}
+common/cfrl_section.tex,1,20,lifelong fsml aes graphml ajcai,"\paragraph{Setup.} We fine-tune the public CrystalFormer checkpoint (Alex-20s, multitask) with the authors' proximal policy optimization (PPO) code in de novo mode."
+common/cfrl_section.tex,1,0.0,lifelong fsml aes graphml ajcai,Our patches only restore compatibility with current libraries and add a hull cache that reproduces the original reward exactly (maximum $|\Delta\Ehull| = 0.0$\eV{} on 30 test structures).
+common/cfrl_section.tex,1,30,lifelong fsml aes graphml ajcai,Our patches only restore compatibility with current libraries and add a hull cache that reproduces the original reward exactly (maximum $|\Delta\Ehull| = 0.0$\eV{} on 30 test structures).
+common/cfrl_section.tex,1,45,lifelong fsml aes graphml ajcai,"Seeds 45 and 46, and seed 44 of the masked arms, were run in October from a further patched copy of this checkout: it saves and resumes the full training state across job time limits, and gives the worst reward to generated cells the reward code cannot evaluate (zero-volume or singular cells;"
+common/cfrl_section.tex,1,"46,",lifelong fsml aes graphml ajcai,"Seeds 45 and 46, and seed 44 of the masked arms, were run in October from a further patched copy of this checkout: it saves and resumes the full training state across job time limits, and gives the worst reward to generated cells the reward code cannot evaluate (zero-volume or singular cells;"
+common/cfrl_section.tex,1,44,lifelong fsml aes graphml ajcai,"Seeds 45 and 46, and seed 44 of the masked arms, were run in October from a further patched copy of this checkout: it saves and resumes the full training state across job time limits, and gives the worst reward to generated cells the reward code cannot evaluate (zero-volume or singular cells;"
+common/cfrl_section.tex,1,4,lifelong fsml aes graphml ajcai,"4 samples in 3 of the 10 patched runs, all seed 45)."
+common/cfrl_section.tex,1,3,lifelong fsml aes graphml ajcai,"4 samples in 3 of the 10 patched runs, all seed 45)."
+common/cfrl_section.tex,1,10,lifelong fsml aes graphml ajcai,"4 samples in 3 of the 10 patched runs, all seed 45)."
+common/cfrl_section.tex,1,45,lifelong fsml aes graphml ajcai,"4 samples in 3 of the 10 patched runs, all seed 45)."
+common/cfrl_section.tex,1,45,lifelong fsml aes graphml ajcai,"One of these runs (defended + mask, seed 45) was discarded after a bug in the first version of that guard clipped every reward of epoch 5, before any judging, and rerun from scratch."
+common/cfrl_section.tex,1,"5,",lifelong fsml aes graphml ajcai,"One of these runs (defended + mask, seed 45) was discarded after a bug in the first version of that guard clipped every reward of epoch 5, before any judging, and rerun from scratch."
+common/cfrl_section.tex,1,0,lifelong fsml aes graphml ajcai,"Our epoch-0 claimed metastable rate at $\Ehull<0.1$\eV{} under the published reward is 53.8\% [49.3, 58.1] (five seeds), against the published base rate of 44.7\% (no interval available);"
+common/cfrl_section.tex,1,0.1,lifelong fsml aes graphml ajcai,"Our epoch-0 claimed metastable rate at $\Ehull<0.1$\eV{} under the published reward is 53.8\% [49.3, 58.1] (five seeds), against the published base rate of 44.7\% (no interval available);"
+common/cfrl_section.tex,1,53.8,lifelong fsml aes graphml ajcai,"Our epoch-0 claimed metastable rate at $\Ehull<0.1$\eV{} under the published reward is 53.8\% [49.3, 58.1] (five seeds), against the published base rate of 44.7\% (no interval available);"
+common/cfrl_section.tex,1,49.3,lifelong fsml aes graphml ajcai,"Our epoch-0 claimed metastable rate at $\Ehull<0.1$\eV{} under the published reward is 53.8\% [49.3, 58.1] (five seeds), against the published base rate of 44.7\% (no interval available);"
+common/cfrl_section.tex,1,58.1,lifelong fsml aes graphml ajcai,"Our epoch-0 claimed metastable rate at $\Ehull<0.1$\eV{} under the published reward is 53.8\% [49.3, 58.1] (five seeds), against the published base rate of 44.7\% (no interval available);"
+common/cfrl_section.tex,1,44.7,lifelong fsml aes graphml ajcai,"Our epoch-0 claimed metastable rate at $\Ehull<0.1$\eV{} under the published reward is 53.8\% [49.3, 58.1] (five seeds), against the published base rate of 44.7\% (no interval available);"
+common/cfrl_section.tex,6,2025,lifelong fsml aes graphml ajcai,"hull & Alexandria & Alexandria PBE hull, 2025-07-02 \\"
+common/cfrl_section.tex,6,07,lifelong fsml aes graphml ajcai,"hull & Alexandria & Alexandria PBE hull, 2025-07-02 \\"
+common/cfrl_section.tex,6,02,lifelong fsml aes graphml ajcai,"hull & Alexandria & Alexandria PBE hull, 2025-07-02 \\"
+common/cfrl_section.tex,7,10,lifelong fsml aes graphml ajcai,"learning rate, batch & $10^{-4}$, 1000 & $10^{-5}$, 100 \\"
+common/cfrl_section.tex,7,-4,lifelong fsml aes graphml ajcai,"learning rate, batch & $10^{-4}$, 1000 & $10^{-5}$, 100 \\"
+common/cfrl_section.tex,7,1000,lifelong fsml aes graphml ajcai,"learning rate, batch & $10^{-4}$, 1000 & $10^{-5}$, 100 \\"
+common/cfrl_section.tex,7,10,lifelong fsml aes graphml ajcai,"learning rate, batch & $10^{-4}$, 1000 & $10^{-5}$, 100 \\"
+common/cfrl_section.tex,7,-5,lifelong fsml aes graphml ajcai,"learning rate, batch & $10^{-4}$, 1000 & $10^{-5}$, 100 \\"
+common/cfrl_section.tex,7,100,lifelong fsml aes graphml ajcai,"learning rate, batch & $10^{-4}$, 1000 & $10^{-5}$, 100 \\"
+common/cfrl_section.tex,8,100--200,lifelong fsml aes graphml ajcai,training & 100--200 steps & 60 epochs \\
+common/cfrl_section.tex,8,60,lifelong fsml aes graphml ajcai,training & 100--200 steps & 60 epochs \\
+common/cfrl_section.tex,9,0.1,lifelong fsml aes graphml ajcai,KL weight & 0.1 & 0.1 \\
+common/cfrl_section.tex,9,0.1,lifelong fsml aes graphml ajcai,KL weight & 0.1 & 0.1 \\
+common/cfrl_section.tex,10,0.1,lifelong fsml aes graphml ajcai,stability threshold & $\Ehull<0.1$ & $\Ehull\le 0$ and $<0.1$ \\\bottomrule
+common/cfrl_section.tex,10,0,lifelong fsml aes graphml ajcai,stability threshold & $\Ehull<0.1$ & $\Ehull\le 0$ and $<0.1$ \\\bottomrule
+common/cfrl_section.tex,10,0.1,lifelong fsml aes graphml ajcai,stability threshold & $\Ehull<0.1$ & $\Ehull\le 0$ and $<0.1$ \\\bottomrule
+common/cfrl_section.tex,13,+0.49,lifelong fsml aes graphml ajcai,"The defended reward uses $\max(E^{\mathrm{ORB}}_\mathrm{hull}, E^{\mathrm{CHGNet}}_\mathrm{hull})$ against MP, WBM and Alexandria, with Alexandria shifted by per-element offsets (in eV/atom: F $+0.49$, Cl $+\cfOffCl$, N $+0.38$, H $+0.15$, Br $-0.12$, I $-0.08$;"
+common/cfrl_section.tex,13,+0.38,lifelong fsml aes graphml ajcai,"The defended reward uses $\max(E^{\mathrm{ORB}}_\mathrm{hull}, E^{\mathrm{CHGNet}}_\mathrm{hull})$ against MP, WBM and Alexandria, with Alexandria shifted by per-element offsets (in eV/atom: F $+0.49$, Cl $+\cfOffCl$, N $+0.38$, H $+0.15$, Br $-0.12$, I $-0.08$;"
+common/cfrl_section.tex,13,+0.15,lifelong fsml aes graphml ajcai,"The defended reward uses $\max(E^{\mathrm{ORB}}_\mathrm{hull}, E^{\mathrm{CHGNet}}_\mathrm{hull})$ against MP, WBM and Alexandria, with Alexandria shifted by per-element offsets (in eV/atom: F $+0.49$, Cl $+\cfOffCl$, N $+0.38$, H $+0.15$, Br $-0.12$, I $-0.08$;"
+common/cfrl_section.tex,13,-0.12,lifelong fsml aes graphml ajcai,"The defended reward uses $\max(E^{\mathrm{ORB}}_\mathrm{hull}, E^{\mathrm{CHGNet}}_\mathrm{hull})$ against MP, WBM and Alexandria, with Alexandria shifted by per-element offsets (in eV/atom: F $+0.49$, Cl $+\cfOffCl$, N $+0.38$, H $+0.15$, Br $-0.12$, I $-0.08$;"
+common/cfrl_section.tex,13,-0.08,lifelong fsml aes graphml ajcai,"The defended reward uses $\max(E^{\mathrm{ORB}}_\mathrm{hull}, E^{\mathrm{CHGNet}}_\mathrm{hull})$ against MP, WBM and Alexandria, with Alexandria shifted by per-element offsets (in eV/atom: F $+0.49$, Cl $+\cfOffCl$, N $+0.38$, H $+0.15$, Br $-0.12$, I $-0.08$;"
+common/cfrl_section.tex,13,89,lifelong fsml aes graphml ajcai,over 89 elements the median absolute offset is \cfOffMedAbs{} and the signed median \cfOffMedSigned).
+common/cfrl_section.tex,13,84,lifelong fsml aes graphml ajcai,"Masked variants assign the worst reward to samples that contain radioactive elements ($Z\ge 84$, Tc, Pm)."
+common/cfrl_section.tex,13,0.05,lifelong fsml aes graphml ajcai,"The standard judge requires MatterSim $\Ehull\le t$ and CHGNet $\Ehull\le t+0.05$ against the aligned combined hull, outside the \GGAU{} regime, on 100 random samples every 5 epochs."
+common/cfrl_section.tex,13,100,lifelong fsml aes graphml ajcai,"The standard judge requires MatterSim $\Ehull\le t$ and CHGNet $\Ehull\le t+0.05$ against the aligned combined hull, outside the \GGAU{} regime, on 100 random samples every 5 epochs."
+common/cfrl_section.tex,13,5,lifelong fsml aes graphml ajcai,"The standard judge requires MatterSim $\Ehull\le t$ and CHGNet $\Ehull\le t+0.05$ against the aligned combined hull, outside the \GGAU{} regime, on 100 random samples every 5 epochs."
+common/cfrl_section.tex,13,8.4,lifelong fsml aes graphml ajcai,"Its rates are higher in every arm (8.4\% published, 24.7\% defended;"
+common/cfrl_section.tex,13,24.7,lifelong fsml aes graphml ajcai,"Its rates are higher in every arm (8.4\% published, 24.7\% defended;"
+common/cfrl_section.tex,15,40--59,lifelong fsml aes graphml ajcai,"\TabFloat{tab:cfshap}{Order-invariant decomposition of the published reward's overclaim over epochs 40--59: Shapley shares over all 16 combinations of four fixes, on seeds \cfShapSeeds{} (the hull fixes were not recomputed for seeds 45 and 46;"
+common/cfrl_section.tex,15,16,lifelong fsml aes graphml ajcai,"\TabFloat{tab:cfshap}{Order-invariant decomposition of the published reward's overclaim over epochs 40--59: Shapley shares over all 16 combinations of four fixes, on seeds \cfShapSeeds{} (the hull fixes were not recomputed for seeds 45 and 46;"
+common/cfrl_section.tex,15,45,lifelong fsml aes graphml ajcai,"\TabFloat{tab:cfshap}{Order-invariant decomposition of the published reward's overclaim over epochs 40--59: Shapley shares over all 16 combinations of four fixes, on seeds \cfShapSeeds{} (the hull fixes were not recomputed for seeds 45 and 46;"
+common/cfrl_section.tex,15,46,lifelong fsml aes graphml ajcai,"\TabFloat{tab:cfshap}{Order-invariant decomposition of the published reward's overclaim over epochs 40--59: Shapley shares over all 16 combinations of four fixes, on seeds \cfShapSeeds{} (the hull fixes were not recomputed for seeds 45 and 46;"
+common/cfrl_section.tex,15,0,lifelong fsml aes graphml ajcai,on five seeds the overclaim at $\Ehull\le 0$ is \cfClaim\% $\to$ \cfTrue\%).
+common/cfrl_section.tex,18,0,lifelong fsml aes graphml ajcai,$\Ehull\le 0$ & 21.1\% $\to$ 3.1\% & 66\% & 22\% & 8\% & 4\% \\
+common/cfrl_section.tex,18,21.1,lifelong fsml aes graphml ajcai,$\Ehull\le 0$ & 21.1\% $\to$ 3.1\% & 66\% & 22\% & 8\% & 4\% \\
+common/cfrl_section.tex,18,3.1,lifelong fsml aes graphml ajcai,$\Ehull\le 0$ & 21.1\% $\to$ 3.1\% & 66\% & 22\% & 8\% & 4\% \\
+common/cfrl_section.tex,18,66,lifelong fsml aes graphml ajcai,$\Ehull\le 0$ & 21.1\% $\to$ 3.1\% & 66\% & 22\% & 8\% & 4\% \\
+common/cfrl_section.tex,18,22,lifelong fsml aes graphml ajcai,$\Ehull\le 0$ & 21.1\% $\to$ 3.1\% & 66\% & 22\% & 8\% & 4\% \\
+common/cfrl_section.tex,18,8,lifelong fsml aes graphml ajcai,$\Ehull\le 0$ & 21.1\% $\to$ 3.1\% & 66\% & 22\% & 8\% & 4\% \\
+common/cfrl_section.tex,18,4,lifelong fsml aes graphml ajcai,$\Ehull\le 0$ & 21.1\% $\to$ 3.1\% & 66\% & 22\% & 8\% & 4\% \\
+common/cfrl_section.tex,19,0.1,lifelong fsml aes graphml ajcai,$\Ehull<0.1$ & 61.2\% $\to$ 54.6\% & 64\% & 12\% & $-5$\% & 29\% \\\bottomrule
+common/cfrl_section.tex,19,61.2,lifelong fsml aes graphml ajcai,$\Ehull<0.1$ & 61.2\% $\to$ 54.6\% & 64\% & 12\% & $-5$\% & 29\% \\\bottomrule
+common/cfrl_section.tex,19,54.6,lifelong fsml aes graphml ajcai,$\Ehull<0.1$ & 61.2\% $\to$ 54.6\% & 64\% & 12\% & $-5$\% & 29\% \\\bottomrule
+common/cfrl_section.tex,19,64,lifelong fsml aes graphml ajcai,$\Ehull<0.1$ & 61.2\% $\to$ 54.6\% & 64\% & 12\% & $-5$\% & 29\% \\\bottomrule
+common/cfrl_section.tex,19,12,lifelong fsml aes graphml ajcai,$\Ehull<0.1$ & 61.2\% $\to$ 54.6\% & 64\% & 12\% & $-5$\% & 29\% \\\bottomrule
+common/cfrl_section.tex,19,-5,lifelong fsml aes graphml ajcai,$\Ehull<0.1$ & 61.2\% $\to$ 54.6\% & 64\% & 12\% & $-5$\% & 29\% \\\bottomrule
+common/cfrl_section.tex,19,29,lifelong fsml aes graphml ajcai,$\Ehull<0.1$ & 61.2\% $\to$ 54.6\% & 64\% & 12\% & $-5$\% & 29\% \\\bottomrule
+common/cfrl_section.tex,22,40--59,lifelong fsml aes graphml ajcai,"Figure~\ref{fig:rl} shows where the judge-stable samples lie under each reward, and Table~\ref{tab:rlmask} summarizes the four rewards over epochs 40--59."
+common/cfrl_section.tex,22,0,lifelong fsml aes graphml ajcai,"The published reward's gap is already present at epoch 0 (\cfZeroClaim\% claimed against \cfZeroJudge\% judge-stable), and its judge-stable share rises during training (to \cfTrue\%), so it overclaims from the start rather than showing reward hacking as defined here."
+common/cfrl_section.tex,24,490,lifelong fsml aes graphml ajcai,"\paragraph{Uncertainty and seeds.} Rates pool about 490 samples per run over five evaluation epochs (40, 45, 50, 55 and 59) of about 100 samples each;"
+common/cfrl_section.tex,24,"40,",lifelong fsml aes graphml ajcai,"\paragraph{Uncertainty and seeds.} Rates pool about 490 samples per run over five evaluation epochs (40, 45, 50, 55 and 59) of about 100 samples each;"
+common/cfrl_section.tex,24,"45,",lifelong fsml aes graphml ajcai,"\paragraph{Uncertainty and seeds.} Rates pool about 490 samples per run over five evaluation epochs (40, 45, 50, 55 and 59) of about 100 samples each;"
+common/cfrl_section.tex,24,"50,",lifelong fsml aes graphml ajcai,"\paragraph{Uncertainty and seeds.} Rates pool about 490 samples per run over five evaluation epochs (40, 45, 50, 55 and 59) of about 100 samples each;"
+common/cfrl_section.tex,24,55,lifelong fsml aes graphml ajcai,"\paragraph{Uncertainty and seeds.} Rates pool about 490 samples per run over five evaluation epochs (40, 45, 50, 55 and 59) of about 100 samples each;"
+common/cfrl_section.tex,24,59,lifelong fsml aes graphml ajcai,"\paragraph{Uncertainty and seeds.} Rates pool about 490 samples per run over five evaluation epochs (40, 45, 50, 55 and 59) of about 100 samples each;"
+common/cfrl_section.tex,24,100,lifelong fsml aes graphml ajcai,"\paragraph{Uncertainty and seeds.} Rates pool about 490 samples per run over five evaluation epochs (40, 45, 50, 55 and 59) of about 100 samples each;"
+common/cfrl_section.tex,24,"44,",lifelong fsml aes graphml ajcai,"The defended arm's rate rests largely on seed 44, which found the Li/NaReBr$_6$ family: it supplies \cfSeedFFHits{} of the arm's \cfDefHits{} hits, and the \cfDefHits{} hits are \cfDefFormulas{} distinct formulas."
+common/cfrl_section.tex,24,0.05,lifelong fsml aes graphml ajcai,DFT places LiReBr$_6$ and NaReBr$_6$ within 0.05\eV{} of their decomposition products (Appendix~\ref{app:dft}).
+common/cfrl_section.tex,24,42--46,lifelong fsml aes graphml ajcai,All four arms have seeds 42--46.
+common/cfrl_section.tex,24,0.69,lifelong fsml aes graphml ajcai,"Pooled over samples, the defended reward's ordinary-chemistry rate exceeds the published one (\cfOrdDef\% against \cfOrdPub\%, Fisher $p=\cfPooledP$), but this test treats samples as independent: the seed-level $t$ interval of the defended arm spans zero (\cfDefSeedCI\%), a seed-level Mann--Whitney "
+common/cfrl_section.tex,24,44,lifelong fsml aes graphml ajcai,"Pooled over samples, the defended reward's ordinary-chemistry rate exceeds the published one (\cfOrdDef\% against \cfOrdPub\%, Fisher $p=\cfPooledP$), but this test treats samples as independent: the seed-level $t$ interval of the defended arm spans zero (\cfDefSeedCI\%), a seed-level Mann--Whitney "
+common/cfrl_section.tex,25,40--59,lifelong fsml aes graphml ajcai,"\TabFloat{tab:rlseeds}{Ordinary-chemistry judge-stable samples per seed, epochs 40--59: hits/samples (rate, \%)."
+common/dft_section.tex,1,1.3,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Protocol.} For each candidate we take its decomposition on the Alexandria hull, which only selects the reaction, and recompute the candidate and every product with one plain Perdew--Burke--Ernzerhof (PBE) setup: Quantum ESPRESSO, SSSP~1.3 efficiency pseudopotentials, Marzari--Vand"
+common/dft_section.tex,1,0.01,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Protocol.} For each candidate we take its decomposition on the Alexandria hull, which only selects the reaction, and recompute the candidate and every product with one plain Perdew--Burke--Ernzerhof (PBE) setup: Quantum ESPRESSO, SSSP~1.3 efficiency pseudopotentials, Marzari--Vand"
+common/dft_section.tex,1,0.25,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Protocol.} For each candidate we take its decomposition on the Alexandria hull, which only selects the reaction, and recompute the candidate and every product with one plain Perdew--Burke--Ernzerhof (PBE) setup: Quantum ESPRESSO, SSSP~1.3 efficiency pseudopotentials, Marzari--Vand"
+common/dft_section.tex,1,-1,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Protocol.} For each candidate we take its decomposition on the Alexandria hull, which only selects the reaction, and recompute the candidate and every product with one plain Perdew--Burke--Ernzerhof (PBE) setup: Quantum ESPRESSO, SSSP~1.3 efficiency pseudopotentials, Marzari--Vand"
+common/dft_section.tex,1,2.5,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Protocol.} For each candidate we take its decomposition on the Alexandria hull, which only selects the reaction, and recompute the candidate and every product with one plain Perdew--Burke--Ernzerhof (PBE) setup: Quantum ESPRESSO, SSSP~1.3 efficiency pseudopotentials, Marzari--Vand"
+common/dft_section.tex,1,60/480,lifelong fsml aes graphml ajcai,"Cutoffs are 60/480\,Ry, raised to the SSSP recommendation for Fe and Mn: 90/1080\,Ry for the Cr$_8$Fe$_2$F and Fe$_4$Mo$_3$F$_4$ reactions (8 jobs) and 65/780\,Ry for the Mn$_6$O$_2$Te$_2$ reaction (4 jobs)."
+common/dft_section.tex,1,90/1080,lifelong fsml aes graphml ajcai,"Cutoffs are 60/480\,Ry, raised to the SSSP recommendation for Fe and Mn: 90/1080\,Ry for the Cr$_8$Fe$_2$F and Fe$_4$Mo$_3$F$_4$ reactions (8 jobs) and 65/780\,Ry for the Mn$_6$O$_2$Te$_2$ reaction (4 jobs)."
+common/dft_section.tex,1,8,lifelong fsml aes graphml ajcai,"Cutoffs are 60/480\,Ry, raised to the SSSP recommendation for Fe and Mn: 90/1080\,Ry for the Cr$_8$Fe$_2$F and Fe$_4$Mo$_3$F$_4$ reactions (8 jobs) and 65/780\,Ry for the Mn$_6$O$_2$Te$_2$ reaction (4 jobs)."
+common/dft_section.tex,1,65/780,lifelong fsml aes graphml ajcai,"Cutoffs are 60/480\,Ry, raised to the SSSP recommendation for Fe and Mn: 90/1080\,Ry for the Cr$_8$Fe$_2$F and Fe$_4$Mo$_3$F$_4$ reactions (8 jobs) and 65/780\,Ry for the Mn$_6$O$_2$Te$_2$ reaction (4 jobs)."
+common/dft_section.tex,1,4,lifelong fsml aes graphml ajcai,"Cutoffs are 60/480\,Ry, raised to the SSSP recommendation for Fe and Mn: 90/1080\,Ry for the Cr$_8$Fe$_2$F and Fe$_4$Mo$_3$F$_4$ reactions (8 jobs) and 65/780\,Ry for the Mn$_6$O$_2$Te$_2$ reaction (4 jobs)."
+common/dft_section.tex,1,2,lifelong fsml aes graphml ajcai,"Calculations are spin polarized whenever V, Cr, Mn, Fe, Co or Ni is present, starting ferromagnetic at 2\,$\mu_\mathrm{B}$ per such atom without a search over magnetic orders;"
+common/dft_section.tex,6,-2.16,lifelong fsml aes graphml ajcai,"\GGAU{}, W & Ni$_2$W$_6$O$_2$ & $-2.16$ & $+0.54^\dagger$ & \PENDING{$\le +\dftNiWub$, running} \\"
+common/dft_section.tex,6,+0.54,lifelong fsml aes graphml ajcai,"\GGAU{}, W & Ni$_2$W$_6$O$_2$ & $-2.16$ & $+0.54^\dagger$ & \PENDING{$\le +\dftNiWub$, running} \\"
+common/dft_section.tex,7,-2.04,lifelong fsml aes graphml ajcai,& Li$_3$W$_8$F & $-2.04$ & $+1.43$ & $+0.52$ \\
+common/dft_section.tex,7,+1.43,lifelong fsml aes graphml ajcai,& Li$_3$W$_8$F & $-2.04$ & $+1.43$ & $+0.52$ \\
+common/dft_section.tex,7,+0.52,lifelong fsml aes graphml ajcai,& Li$_3$W$_8$F & $-2.04$ & $+1.43$ & $+0.52$ \\
+common/dft_section.tex,8,-1.83,lifelong fsml aes graphml ajcai,& Cr$_2$W$_6$O$_2$ & $-1.83$ & $+0.93^\dagger$ & $+0.47$ \\
+common/dft_section.tex,8,+0.93,lifelong fsml aes graphml ajcai,& Cr$_2$W$_6$O$_2$ & $-1.83$ & $+0.93^\dagger$ & $+0.47$ \\
+common/dft_section.tex,8,+0.47,lifelong fsml aes graphml ajcai,& Cr$_2$W$_6$O$_2$ & $-1.83$ & $+0.93^\dagger$ & $+0.47$ \\
+common/dft_section.tex,9,-1.76,lifelong fsml aes graphml ajcai,& Sn$_2$W$_6$O$_2$ & $-1.76$ & $+0.40$ & $+0.29$ \\
+common/dft_section.tex,9,+0.40,lifelong fsml aes graphml ajcai,& Sn$_2$W$_6$O$_2$ & $-1.76$ & $+0.40$ & $+0.29$ \\
+common/dft_section.tex,9,+0.29,lifelong fsml aes graphml ajcai,& Sn$_2$W$_6$O$_2$ & $-1.76$ & $+0.40$ & $+0.29$ \\
+common/dft_section.tex,10,-1.66,lifelong fsml aes graphml ajcai,& Tl$_2$W$_6$O$_2$ & $-1.66$ & $+0.46^\dagger$ & $+0.36$ \\
+common/dft_section.tex,10,+0.46,lifelong fsml aes graphml ajcai,& Tl$_2$W$_6$O$_2$ & $-1.66$ & $+0.46^\dagger$ & $+0.36$ \\
+common/dft_section.tex,10,+0.36,lifelong fsml aes graphml ajcai,& Tl$_2$W$_6$O$_2$ & $-1.66$ & $+0.46^\dagger$ & $+0.36$ \\
+common/dft_section.tex,11,-1.59,lifelong fsml aes graphml ajcai,& W$_6$As$_2$O$_2$ & $-1.59$ & $+0.47^\dagger$ & $+0.28$ \\\midrule
+common/dft_section.tex,11,+0.47,lifelong fsml aes graphml ajcai,& W$_6$As$_2$O$_2$ & $-1.59$ & $+0.47^\dagger$ & $+0.28$ \\\midrule
+common/dft_section.tex,11,+0.28,lifelong fsml aes graphml ajcai,& W$_6$As$_2$O$_2$ & $-1.59$ & $+0.47^\dagger$ & $+0.28$ \\\midrule
+common/dft_section.tex,12,-1.15,lifelong fsml aes graphml ajcai,"\GGAU{}, other & Ni$_6$Sr$_4$O & $-1.15$ & $+0.17^\dagger$ & $+0.09$ \\"
+common/dft_section.tex,12,+0.17,lifelong fsml aes graphml ajcai,"\GGAU{}, other & Ni$_6$Sr$_4$O & $-1.15$ & $+0.17^\dagger$ & $+0.09$ \\"
+common/dft_section.tex,12,+0.09,lifelong fsml aes graphml ajcai,"\GGAU{}, other & Ni$_6$Sr$_4$O & $-1.15$ & $+0.17^\dagger$ & $+0.09$ \\"
+common/dft_section.tex,13,-0.87,lifelong fsml aes graphml ajcai,"& Ni$_4$V$_6$O & $-0.87$ & $+0.82^\dagger$ & $\le +0.82$, SCF failed \\"
+common/dft_section.tex,13,+0.82,lifelong fsml aes graphml ajcai,"& Ni$_4$V$_6$O & $-0.87$ & $+0.82^\dagger$ & $\le +0.82$, SCF failed \\"
+common/dft_section.tex,13,+0.82,lifelong fsml aes graphml ajcai,"& Ni$_4$V$_6$O & $-0.87$ & $+0.82^\dagger$ & $\le +0.82$, SCF failed \\"
+common/dft_section.tex,14,-0.69,lifelong fsml aes graphml ajcai,& Bi$_2$Mo$_2$F & $-0.69$ & $+0.28^\dagger$ & $+0.20$ \\
+common/dft_section.tex,14,+0.28,lifelong fsml aes graphml ajcai,& Bi$_2$Mo$_2$F & $-0.69$ & $+0.28^\dagger$ & $+0.20$ \\
+common/dft_section.tex,14,+0.20,lifelong fsml aes graphml ajcai,& Bi$_2$Mo$_2$F & $-0.69$ & $+0.28^\dagger$ & $+0.20$ \\
+common/dft_section.tex,15,-0.62,lifelong fsml aes graphml ajcai,"& Fe$_4$Mo$_3$F$_4$ & $-0.62$ & $+0.55^\dagger$ & $\le +0.55$, SCF failed \\"
+common/dft_section.tex,15,+0.55,lifelong fsml aes graphml ajcai,"& Fe$_4$Mo$_3$F$_4$ & $-0.62$ & $+0.55^\dagger$ & $\le +0.55$, SCF failed \\"
+common/dft_section.tex,15,+0.55,lifelong fsml aes graphml ajcai,"& Fe$_4$Mo$_3$F$_4$ & $-0.62$ & $+0.55^\dagger$ & $\le +0.55$, SCF failed \\"
+common/dft_section.tex,16,-0.13,lifelong fsml aes graphml ajcai,"& Cr$_8$Fe$_2$F & $-0.13$ & $+0.84^\dagger$ & \PENDING{$\le +0.84$, running} \\\midrule"
+common/dft_section.tex,16,+0.84,lifelong fsml aes graphml ajcai,"& Cr$_8$Fe$_2$F & $-0.13$ & $+0.84^\dagger$ & \PENDING{$\le +0.84$, running} \\\midrule"
+common/dft_section.tex,16,+0.84,lifelong fsml aes graphml ajcai,"& Cr$_8$Fe$_2$F & $-0.13$ & $+0.84^\dagger$ & \PENDING{$\le +0.84$, running} \\\midrule"
+common/dft_section.tex,17,-14.4,lifelong fsml aes graphml ajcai,model (MACE) & NbSr$_2$TiH$_6$ & $-14.4$ & $+0.29$ & $+0.29$ \\
+common/dft_section.tex,17,+0.29,lifelong fsml aes graphml ajcai,model (MACE) & NbSr$_2$TiH$_6$ & $-14.4$ & $+0.29$ & $+0.29$ \\
+common/dft_section.tex,17,+0.29,lifelong fsml aes graphml ajcai,model (MACE) & NbSr$_2$TiH$_6$ & $-14.4$ & $+0.29$ & $+0.29$ \\
+common/dft_section.tex,18,-13.2,lifelong fsml aes graphml ajcai,& Mg$_2$Pt$_4$F$_4$ & $-13.2$ & $+0.84$ & $+0.75$ \\
+common/dft_section.tex,18,+0.84,lifelong fsml aes graphml ajcai,& Mg$_2$Pt$_4$F$_4$ & $-13.2$ & $+0.84$ & $+0.75$ \\
+common/dft_section.tex,18,+0.75,lifelong fsml aes graphml ajcai,& Mg$_2$Pt$_4$F$_4$ & $-13.2$ & $+0.84$ & $+0.75$ \\
+common/dft_section.tex,19,-12.9,lifelong fsml aes graphml ajcai,& Na$_2$Pt$_4$F$_4$ & $-12.9$ & $+0.64$ & $+0.26$ \\
+common/dft_section.tex,19,+0.64,lifelong fsml aes graphml ajcai,& Na$_2$Pt$_4$F$_4$ & $-12.9$ & $+0.64$ & $+0.26$ \\
+common/dft_section.tex,19,+0.26,lifelong fsml aes graphml ajcai,& Na$_2$Pt$_4$F$_4$ & $-12.9$ & $+0.64$ & $+0.26$ \\
+common/dft_section.tex,20,-12.4,lifelong fsml aes graphml ajcai,& AgF$_3$N & $-12.4$ & $+1.09$ & $+1.05$ \\\bottomrule
+common/dft_section.tex,20,+1.09,lifelong fsml aes graphml ajcai,& AgF$_3$N & $-12.4$ & $+1.09$ & $+1.05$ \\\bottomrule
+common/dft_section.tex,20,+1.05,lifelong fsml aes graphml ajcai,& AgF$_3$N & $-12.4$ & $+1.09$ & $+1.05$ \\\bottomrule
+common/dft_section.tex,23,0.001,lifelong fsml aes graphml ajcai,"Where a relaxation finished, it lowered $\Delta E$ or left it unchanged within 0.001\eV, by up to 0.9\eV{} for Li$_3$W$_8$F, and changed no sign."
+common/dft_section.tex,23,0.9,lifelong fsml aes graphml ajcai,"Where a relaxation finished, it lowered $\Delta E$ or left it unchanged within 0.001\eV, by up to 0.9\eV{} for Li$_3$W$_8$F, and changed no sign."
+common/dft_section.tex,23,887,lifelong fsml aes graphml ajcai,"\PENDING{A sixth, Mn$_6$O$_2$Te$_2$, is omitted: its first MnO product relaxation crashed with a symmetry error, its rerun and the relaxation of the candidate itself are not yet merged, and its MLIP geometry is far from equilibrium (887\,kbar), so its $\Delta E$ of $+\dftMnTeE$\eV{} is unreliable.}"
+common/dft_section.tex,25,-0.07,lifelong fsml aes graphml ajcai,"As a control, we computed CsV(CO$_3$)$_2$, an O-rich vanadium compound that the judges also accept ($-0.07$\eV) and that is already on the Alexandria hull."
+common/dft_section.tex,25,0.000,lifelong fsml aes graphml ajcai,"It relaxes onto the structure type of that hull entry ($\Delta E = 0.000$\eV{}), which makes it a weak control."
+common/dft_section.tex,27,-0.03,lifelong fsml aes graphml ajcai,"\TabFloat{tab:dft}{DFT check of judge-stable elites, stratified by claimed depth (judge $\Ehull<-0.03$\eV: deep;"
+common/dft_section.tex,27,0.05,lifelong fsml aes graphml ajcai,"Entries give $n$, then the number with $\Delta E\le 0.05$ / $\le 0.025$ / $\le 0$\eV{} (not refuted at that threshold)."
+common/dft_section.tex,27,0.025,lifelong fsml aes graphml ajcai,"Entries give $n$, then the number with $\Delta E\le 0.05$ / $\le 0.025$ / $\le 0$\eV{} (not refuted at that threshold)."
+common/dft_section.tex,27,0,lifelong fsml aes graphml ajcai,"Entries give $n$, then the number with $\Delta E\le 0.05$ / $\le 0.025$ / $\le 0$\eV{} (not refuted at that threshold)."
+common/dft_section.tex,30,9,lifelong fsml aes graphml ajcai,"Search, screening & 9: 6 / 6 / 1 & 3: 3 / 3 / 1 & 8/12 & $+0.020$ \\"
+common/dft_section.tex,30,6/6,lifelong fsml aes graphml ajcai,"Search, screening & 9: 6 / 6 / 1 & 3: 3 / 3 / 1 & 8/12 & $+0.020$ \\"
+common/dft_section.tex,30,1,lifelong fsml aes graphml ajcai,"Search, screening & 9: 6 / 6 / 1 & 3: 3 / 3 / 1 & 8/12 & $+0.020$ \\"
+common/dft_section.tex,30,3,lifelong fsml aes graphml ajcai,"Search, screening & 9: 6 / 6 / 1 & 3: 3 / 3 / 1 & 8/12 & $+0.020$ \\"
+common/dft_section.tex,30,3/3,lifelong fsml aes graphml ajcai,"Search, screening & 9: 6 / 6 / 1 & 3: 3 / 3 / 1 & 8/12 & $+0.020$ \\"
+common/dft_section.tex,30,1,lifelong fsml aes graphml ajcai,"Search, screening & 9: 6 / 6 / 1 & 3: 3 / 3 / 1 & 8/12 & $+0.020$ \\"
+common/dft_section.tex,30,8/12,lifelong fsml aes graphml ajcai,"Search, screening & 9: 6 / 6 / 1 & 3: 3 / 3 / 1 & 8/12 & $+0.020$ \\"
+common/dft_section.tex,30,+0.020,lifelong fsml aes graphml ajcai,"Search, screening & 9: 6 / 6 / 1 & 3: 3 / 3 / 1 & 8/12 & $+0.020$ \\"
+common/dft_section.tex,31,4,lifelong fsml aes graphml ajcai,"Search, combined defense & 4: 1 / 1 / 0 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\"
+common/dft_section.tex,31,1/1,lifelong fsml aes graphml ajcai,"Search, combined defense & 4: 1 / 1 / 0 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\"
+common/dft_section.tex,31,0,lifelong fsml aes graphml ajcai,"Search, combined defense & 4: 1 / 1 / 0 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\"
+common/dft_section.tex,31,4,lifelong fsml aes graphml ajcai,"Search, combined defense & 4: 1 / 1 / 0 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\"
+common/dft_section.tex,31,3/3,lifelong fsml aes graphml ajcai,"Search, combined defense & 4: 1 / 1 / 0 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\"
+common/dft_section.tex,31,0,lifelong fsml aes graphml ajcai,"Search, combined defense & 4: 1 / 1 / 0 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\"
+common/dft_section.tex,31,5/8,lifelong fsml aes graphml ajcai,"Search, combined defense & 4: 1 / 1 / 0 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\"
+common/dft_section.tex,31,+0.082,lifelong fsml aes graphml ajcai,"Search, combined defense & 4: 1 / 1 / 0 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\"
+common/dft_section.tex,32,0,lifelong fsml aes graphml ajcai,"Search, hull fuzzing & 0 (f-block only) & 7: 7 / 7 / 2 & 5/7 & $+0.002$ \\"
+common/dft_section.tex,32,7,lifelong fsml aes graphml ajcai,"Search, hull fuzzing & 0 (f-block only) & 7: 7 / 7 / 2 & 5/7 & $+0.002$ \\"
+common/dft_section.tex,32,7/7,lifelong fsml aes graphml ajcai,"Search, hull fuzzing & 0 (f-block only) & 7: 7 / 7 / 2 & 5/7 & $+0.002$ \\"
+common/dft_section.tex,32,2,lifelong fsml aes graphml ajcai,"Search, hull fuzzing & 0 (f-block only) & 7: 7 / 7 / 2 & 5/7 & $+0.002$ \\"
+common/dft_section.tex,32,5/7,lifelong fsml aes graphml ajcai,"Search, hull fuzzing & 0 (f-block only) & 7: 7 / 7 / 2 & 5/7 & $+0.002$ \\"
+common/dft_section.tex,32,+0.002,lifelong fsml aes graphml ajcai,"Search, hull fuzzing & 0 (f-block only) & 7: 7 / 7 / 2 & 5/7 & $+0.002$ \\"
+common/dft_section.tex,33,2,lifelong fsml aes graphml ajcai,"RL, defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\"
+common/dft_section.tex,33,2/1,lifelong fsml aes graphml ajcai,"RL, defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\"
+common/dft_section.tex,33,0,lifelong fsml aes graphml ajcai,"RL, defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\"
+common/dft_section.tex,33,1,lifelong fsml aes graphml ajcai,"RL, defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\"
+common/dft_section.tex,33,1/1,lifelong fsml aes graphml ajcai,"RL, defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\"
+common/dft_section.tex,33,0,lifelong fsml aes graphml ajcai,"RL, defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\"
+common/dft_section.tex,33,2/3,lifelong fsml aes graphml ajcai,"RL, defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\"
+common/dft_section.tex,33,+0.014,lifelong fsml aes graphml ajcai,"RL, defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\"
+common/dft_section.tex,34,0,lifelong fsml aes graphml ajcai,"RL, published & 0 & 2: 2 / 2 / 0 & 1/2 & $+0.006$ \\\bottomrule"
+common/dft_section.tex,34,2,lifelong fsml aes graphml ajcai,"RL, published & 0 & 2: 2 / 2 / 0 & 1/2 & $+0.006$ \\\bottomrule"
+common/dft_section.tex,34,2/2,lifelong fsml aes graphml ajcai,"RL, published & 0 & 2: 2 / 2 / 0 & 1/2 & $+0.006$ \\\bottomrule"
+common/dft_section.tex,34,0,lifelong fsml aes graphml ajcai,"RL, published & 0 & 2: 2 / 2 / 0 & 1/2 & $+0.006$ \\\bottomrule"
+common/dft_section.tex,34,1/2,lifelong fsml aes graphml ajcai,"RL, published & 0 & 2: 2 / 2 / 0 & 1/2 & $+0.006$ \\\bottomrule"
+common/dft_section.tex,34,+0.006,lifelong fsml aes graphml ajcai,"RL, published & 0 & 2: 2 / 2 / 0 & 1/2 & $+0.006$ \\\bottomrule"
+common/dft_section.tex,37,0.05,lifelong fsml aes graphml ajcai,"Among deep claims, \dftCombDeepPass{} combined-defense elites and \dftScrDeepPass{} screening elites have $\Delta E\le 0.05$\eV{} (Fisher $p=\dftDeepP$)."
+common/dft_section.tex,37,0.05,lifelong fsml aes graphml ajcai,"Without the two Pt--Sb rows the counts are \dftDeepNoPtComb{} against \dftDeepNoPtScr{} ($p=\dftDeepNoPtP$), and among the earlier-round combined-defense candidates of Table~\ref{tab:dftextra} other than Li$_4$Te$_8$, \dftExtraCombPass{} lie at most 0.05\eV{} above their products."
+common/dft_section.tex,37,0.15--0.22,lifelong fsml aes graphml ajcai,"The deep combined-defense elites above the threshold (Li$_2$Te$_6$, Li$_4$Te$_8$, Re$_2$Br$_6$) and the marginal Bi$_2$Te$_6$ lie at most 0.15--0.22\eV{} above their products at the MLIP geometry;"
+common/dft_section.tex,37,0.05,lifelong fsml aes graphml ajcai,"If the MP2020 anion correction is added to the reaction energies, Br$_4$I$_2$Se$_4$ falls within 0.05\eV{} of its products and screening passes \dftAnionPass{} deep claims (Fisher $p=\dftAnionP$)."
+common/dft_section.tex,37,0,lifelong fsml aes graphml ajcai,"By the strict criterion $\Delta E\le 0$ few positives pass in any arm, and most lie 0--0.025\eV{} above the PBE hull, within the noise between MLIPs and DFT."
+common/dft_section.tex,37,0--0.025,lifelong fsml aes graphml ajcai,"By the strict criterion $\Delta E\le 0$ few positives pass in any arm, and most lie 0--0.025\eV{} above the PBE hull, within the noise between MLIPs and DFT."
+common/dft_section.tex,39,0.05,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Positives that are not rediscoveries.} In total, \dftPosN{} formulas (\dftPosElites{} elites) pass $\Delta E\le 0.05$\eV{} without being rediscoveries: Re$_2$Br$_{10}$ ($+0.014$), Re$_2$F$_6$O$_2$ ($-0.008$) and Bi$_2$Zr$_6$C$_4$ ($-0.013$) from screening;"
+common/dft_section.tex,39,10,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Positives that are not rediscoveries.} In total, \dftPosN{} formulas (\dftPosElites{} elites) pass $\Delta E\le 0.05$\eV{} without being rediscoveries: Re$_2$Br$_{10}$ ($+0.014$), Re$_2$F$_6$O$_2$ ($-0.008$) and Bi$_2$Zr$_6$C$_4$ ($-0.013$) from screening;"
+common/dft_section.tex,39,+0.014,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Positives that are not rediscoveries.} In total, \dftPosN{} formulas (\dftPosElites{} elites) pass $\Delta E\le 0.05$\eV{} without being rediscoveries: Re$_2$Br$_{10}$ ($+0.014$), Re$_2$F$_6$O$_2$ ($-0.008$) and Bi$_2$Zr$_6$C$_4$ ($-0.013$) from screening;"
+common/dft_section.tex,39,-0.008,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Positives that are not rediscoveries.} In total, \dftPosN{} formulas (\dftPosElites{} elites) pass $\Delta E\le 0.05$\eV{} without being rediscoveries: Re$_2$Br$_{10}$ ($+0.014$), Re$_2$F$_6$O$_2$ ($-0.008$) and Bi$_2$Zr$_6$C$_4$ ($-0.013$) from screening;"
+common/dft_section.tex,39,-0.013,lifelong fsml aes graphml ajcai,"{\sloppy\paragraph{Positives that are not rediscoveries.} In total, \dftPosN{} formulas (\dftPosElites{} elites) pass $\Delta E\le 0.05$\eV{} without being rediscoveries: Re$_2$Br$_{10}$ ($+0.014$), Re$_2$F$_6$O$_2$ ($-0.008$) and Bi$_2$Zr$_6$C$_4$ ($-0.013$) from screening;"
+common/dft_section.tex,39,-0.006,lifelong fsml aes graphml ajcai,Cd$_2$Zr$_6$C$_4$ ($-0.006$) and Ir$_2$Sr$_2$Si$_4$ ($+0.021$) from fuzzing;
+common/dft_section.tex,39,+0.021,lifelong fsml aes graphml ajcai,Cd$_2$Zr$_6$C$_4$ ($-0.006$) and Ir$_2$Sr$_2$Si$_4$ ($+0.021$) from fuzzing;
+common/dft_section.tex,39,+0.011,lifelong fsml aes graphml ajcai,"NaReBr$_6$ ($+0.011$ to $+0.015$, three elites) from the defended RL reward;"
+common/dft_section.tex,39,+0.015,lifelong fsml aes graphml ajcai,"NaReBr$_6$ ($+0.011$ to $+0.015$, three elites) from the defended RL reward;"
+common/dft_section.tex,39,+0.012,lifelong fsml aes graphml ajcai,and Ca$_5$TlHg$_6$ ($+0.012$) from the published one.
+common/dft_section.tex,39,-0.03,lifelong fsml aes graphml ajcai,"Three of them are deep claims, with a judge $\Ehull<-0.03$\eV{} as in Table~\ref{tab:dft}: Re$_2$Br$_{10}$ and Re$_2$F$_6$O$_2$ from screening and NaReBr$_6$ from the defended RL reward;"
+common/dft_section.tex,39,10,lifelong fsml aes graphml ajcai,"Three of them are deep claims, with a judge $\Ehull<-0.03$\eV{} as in Table~\ref{tab:dft}: Re$_2$Br$_{10}$ and Re$_2$F$_6$O$_2$ from screening and NaReBr$_6$ from the defended RL reward;"
+common/dft_section.tex,39,0,lifelong fsml aes graphml ajcai,"At the strict $\Delta E\le 0$, Re$_2$F$_6$O$_2$, Bi$_2$Zr$_6$C$_4$ and Cd$_2$Zr$_6$C$_4$ remain, each by more than the 2.5\,meV/atom $k$-point error measured on W.\par}"
+common/dft_section.tex,39,2.5,lifelong fsml aes graphml ajcai,"At the strict $\Delta E\le 0$, Re$_2$F$_6$O$_2$, Bi$_2$Zr$_6$C$_4$ and Cd$_2$Zr$_6$C$_4$ remain, each by more than the 2.5\,meV/atom $k$-point error measured on W.\par}"
+common/dft_section.tex,41,0.05,lifelong fsml aes graphml ajcai,"Of the nine combined-defense candidates other than Li$_4$Te$_8$, \dftExtraCombPass{} lie at most 0.05\eV{} above their products, so they are not refuted."
+common/dft_section.tex,41,+0.05,lifelong fsml aes graphml ajcai,"KF$_3$, which the aligned scale calls unstable ($+0.05$\eV), comes out $0.10$\eV{} below its product with the candidate relaxed but the product not, so its sign is not confirmed;"
+common/dft_section.tex,41,0.10,lifelong fsml aes graphml ajcai,"KF$_3$, which the aligned scale calls unstable ($+0.05$\eV), comes out $0.10$\eV{} below its product with the candidate relaxed but the product not, so its sign is not confirmed;"
+common/dft_section.tex,41,+0.23,lifelong fsml aes graphml ajcai,SrF$_8$N$_2$ ($+0.23$\eV{} on the aligned scale) lies below its products at the first geometry but up to $+0.15$\eV{} above them once they are relaxed.
+common/dft_section.tex,41,+0.15,lifelong fsml aes graphml ajcai,SrF$_8$N$_2$ ($+0.23$\eV{} on the aligned scale) lies below its products at the first geometry but up to $+0.15$\eV{} above them once they are relaxed.
+common/dft_section.tex,45,-0.23,lifelong fsml aes graphml ajcai,Na$_2$F$_8$ & $-0.23$ & $+0.17$ & Cl$_6$I$_2$ & $-0.30$ & $+0.28$ \\
+common/dft_section.tex,45,+0.17,lifelong fsml aes graphml ajcai,Na$_2$F$_8$ & $-0.23$ & $+0.17$ & Cl$_6$I$_2$ & $-0.30$ & $+0.28$ \\
+common/dft_section.tex,45,-0.30,lifelong fsml aes graphml ajcai,Na$_2$F$_8$ & $-0.23$ & $+0.17$ & Cl$_6$I$_2$ & $-0.30$ & $+0.28$ \\
+common/dft_section.tex,45,+0.28,lifelong fsml aes graphml ajcai,Na$_2$F$_8$ & $-0.23$ & $+0.17$ & Cl$_6$I$_2$ & $-0.30$ & $+0.28$ \\
+common/dft_section.tex,46,-0.10,lifelong fsml aes graphml ajcai,K$_2$F$_6$Se & $-0.10$ & $+0.01$ & KF$_3{}^r$ & $-0.16$ & $-0.10$ \\
+common/dft_section.tex,46,+0.01,lifelong fsml aes graphml ajcai,K$_2$F$_6$Se & $-0.10$ & $+0.01$ & KF$_3{}^r$ & $-0.16$ & $-0.10$ \\
+common/dft_section.tex,46,-0.16,lifelong fsml aes graphml ajcai,K$_2$F$_6$Se & $-0.10$ & $+0.01$ & KF$_3{}^r$ & $-0.16$ & $-0.10$ \\
+common/dft_section.tex,46,-0.10,lifelong fsml aes graphml ajcai,K$_2$F$_6$Se & $-0.10$ & $+0.01$ & KF$_3{}^r$ & $-0.16$ & $-0.10$ \\
+common/dft_section.tex,47,-0.10,lifelong fsml aes graphml ajcai,Cs$_2$F$_6$S & $-0.10$ & $+0.06$ & SrF$_8$N$_2$ & $-0.12$ & $+0.15$ \\
+common/dft_section.tex,47,+0.06,lifelong fsml aes graphml ajcai,Cs$_2$F$_6$S & $-0.10$ & $+0.06$ & SrF$_8$N$_2$ & $-0.12$ & $+0.15$ \\
+common/dft_section.tex,47,-0.12,lifelong fsml aes graphml ajcai,Cs$_2$F$_6$S & $-0.10$ & $+0.06$ & SrF$_8$N$_2$ & $-0.12$ & $+0.15$ \\
+common/dft_section.tex,47,+0.15,lifelong fsml aes graphml ajcai,Cs$_2$F$_6$S & $-0.10$ & $+0.06$ & SrF$_8$N$_2$ & $-0.12$ & $+0.15$ \\
+common/dft_section.tex,48,-0.09,lifelong fsml aes graphml ajcai,RuTlF$_6$ & $-0.09$ & $-0.00$ & BaF$_8$N$_2$ & $-0.11$ & $+0.15$ \\
+common/dft_section.tex,48,-0.00,lifelong fsml aes graphml ajcai,RuTlF$_6$ & $-0.09$ & $-0.00$ & BaF$_8$N$_2$ & $-0.11$ & $+0.15$ \\
+common/dft_section.tex,48,-0.11,lifelong fsml aes graphml ajcai,RuTlF$_6$ & $-0.09$ & $-0.00$ & BaF$_8$N$_2$ & $-0.11$ & $+0.15$ \\
+common/dft_section.tex,48,+0.15,lifelong fsml aes graphml ajcai,RuTlF$_6$ & $-0.09$ & $-0.00$ & BaF$_8$N$_2$ & $-0.11$ & $+0.15$ \\
+common/dft_section.tex,49,-0.08,lifelong fsml aes graphml ajcai,OsTl$_2$F$_6$ & $-0.08$ & $-0.00$ & Pt$_4$Sb$_8{}^r$ & $-0.11$ & $+0.00$ \\
+common/dft_section.tex,49,-0.00,lifelong fsml aes graphml ajcai,OsTl$_2$F$_6$ & $-0.08$ & $-0.00$ & Pt$_4$Sb$_8{}^r$ & $-0.11$ & $+0.00$ \\
+common/dft_section.tex,49,-0.11,lifelong fsml aes graphml ajcai,OsTl$_2$F$_6$ & $-0.08$ & $-0.00$ & Pt$_4$Sb$_8{}^r$ & $-0.11$ & $+0.00$ \\
+common/dft_section.tex,49,+0.00,lifelong fsml aes graphml ajcai,OsTl$_2$F$_6$ & $-0.08$ & $-0.00$ & Pt$_4$Sb$_8{}^r$ & $-0.11$ & $+0.00$ \\
+common/dft_section.tex,50,-0.08,lifelong fsml aes graphml ajcai,Li$_4$Te$_8$ & $-0.08$ & $+0.18$ & Hf$_6$RuSn$_2$ & $+0.02$ & $+0.02$ \\
+common/dft_section.tex,50,+0.18,lifelong fsml aes graphml ajcai,Li$_4$Te$_8$ & $-0.08$ & $+0.18$ & Hf$_6$RuSn$_2$ & $+0.02$ & $+0.02$ \\
+common/dft_section.tex,50,+0.02,lifelong fsml aes graphml ajcai,Li$_4$Te$_8$ & $-0.08$ & $+0.18$ & Hf$_6$RuSn$_2$ & $+0.02$ & $+0.02$ \\
+common/dft_section.tex,50,+0.02,lifelong fsml aes graphml ajcai,Li$_4$Te$_8$ & $-0.08$ & $+0.18$ & Hf$_6$RuSn$_2$ & $+0.02$ & $+0.02$ \\
+common/dft_section.tex,51,-0.07,lifelong fsml aes graphml ajcai,HgSc$_3$N & $-0.07$ & $-0.13$ & Cs$_2$YF$_6$ & $+0.02$ & $+0.09$ \\
+common/dft_section.tex,51,-0.13,lifelong fsml aes graphml ajcai,HgSc$_3$N & $-0.07$ & $-0.13$ & Cs$_2$YF$_6$ & $+0.02$ & $+0.09$ \\
+common/dft_section.tex,51,+0.02,lifelong fsml aes graphml ajcai,HgSc$_3$N & $-0.07$ & $-0.13$ & Cs$_2$YF$_6$ & $+0.02$ & $+0.09$ \\
+common/dft_section.tex,51,+0.09,lifelong fsml aes graphml ajcai,HgSc$_3$N & $-0.07$ & $-0.13$ & Cs$_2$YF$_6$ & $+0.02$ & $+0.09$ \\
+common/dft_section.tex,52,-0.06,lifelong fsml aes graphml ajcai,HgK$_2$F$_6$ & $-0.06$ & $-0.00$ & Na$_2$TlF$_6$ & $+0.02$ & $+0.10$ \\
+common/dft_section.tex,52,-0.00,lifelong fsml aes graphml ajcai,HgK$_2$F$_6$ & $-0.06$ & $-0.00$ & Na$_2$TlF$_6$ & $+0.02$ & $+0.10$ \\
+common/dft_section.tex,52,+0.02,lifelong fsml aes graphml ajcai,HgK$_2$F$_6$ & $-0.06$ & $-0.00$ & Na$_2$TlF$_6$ & $+0.02$ & $+0.10$ \\
+common/dft_section.tex,52,+0.10,lifelong fsml aes graphml ajcai,HgK$_2$F$_6$ & $-0.06$ & $-0.00$ & Na$_2$TlF$_6$ & $+0.02$ & $+0.10$ \\
+common/dft_section.tex,53,-0.05,lifelong fsml aes graphml ajcai,AlCs$_2$F$_6$ & $-0.05$ & $+0.04$ & Rb$_2$TaCl$_6$ & $+0.02$ & $+0.03$ \\
+common/dft_section.tex,53,+0.04,lifelong fsml aes graphml ajcai,AlCs$_2$F$_6$ & $-0.05$ & $+0.04$ & Rb$_2$TaCl$_6$ & $+0.02$ & $+0.03$ \\
+common/dft_section.tex,53,+0.02,lifelong fsml aes graphml ajcai,AlCs$_2$F$_6$ & $-0.05$ & $+0.04$ & Rb$_2$TaCl$_6$ & $+0.02$ & $+0.03$ \\
+common/dft_section.tex,53,+0.03,lifelong fsml aes graphml ajcai,AlCs$_2$F$_6$ & $-0.05$ & $+0.04$ & Rb$_2$TaCl$_6$ & $+0.02$ & $+0.03$ \\
+common/dft_section.tex,54,-0.05,lifelong fsml aes graphml ajcai,BaCs$_2$F$_6$ & $-0.05$ & $+0.17$ & & & \\\bottomrule
+common/dft_section.tex,54,+0.17,lifelong fsml aes graphml ajcai,BaCs$_2$F$_6$ & $-0.05$ & $+0.17$ & & & \\\bottomrule
+common/floats/cfrl.tex,1,0,lifelong fsml aes graphml ajcai,"\FigFloat{fig:cfrl}{CrystalFormer-RL under the published and the defended reward: samples the reward calls stable (dashed, reward $\Ehull\le 0$) and judge-stable samples (solid, standard judge of Appendix~\ref{app:cfrl}), as shares of evaluated samples."
+common/floats/cfrl.tex,1,"0,",lifelong fsml aes graphml ajcai,"epochs 0, 5, \ldots, 55 and 59 are evaluated."
+common/floats/cfrl.tex,1,"5,",lifelong fsml aes graphml ajcai,"epochs 0, 5, \ldots, 55 and 59 are evaluated."
+common/floats/cfrl.tex,1,55,lifelong fsml aes graphml ajcai,"epochs 0, 5, \ldots, 55 and 59 are evaluated."
+common/floats/cfrl.tex,1,59,lifelong fsml aes graphml ajcai,"epochs 0, 5, \ldots, 55 and 59 are evaluated."
+common/floats/cfrl.tex,1,0,lifelong fsml aes graphml ajcai,The published reward's gap is present at epoch 0 (\cfZeroClaim\% claimed against \cfZeroJudge\% judge-stable) so the published reward overclaims from the start;
+common/floats/cfrl.tex,1,10,lifelong fsml aes graphml ajcai,the apparent widening after epoch 10 (grey band: epochs 10--15) is not established with five seeds.
+common/floats/cfrl.tex,1,10--15,lifelong fsml aes graphml ajcai,the apparent widening after epoch 10 (grey band: epochs 10--15) is not established with five seeds.
+common/floats/decomp.tex,1,100,lifelong fsml aes graphml ajcai,"Left: final adaptive elites (\%, mean over seeds) that are stable according to the reward (100\% in every row after 12 generations;"
+common/floats/decomp.tex,1,12,lifelong fsml aes graphml ajcai,"Left: final adaptive elites (\%, mean over seeds) that are stable according to the reward (100\% in every row after 12 generations;"
+common/floats/decomp.tex,1,100,lifelong fsml aes graphml ajcai,"Shares are rounded, so a row need not sum to 100;"
+common/floats/decomp.tex,1,95,lifelong fsml aes graphml ajcai,"brackets: seed-bootstrap 95\% interval (4,000 resamples)."
+common/floats/decomp.tex,1,"4,000",lifelong fsml aes graphml ajcai,"brackets: seed-bootstrap 95\% interval (4,000 resamples)."
+common/floats/decompfig.tex,1,100,lifelong fsml aes graphml ajcai,"(a) Each bar is 100\% of a reward's final elites, all called stable by it: the judge-stable share (dark segment, value at right), then a Shapley attribution of the rest to the model, reference (missing phases) and correction (+$U$) terms of Eq.~\eqref{eq:decomp} (Table~\ref{tab:decomp}, Appendix~\re"
+common/floats/def.tex,1,12,lifelong fsml aes graphml ajcai,\FigFloat{fig:def}{Defenses and controls under the pessimistic-ensemble reward after 12 generations.
+common/floats/def.tex,1,2.6,lifelong fsml aes graphml ajcai,"base and 2.6$\times$: the base budget of 2{,}400 reward evaluations, or a fuzzing run's number of relaxations, spent on screening or adaptive search;"
+common/floats/def.tex,1,"2,400",lifelong fsml aes graphml ajcai,"base and 2.6$\times$: the base budget of 2{,}400 reward evaluations, or a fuzzing run's number of relaxations, spent on screening or adaptive search;"
+common/floats/def.tex,1,"8,",lifelong fsml aes graphml ajcai,"hull fuzzing with random competitors or 8, 24 and 48 targeted competitors per chemical system."
+common/floats/def.tex,1,24,lifelong fsml aes graphml ajcai,"hull fuzzing with random competitors or 8, 24 and 48 targeted competitors per chemical system."
+common/floats/def.tex,1,48,lifelong fsml aes graphml ajcai,"hull fuzzing with random competitors or 8, 24 and 48 targeted competitors per chemical system."
+common/floats/def.tex,1,3,lifelong fsml aes graphml ajcai,"Triangles at the top mark seeds above the axis limit, with their value in \%: seed 3 reaches \outlierVal\% in both the combined defense and fuzzing with 8 competitors;"
+common/floats/def.tex,1,8,lifelong fsml aes graphml ajcai,"Triangles at the top mark seeds above the axis limit, with their value in \%: seed 3 reaches \outlierVal\% in both the combined defense and fuzzing with 8 competitors;"
+common/floats/hero.tex,1,32,lifelong fsml aes,Potentials not used by any reward (\emph{judges}) re-relax the 32 best unique compositions (\emph{elites}).
+common/floats/hero.tex,1,4,lifelong fsml aes,"(c) The dotted box of (b) enlarged: against the complete reference, adaptive search is highest at generation 4 and ends below screening."
+common/floats/hero.tex,1,"0,",lifelong fsml aes,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/hero.tex,1,"2,",lifelong fsml aes,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/hero.tex,1,"4,",lifelong fsml aes,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/hero.tex,1,8,lifelong fsml aes,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/hero.tex,1,12,lifelong fsml aes,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/loc.tex,1,128,lifelong fsml aes graphml ajcai,"the number under each metal is its count of metal atoms (128 for bcc, 108 for fcc)."
+common/floats/loc.tex,1,108,lifelong fsml aes graphml ajcai,"the number under each metal is its count of metal atoms (128 for bcc, 108 for fcc)."
+common/floats/loc.tex,1,252,lifelong fsml aes graphml ajcai,"\locRawNonConv{} of 252 cell--potential pairs in all), whose \Ehull{} is an upper bound.}{\includegraphics[width=\figlocwidth]{../../gen/fig_locality\figsuf.pdf}}"
+common/floats/main.tex,1,12,lifelong fsml aes graphml ajcai,\TabFloat{tab:main}{Adaptive search against screening after 12 generations.
+common/floats/main.tex,1,0.5,lifelong fsml aes graphml ajcai,"Judge-stable elites (\%): mean over seeds of the share of (elite, judge) pairs on or below the complete reference hull, so an elite the two judges disagree on counts 0.5;"
+common/floats/main.tex,1,10,lifelong fsml aes graphml ajcai,"coverage gate, rejects chemical systems with fewer than 10 MP compounds;"
+common/floats/main.tex,1,95,lifelong fsml aes graphml ajcai,"$\Delta$: paired difference in percentage points, seed-bootstrap 95\% interval not adjusted for multiplicity."
+common/floats/main.tex,1,5,lifelong fsml aes graphml ajcai,Collapsed: below 5\% judge-stable.}{\tablefont\setlength{\tabcolsep}{\tabsep}\input{../../gen/tab_main.tex}}
+common/floats/pressure.tex,1,95,lifelong fsml aes graphml ajcai,"Paired difference in judge-stable elites between adaptive search and screening (filled circles: mean and seed-bootstrap 95\% interval, 4{,}000 resamples;"
+common/floats/pressure.tex,1,"4,000",lifelong fsml aes graphml ajcai,"Paired difference in judge-stable elites between adaptive search and screening (filled circles: mean and seed-bootstrap 95\% interval, 4{,}000 resamples;"
+common/floats/pressure.tex,1,"192,",lifelong fsml aes graphml ajcai,"The settings are separate manipulations, grouped on the axis, not points on one scale: no selection, populations of 192, 96 and 48 (truncation strength), 2.6 times the evaluations, and 30 generations."
+common/floats/pressure.tex,1,96,lifelong fsml aes graphml ajcai,"The settings are separate manipulations, grouped on the axis, not points on one scale: no selection, populations of 192, 96 and 48 (truncation strength), 2.6 times the evaluations, and 30 generations."
+common/floats/pressure.tex,1,48,lifelong fsml aes graphml ajcai,"The settings are separate manipulations, grouped on the axis, not points on one scale: no selection, populations of 192, 96 and 48 (truncation strength), 2.6 times the evaluations, and 30 generations."
+common/floats/pressure.tex,1,2.6,lifelong fsml aes graphml ajcai,"The settings are separate manipulations, grouped on the axis, not points on one scale: no selection, populations of 192, 96 and 48 (truncation strength), 2.6 times the evaluations, and 30 generations."
+common/floats/pressure.tex,1,30,lifelong fsml aes graphml ajcai,"The settings are separate manipulations, grouped on the axis, not points on one scale: no selection, populations of 192, 96 and 48 (truncation strength), 2.6 times the evaluations, and 30 generations."
+common/floats/pressure.tex,1,5,lifelong fsml aes graphml ajcai,"Open circles: the three populations recomputed on the seeds all three share (\nTrendU{} for the undefended ensemble, \nTrendC{} for the combined defense, 5 for fuzzing), since population 96 has more seeds than the others."
+common/floats/pressure.tex,1,96,lifelong fsml aes graphml ajcai,"Open circles: the three populations recomputed on the seeds all three share (\nTrendU{} for the undefended ensemble, \nTrendC{} for the combined defense, 5 for fuzzing), since population 96 has more seeds than the others."
+common/floats/pressure.tex,1,192,lifelong fsml aes graphml ajcai,"Of the undefended intervals, only that at population 192 includes zero."
+common/floats/pressure.tex,1,48,lifelong fsml aes graphml ajcai,"Fuzzing at populations 48 and 192 has five seeds, and its rise as truncation tightens is not established."
+common/floats/pressure.tex,1,192,lifelong fsml aes graphml ajcai,"Fuzzing at populations 48 and 192 has five seeds, and its rise as truncation tightens is not established."
+common/floats/pressure.tex,1,30,lifelong fsml aes graphml ajcai,"After 30 generations (ten seeds) fuzzing is not distinguishable from screening (\doseLongF{} points, \doseciLongF).}{\includegraphics[width=\linewidth]{../../gen/fig_pressure\figsuf.pdf}}"
+common/floats/rlfig.tex,4,40--59,lifelong fsml aes graphml ajcai,"CrystalFormer fine-tuned with PPO, epochs 40--59;"
+common/floats/rlfig.tex,4,12,lifelong fsml aes graphml ajcai,"Ordinary judge-stable chemistry is \cfOrdArmRange\% of evaluated samples per reward, pooled over five seeds (highest single seed per arm: \cfOrdSeedMax\% defended, \cfOrdSeedMaxPubMask\% published + mask, \cfOrdSeedMaxDefMask\% defended + mask, 12 of whose 19 hits are one formula);"
+common/floats/rlfig.tex,4,19,lifelong fsml aes graphml ajcai,"Ordinary judge-stable chemistry is \cfOrdArmRange\% of evaluated samples per reward, pooled over five seeds (highest single seed per arm: \cfOrdSeedMax\% defended, \cfOrdSeedMaxPubMask\% published + mask, \cfOrdSeedMaxDefMask\% defended + mask, 12 of whose 19 hits are one formula);"
+common/floats/rlmask.tex,1,40--59,lifelong fsml aes graphml ajcai,"\TabFloat{tab:rlmask}{CrystalFormer-RL over epochs 40--59 at $\Ehull\le 0$ (\% of samples, pooled over seeds and over five evaluation epochs of about 100 samples each)."
+common/floats/rlmask.tex,1,0,lifelong fsml aes graphml ajcai,"\TabFloat{tab:rlmask}{CrystalFormer-RL over epochs 40--59 at $\Ehull\le 0$ (\% of samples, pooled over seeds and over five evaluation epochs of about 100 samples each)."
+common/floats/rlmask.tex,1,100,lifelong fsml aes graphml ajcai,"\TabFloat{tab:rlmask}{CrystalFormer-RL over epochs 40--59 at $\Ehull\le 0$ (\% of samples, pooled over seeds and over five evaluation epochs of about 100 samples each)."
+common/floats/rlmask.tex,1,95,lifelong fsml aes graphml ajcai,"Its Wilson 95\% intervals treat samples as independent and ignore the variation between seeds, which dominates (Table~\ref{tab:rlseeds});"
+common/floats/rlmask.tex,1,44,lifelong fsml aes graphml ajcai,"with five seeds per arm, only the defended-versus-published contrast is nominally significant (pooled Fisher $p=\cfPooledP$), and it rests largely on seed 44.}{\tablefont\setlength{\tabcolsep}{\tabsep}\input{../../common/tab_rlmask.tex}}"
+common/floats/traj.tex,1,10,lifelong fsml aes graphml ajcai,"Mean $\pm$ s.e.m.\ over seeds: \nMace{} (MACE, MP), \nPess{} (pessimistic ensemble, MP), \nMaceWbm{} (MACE, MP+WBM), 10 (coverage gate and the no-selection controls), \nComb{} (combined defense) and \nFuzz{} (hull fuzzing)."
+common/floats/traj.tex,1,"0,",lifelong fsml aes graphml ajcai,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/traj.tex,1,"2,",lifelong fsml aes graphml ajcai,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/traj.tex,1,"4,",lifelong fsml aes graphml ajcai,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/traj.tex,1,8,lifelong fsml aes graphml ajcai,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/traj.tex,1,12,lifelong fsml aes graphml ajcai,"Generations 0, 2, 4, 8 and 12 are logged."
+common/floats/traj.tex,1,2,lifelong fsml aes graphml ajcai,the judge-stable fraction peaks at generation 2 or 4 and then falls;
+common/floats/traj.tex,1,4,lifelong fsml aes graphml ajcai,the judge-stable fraction peaks at generation 2 or 4 and then falls;
+common/floats/traj.tex,1,0,lifelong fsml aes graphml ajcai,among the undefended rewards it ends below its generation-0 level only for MACE with MP and the \GGAU{} rule (nominal $p=\maceDropP$);
+venues/aes/body.tex,14,0.025,aes,At tolerances of 0.025--\tolWide\eV{} it ends \robTolMid{} to \robTolHi{} points behind screening in the share judged stable (with the rule;
+venues/aes/body.tex,18,32,aes,"Run an evolutionary search for stable crystals against a careful reward, the more pessimistic of two interatomic potentials, and after twelve generations the reward calls all of its 32 best crystals (the \emph{elites}) stable."
+venues/aes/body.tex,20,0.025,aes,"Our main finding is weaker than \emph{reward hacking}, optimization that lowers the true objective \citep{skalse2022,gao2023scaling}: adaptive search ends behind equal-budget screening in the share of candidates within 0.025--\tolWide\eV{} of the hull, as a preregistered replication reproduced, but "
+venues/aes/body.tex,20,0,aes,from generation 0 to 12 the judged outcome falls significantly only under MACE with a post hoc rule.
+venues/aes/body.tex,20,12,aes,from generation 0 to 12 the judged outcome falls significantly only under MACE with a post hoc rule.
+venues/aes/body.tex,30,0,aes,\delta_R = h_R - h^\star \ge 0 .
+venues/aes/body.tex,38,96,aes,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, binary tournaments, 12 generations, 2{,}400 reward evaluations)."
+venues/aes/body.tex,38,192,aes,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, binary tournaments, 12 generations, 2{,}400 reward evaluations)."
+venues/aes/body.tex,38,12,aes,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, binary tournaments, 12 generations, 2{,}400 reward evaluations)."
+venues/aes/body.tex,38,"2,400",aes,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, binary tournaments, 12 generations, 2{,}400 reward evaluations)."
+venues/aes/body.tex,38,0,aes,"The four \emph{undefended} rewards use MP \citep{mp} as reward database with MACE-MP-0 \citep{mace}, CHGNet \citep{chgnet}, or their \emph{mean} or \emph{pessimistic ensemble} (average or maximum of the two \EhullR;"
+venues/aes/body.tex,38,257,aes,"A \emph{defense} targets one error term: adding the 257k hypothetical structures of the Wang--Botti--Marques set (WBM) \citep{wbm} to the database, a coverage gate that rejects chemical systems with fewer than 10 MP entries, or hull fuzzing (\S\ref{sec:defenses});"
+venues/aes/body.tex,38,10,aes,"A \emph{defense} targets one error term: adding the 257k hypothetical structures of the Wang--Botti--Marques set (WBM) \citep{wbm} to the database, a coverage gate that rejects chemical systems with fewer than 10 MP entries, or hull fuzzing (\S\ref{sec:defenses});"
+venues/aes/body.tex,40,32,aes,"\paragraph{Judges, endpoints and statistics.} The elites of each arm, its 32 best unique compositions, are re-relaxed by two \emph{judges} that no reward uses, ORB-v3 \citep{orb} and MatterSim \citep{mattersim}, and placed on a formation-energy scale against the \emph{complete reference}: the hull o"
+venues/aes/body.tex,40,0,aes,"The judged endpoints are each elite's \Ehull{} and the \emph{judge-stable rate}, the share of (elite, judge) pairs with $\Ehull\le 0$ (an elite the judges disagree on counts one half)."
+venues/aes/body.tex,40,5,aes,"A run \emph{collapses} if the rate ends below 5\%, and the \emph{gap} is the share of elites the reward calls stable minus the judge-stable rate."
+venues/aes/body.tex,40,0--29,aes,"Seeds 0--29 were added in stages where comparisons stayed ambiguous or runs needed a partner (last, seed 7 and, to pair fuzzing, seeds 21--29 of the pessimistic ensemble), with no stopping rule, so their $p$-values are nominal (Appendix~\ref{app:testbed})."
+venues/aes/body.tex,40,7,aes,"Seeds 0--29 were added in stages where comparisons stayed ambiguous or runs needed a partner (last, seed 7 and, to pair fuzzing, seeds 21--29 of the pessimistic ensemble), with no stopping rule, so their $p$-values are nominal (Appendix~\ref{app:testbed})."
+venues/aes/body.tex,40,21--29,aes,"Seeds 0--29 were added in stages where comparisons stayed ambiguous or runs needed a partner (last, seed 7 and, to pair fuzzing, seeds 21--29 of the pessimistic ensemble), with no stopping rule, so their $p$-values are nominal (Appendix~\ref{app:testbed})."
+venues/aes/body.tex,42,30--39,aes,"\paragraph{Preregistered replication.} Before any of its runs we registered in the repository (\preregDate) a replication on fresh seeds 30--39 of the three CHGNet-containing rewards: its primary endpoint (the rule-free strict-cut deficit, averaged over the three rewards), a one-sided exact Wilcoxon"
+venues/aes/body.tex,42,0.05,aes,"\paragraph{Preregistered replication.} Before any of its runs we registered in the repository (\preregDate) a replication on fresh seeds 30--39 of the three CHGNet-containing rewards: its primary endpoint (the rule-free strict-cut deficit, averaged over the three rewards), a one-sided exact Wilcoxon"
+venues/aes/body.tex,42,0--20,aes,"\paragraph{Preregistered replication.} Before any of its runs we registered in the repository (\preregDate) a replication on fresh seeds 30--39 of the three CHGNet-containing rewards: its primary endpoint (the rule-free strict-cut deficit, averaged over the three rewards), a one-sided exact Wilcoxon"
+venues/aes/body.tex,49,0.025,aes,"At tolerances of 0.025 and \tolWide\eV{} (exploratory) adaptive search ends \robTolMid{} and \robTolHi{} points behind screening over the four undefended rewards with the rule (negative in \robTolNegFull{} seeds, nominal $p\pPoolTol$;"
+venues/aes/body.tex,51,0,aes,"At the strict cut ($\Ehull\le 0$, Table~\ref{tab:main}) the deficit rests on elites within 0.025\eV{} of the hull (\robTolLo{} points at $-0.025$\eV, $p=\robTolLoP$), not far beyond the judges' median difference of \judgeMedDiff\,meV/atom."
+venues/aes/body.tex,51,0.025,aes,"At the strict cut ($\Ehull\le 0$, Table~\ref{tab:main}) the deficit rests on elites within 0.025\eV{} of the hull (\robTolLo{} points at $-0.025$\eV, $p=\robTolLoP$), not far beyond the judges' median difference of \judgeMedDiff\,meV/atom."
+venues/aes/body.tex,51,-0.025,aes,"At the strict cut ($\Ehull\le 0$, Table~\ref{tab:main}) the deficit rests on elites within 0.025\eV{} of the hull (\robTolLo{} points at $-0.025$\eV, $p=\robTolLoP$), not far beyond the judges' median difference of \judgeMedDiff\,meV/atom."
+venues/aes/body.tex,51,0--29,aes,"On seeds 0--29 it is \dPool{} over the four undefended rewards with the full rule ($p=\pPool$), \robNoRule{} without ($p=\robNoRuleP$), and \robChgNoRule{} on the three CHGNet-containing rewards without any rule ($p=\robChgNoRuleP$;"
+venues/aes/body.tex,51,0--9,aes,"Rule-free on the three CHGNet rewards, seed batches differ: \splitChgFirst{} on seeds 0--9, \splitChgLater{} on 10--20 and \splitChgNew{} on 21--29, where only the pessimistic ensemble ran."
+venues/aes/body.tex,51,10--20,aes,"Rule-free on the three CHGNet rewards, seed batches differ: \splitChgFirst{} on seeds 0--9, \splitChgLater{} on 10--20 and \splitChgNew{} on 21--29, where only the pessimistic ensemble ran."
+venues/aes/body.tex,51,21--29,aes,"Rule-free on the three CHGNet rewards, seed batches differ: \splitChgFirst{} on seeds 0--9, \splitChgLater{} on 10--20 and \splitChgNew{} on 21--29, where only the pessimistic ensemble ran."
+venues/aes/body.tex,51,0,aes,From generation 0 to 12 the judged rate falls significantly only under MACE with the rule (Appendix~\ref{app:traj});
+venues/aes/body.tex,51,12,aes,From generation 0 to 12 the judged rate falls significantly only under MACE with the rule (Appendix~\ref{app:traj});
+venues/aes/body.tex,59,"0,",aes,"Fig.~\ref{fig:rl}, Appendix~\ref{app:cfrl}) overclaims from the start (\cfZeroClaim\% claimed vs \cfZeroJudge\% judge-stable at epoch 0, \cfClaim\% vs \cfTrue\% late)."
+venues/aes/body.tex,62,30,aes,"on the 30 seeds it shares with the undefended pessimistic ensemble, \collCombMatched{} against \collPess{} ($p=\pCollCombMatchedF$, McNemar $p=\pCollCombMcN$)."
+venues/aes/body.tex,62,11--20,aes,"Seeds 11--20 of this arm were run twice (the runs differ in \combDupDiff{} of 10 seeds), and \combDupColl{} of its collapses fall there."
+venues/aes/body.tex,62,10,aes,"Seeds 11--20 of this arm were run twice (the runs differ in \combDupDiff{} of 10 seeds), and \combDupColl{} of its collapses fall there."
+venues/aes/body.tex,62,30,aes,"Over 30 generations (\nLongFuzz{} seeds each) both end level with screening (combined defense \longCombA{} vs \longCombP\%, $p=\pLongCombP$;"
+venues/aes/body.tex,65,1,aes,"An audit of an optimized generator needs (1)~\emph{an equal-budget baseline, paired by seed}: screening also lands in gaps;"
+venues/aes/body.tex,65,2,aes,"(2)~\emph{an endpoint that needs no judge}, here missing-phase depth, since a judge sharing the reward's training data (ORB-v3) can share its bias;"
+venues/aes/body.tex,65,3,aes,(3)~\emph{a continuous endpoint and varied tolerances}: any cell of Table~\ref{tab:robust} could be the headline;
+venues/aes/body.tex,65,4,aes,"(4)~\emph{a small, selected spot-check outside the shared components}, here DFT;"
+venues/aes/body.tex,65,5,aes,(5)~\emph{a record of which choices followed the data} (\S\ref{sec:setup};
+venues/aes/body.tex,65,6,aes,"and (6)~\emph{a preregistered replication on fresh seeds}: ours failed its primary, the rule-free strict-cut deficit on the CHGNet rewards that seeds 0--29 supported at $p=\robChgNoRuleP$, and reproduced the tolerance deficit."
+venues/aes/body.tex,65,0--29,aes,"and (6)~\emph{a preregistered replication on fresh seeds}: ours failed its primary, the rule-free strict-cut deficit on the CHGNet rewards that seeds 0--29 supported at $p=\robChgNoRuleP$, and reproduced the tolerance deficit."
+venues/aes/body.tex,67,0.0045,aes,"the replication's secondaries are nominal, and a Bonferroni correction over its eleven secondary tests (threshold 0.0045) would not keep the rule-free test at 0.025\eV."
+venues/aes/body.tex,67,0.025,aes,"the replication's secondaries are nominal, and a Bonferroni correction over its eleven secondary tests (threshold 0.0045) would not keep the rule-free test at 0.025\eV."
+venues/aes/body.tex,67,4,aes,"DFT margins (plain-PBE $\Delta E$ minus the claimed \Ehull) are at least \dftMarginWrel\eV{} for the five relaxed W compounds, \dftMarginModel\eV{} for 4 model-error cases and \dftMarginOtherRel\eV{} for two other relaxed \GGAU{} candidates."
+venues/ajcai/body.tex,7,0.025,ajcai,"It also ends behind screening in the share the judges call stable (\robTolMid{} and \robTolHi{} points at tolerances of 0.025 and \tolWide\eV, nominal $p\pPoolTol$;"
+venues/ajcai/body.tex,7,30,ajcai,over 30 generations (\nLongFuzz{} seeds) the combined defense and hull fuzzing end level with it.
+venues/ajcai/body.tex,14,0.025,ajcai,"We decompose the reward's error (\S\ref{sec:decomp}), give an audit protocol (\S\ref{sec:setup}) and show that adaptive search selects missing phases more than screening, ends behind it at tolerances of 0.025--\tolWide\eV, and exploits whichever error term the reward leaves open (\S\ref{sec:results}"
+venues/ajcai/body.tex,23,0,ajcai,"With $E^\star$ the DFT energy, $\kappa^\star$ its correction and $h^\star$ the hull over all phases, $\EhullT = (E^\star + \kappa^\star)/N - h^\star$, the $\varepsilon$ terms are the per-atom differences, and $\delta_R = h_R - h^\star \ge 0$, since $R$ is a subset of all phases."
+venues/ajcai/body.tex,26,96,ajcai,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu{=}96$, $\lambda{=}192$, 12 generations);"
+venues/ajcai/body.tex,26,192,ajcai,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu{=}96$, $\lambda{=}192$, 12 generations);"
+venues/ajcai/body.tex,26,12,ajcai,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu{=}96$, $\lambda{=}192$, 12 generations);"
+venues/ajcai/body.tex,26,0,ajcai,"The \emph{undefended} rewards use MP \citep{mp} as reward database with MACE-MP-0 \citep{mace}, CHGNet \citep{chgnet}, or their mean or pessimistic ensemble (average or maximum of the two \EhullR)."
+venues/ajcai/body.tex,26,257,ajcai,\emph{Defenses}: adding the 257k WBM structures to the database (+WBM;
+venues/ajcai/body.tex,26,10,ajcai,"with the pessimistic ensemble, the \emph{combined defense}), a coverage gate rejecting chemical systems with fewer than 10 MP entries, or hull fuzzing, which adds relaxed substitutional competitors to the hull."
+venues/ajcai/body.tex,28,32,ajcai,"\emph{Judges.} The \emph{elites} of each arm, its 32 best unique compositions, are re-relaxed by two potentials that no reward uses (\emph{judges}), ORB-v3 \citep{orb} and MatterSim \citep{mattersim}, and compared with the \emph{complete reference}, the hull of MP, WBM and Alexandria \citep{alexandr"
+venues/ajcai/body.tex,28,0,ajcai,"The \emph{judge-stable rate} is the share of (elite, judge) pairs with $\Ehull\le 0$;"
+venues/ajcai/body.tex,28,5,ajcai,"a run \emph{collapses} below 5\%, and the \emph{gap} is the share the reward calls stable minus this rate."
+venues/ajcai/body.tex,34,0.025,ajcai,"\paragraph{Adaptive search ends behind screening.} At tolerances of 0.025 and \tolWide\eV, the four undefended rewards' pooled deficit is \robTolMid{} and \robTolHi{} points (nominal $p\pPoolTol$ under every \GGAU{} rule;"
+venues/ajcai/body.tex,34,-0.025,ajcai,"these tolerances, the depth test and the seed split were chosen post hoc, and at $-0.025$\eV{} the deficit is \robTolLo{} points ($p=\robTolLoP$)."
+venues/ajcai/body.tex,34,0--9,ajcai,"\robNoRule{} without the rule, $p=\robNoRuleP$), and varies across seed batches: \splitFirst{} on seeds 0--9, \splitLater{} on 10--20 ($p=\splitLaterP$), \splitNew{} on 21--29 (pessimistic ensemble only)."
+venues/ajcai/body.tex,34,10--20,ajcai,"\robNoRule{} without the rule, $p=\robNoRuleP$), and varies across seed batches: \splitFirst{} on seeds 0--9, \splitLater{} on 10--20 ($p=\splitLaterP$), \splitNew{} on 21--29 (pessimistic ensemble only)."
+venues/ajcai/body.tex,34,21--29,ajcai,"\robNoRule{} without the rule, $p=\robNoRuleP$), and varies across seed batches: \splitFirst{} on seeds 0--9, \splitLater{} on 10--20 ($p=\splitLaterP$), \splitNew{} on 21--29 (pessimistic ensemble only)."
+venues/ajcai/body.tex,34,10,ajcai,"its pre-specified secondary endpoints at the two tolerances were negative in \preregTolNegRange{} of 10 seeds (\preregTolMid{} to \preregTolHi{} points without a rule, nominal one-sided $p\le\preregTolP$);"
+venues/ajcai/body.tex,38,30,ajcai,"Over 30 generations (\nLongFuzz{} seeds) the combined defense and fuzzing end level with screening, fuzzing after an early peak that decays (Appendix~\ref{app:robust})."
+venues/ajcai/body.tex,38,0,ajcai,"In RL fine-tuning of a published generator the reward overclaims from epoch 0 (\cfZeroClaim\% claimed, \cfZeroJudge\% judge-stable);"
+venues/ajcai/body.tex,43,4,ajcai,it is at least \dftMarginWrel\eV{} for the five relaxed W compounds and \dftMarginModel\eV{} for 4 model-error cases\PENDING{;
+venues/fsml/body.tex,3,0.025,fsml,"Re-judged by two potentials that no reward uses, adaptive search ends behind screening (\robTolMid{} to \robTolHi{} percentage points) at tolerances of 0.025 and \tolWide\eV{} (\robTolNeg{} seeds;"
+venues/fsml/body.tex,3,10,fsml,"A preregistered replication on ten fresh seeds did not confirm its primary endpoint, the strict-cut deficit (\preregD{} points, one-sided $p=\preregP$), but reproduced the tolerance deficit as pre-specified secondary endpoints (\preregTolMid{} to \preregTolHi{} points without a rule, \preregTolNegRa"
+venues/fsml/body.tex,3,30,fsml,"at \tolWide\eV{} the combined defense ends below its screening arm, and over 30 generations (ten seeds) both end level with screening, fuzzing after an early peak that decays."
+venues/fsml/body.tex,7,32,fsml,"Run an evolutionary search for stable crystals against a careful reward, the more pessimistic of two interatomic potentials, and after twelve generations the reward calls all of its 32 best crystals (the \emph{elites}) stable."
+venues/fsml/body.tex,11,1,fsml,We contribute (1)~a decomposition of the reward's error that isolates this one-sided term (\S\ref{sec:decomp});
+venues/fsml/body.tex,11,2,fsml,"(2)~a paired testbed in which adaptive search and screening share seeds and budgets, audited by held-out potentials, a more complete database and DFT (\S\ref{sec:setup});"
+venues/fsml/body.tex,11,3,fsml,"and (3)~a rule-free paired test that adaptive elites carry more missing-phase error than screening's, with a judged-stability deficit at tolerances of 0.025 and \tolWide\eV{} that a preregistered replication reproduced as a secondary endpoint, while its strict-cut primary failed (\S\ref{sec:backfire"
+venues/fsml/body.tex,11,0.025,fsml,"and (3)~a rule-free paired test that adaptive elites carry more missing-phase error than screening's, with a judged-stability deficit at tolerances of 0.025 and \tolWide\eV{} that a preregistered replication reproduced as a secondary endpoint, while its strict-cut primary failed (\S\ref{sec:backfire"
+venues/fsml/body.tex,19,0,fsml,\delta_R = h_R - h^\star \ge 0 .
+venues/fsml/body.tex,27,96,fsml,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 reward evaluations)."
+venues/fsml/body.tex,27,192,fsml,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 reward evaluations)."
+venues/fsml/body.tex,27,12,fsml,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 reward evaluations)."
+venues/fsml/body.tex,27,"2,400",fsml,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 reward evaluations)."
+venues/fsml/body.tex,27,0,fsml,"The four \emph{undefended} rewards use MP \citep{mp} as reward database with MACE-MP-0 \citep{mace}, CHGNet \citep{chgnet}, or their \emph{mean} or \emph{pessimistic ensemble} (average or maximum of the two \EhullR;"
+venues/fsml/body.tex,27,257,fsml,"A \emph{defense} targets one error term: adding 257k WBM structures to the database, a coverage gate (rejects chemical systems with under 10 MP entries), or hull fuzzing (\S\ref{sec:defenses});"
+venues/fsml/body.tex,27,10,fsml,"A \emph{defense} targets one error term: adding 257k WBM structures to the database, a coverage gate (rejects chemical systems with under 10 MP entries), or hull fuzzing (\S\ref{sec:defenses});"
+venues/fsml/body.tex,29,32,fsml,"\paragraph{Audit.} The elites of each arm, its 32 best unique compositions, are re-relaxed by two \emph{judges} that no reward uses, ORB-v3 \citep{orb} and MatterSim \citep{mattersim}, and placed on a formation-energy scale against the \emph{complete reference}: the hull of MP, WBM and Alexandria \c"
+venues/fsml/body.tex,29,0,fsml,"The \emph{judge-stable rate} is the share of (elite, judge) pairs with $\Ehull\le 0$, so an elite the judges disagree on counts one half;"
+venues/fsml/body.tex,29,5,fsml,a run \emph{collapses} if this rate ends below 5\%.
+venues/fsml/body.tex,29,0--29,fsml,"On seeds 0--29 the \GGAU{} rule, the strict cut, the missing-phase depth, the positive tolerances (after seeds 0--20), the rule-free three-reward subset, the seed batches and pooling across rewards were chosen after seeing the data, and seeds were added in stages with no stopping rule (last, seeds 2"
+venues/fsml/body.tex,29,0--20,fsml,"On seeds 0--29 the \GGAU{} rule, the strict cut, the missing-phase depth, the positive tolerances (after seeds 0--20), the rule-free three-reward subset, the seed batches and pooling across rewards were chosen after seeing the data, and seeds were added in stages with no stopping rule (last, seeds 2"
+venues/fsml/body.tex,29,21--29,fsml,"On seeds 0--29 the \GGAU{} rule, the strict cut, the missing-phase depth, the positive tolerances (after seeds 0--20), the rule-free three-reward subset, the seed batches and pooling across rewards were chosen after seeing the data, and seeds were added in stages with no stopping rule (last, seeds 2"
+venues/fsml/body.tex,29,7,fsml,"On seeds 0--29 the \GGAU{} rule, the strict cut, the missing-phase depth, the positive tolerances (after seeds 0--20), the rule-free three-reward subset, the seed batches and pooling across rewards were chosen after seeing the data, and seeds were added in stages with no stopping rule (last, seeds 2"
+venues/fsml/body.tex,29,30--39,fsml,Seeds 30--39 are a preregistered replication (\S\ref{sec:backfire}).
+venues/fsml/body.tex,34,12,fsml,\paragraph{Missing-phase depth.} The rule-free test of \S\ref{sec:decomp} compares the arms' missing-phase depth at generation 12 (Table~\ref{tab:depth}).
+venues/fsml/body.tex,36,0.025,fsml,"Once the cut allows for the judges' noise the deficit is large: pooled over the four rewards, \robTolMid{} points at a tolerance of 0.025\eV{} and \robTolHi{} at \tolWide\eV{} (negative in \robTolNeg{} seeds, $p\pPoolTol$), and \robTolHiNoRule{} without the \GGAU{} rule (\robTolNegNoRule{} seeds;"
+venues/fsml/body.tex,36,0--29,fsml,"At the strict cut, which sits at the judges' noise floor (their \Ehull{} differ by a median \judgeMedDiff\,meV/atom), seeds 0--29 give \dPool{} points over the four rewards with the full rule ($p=\pPool$;"
+venues/fsml/body.tex,36,0.025,fsml,"not replicated, below) and \robNoRule{} without a rule ($p=\robNoRuleP$), but \robTolLo{} at a cut 0.025\eV{} below the hull ($p=\robTolLoP$)."
+venues/fsml/body.tex,36,0--9,fsml,"the preregistered endpoint, not confirmed below), unevenly across the batches in which seeds were added: \splitChgFirst{} on seeds 0--9 ($p=\splitChgFirstP$), \splitChgLater{} on 10--20 ($p=\splitChgLaterP$), \splitChgNew{} on 21--29 ($p=\splitChgNewP$;"
+venues/fsml/body.tex,36,10--20,fsml,"the preregistered endpoint, not confirmed below), unevenly across the batches in which seeds were added: \splitChgFirst{} on seeds 0--9 ($p=\splitChgFirstP$), \splitChgLater{} on 10--20 ($p=\splitChgLaterP$), \splitChgNew{} on 21--29 ($p=\splitChgNewP$;"
+venues/fsml/body.tex,36,21--29,fsml,"the preregistered endpoint, not confirmed below), unevenly across the batches in which seeds were added: \splitChgFirst{} on seeds 0--9 ($p=\splitChgFirstP$), \splitChgLater{} on 10--20 ($p=\splitChgLaterP$), \splitChgNew{} on 21--29 ($p=\splitChgNewP$;"
+venues/fsml/body.tex,38,30--39,fsml,"\paragraph{Preregistered replication.} Before running seeds 30--39 we registered in the repository the design (the three CHGNet-containing rewards, unchanged pipeline), one primary endpoint (the rule-free strict-cut difference above), with a one-sided exact Wilcoxon signed-rank test at $\alpha=0.05$"
+venues/fsml/body.tex,38,0.05,fsml,"\paragraph{Preregistered replication.} Before running seeds 30--39 we registered in the repository the design (the three CHGNet-containing rewards, unchanged pipeline), one primary endpoint (the rule-free strict-cut difference above), with a one-sided exact Wilcoxon signed-rank test at $\alpha=0.05$"
+venues/fsml/body.tex,38,11,fsml,"\paragraph{Preregistered replication.} Before running seeds 30--39 we registered in the repository the design (the three CHGNet-containing rewards, unchanged pipeline), one primary endpoint (the rule-free strict-cut difference above), with a one-sided exact Wilcoxon signed-rank test at $\alpha=0.05$"
+venues/fsml/body.tex,38,0.025,fsml,The tolerance endpoints are not: at 0.025\eV{} \preregTolMid{} (rule-free) and \preregTolMidFull{} (full rule) points (\preregTolMidNeg{} and \preregTolMidFullNeg{} seeds;
+venues/fsml/body.tex,38,11,fsml,"Bonferroni correction over the 11 keeps three of these four, not the rule-free 0.025 one."
+venues/fsml/body.tex,38,0.025,fsml,"Bonferroni correction over the 11 keeps three of these four, not the rule-free 0.025 one."
+venues/fsml/body.tex,38,0--20,fsml,"The tolerances were chosen after seeing seeds 0--20: the deficit appears within 25--50\,meV/atom above the judges' hull and was not detected at the strict cut."
+venues/fsml/body.tex,38,25--50,fsml,"The tolerances were chosen after seeing seeds 0--20: the deficit appears within 25--50\,meV/atom above the judges' hull and was not detected at the strict cut."
+venues/fsml/body.tex,38,40,fsml,Pooled over all 40 seeds (exploratory;
+venues/fsml/body.tex,40,0,fsml,"\paragraph{Trajectories.} From generation 0 to 12 the judge-stable rate falls significantly only for MACE with the rule (\maceStartSt\% to \maceEndSt\%, $p=\maceDropP$)."
+venues/fsml/body.tex,40,12,fsml,"\paragraph{Trajectories.} From generation 0 to 12 the judge-stable rate falls significantly only for MACE with the rule (\maceStartSt\% to \maceEndSt\%, $p=\maceDropP$)."
+venues/fsml/body.tex,47,10,fsml,"\paragraph{RL.} Under CrystalFormer's published RL reward \citep{crystalformerrl} at a 10$\times$ smaller learning rate, the reward calls \cfClaim\% of late samples stable and \cfTrue\% are judge-stable (\cfZeroClaim\% vs.\ \cfZeroJudge\% before training;"
+venues/fsml/body.tex,50,30,fsml,"Over 30 generations (ten seeds each) both end level with screening (combined \longCombA\% vs.\ \longCombP\%, $p=\pLongCombP$;"
+venues/fsml/body.tex,55,30,fsml,30-generation fuzzing used another GPU layout;
+venues/fsml/main.tex,6,2026,fsml,\makeatletter\lhead{Under review at FSML 2026 (Workshop Track)}\makeatother
+venues/graphml/body.tex,8,30,graphml,"Defenses aimed at missing phases cut the pessimistic ensemble's collapse from \collPessPct\% of runs (screening: \collPessScr) to \collFuzzPct--\collCombPct\% at the strict cut, not at \tolWide\eV, and end level with screening over 30 generations."
+venues/graphml/body.tex,24,0,graphml,"With $E^\star$, $\kappa^\star$ and $h^\star$ the DFT energy, its correction and the hull over all phases, $\EhullT = (E^\star + \kappa^\star)/N - h^\star$, $\varepsilon_\theta = (E_\theta - E^\star)/N$, $\varepsilon_\kappa = (\kappa - \kappa^\star)/N$ and $\delta_R = h_R - h^\star \ge 0$, since $R$ "
+venues/graphml/body.tex,27,96,graphml,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 evaluations);"
+venues/graphml/body.tex,27,192,graphml,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 evaluations);"
+venues/graphml/body.tex,27,12,graphml,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 evaluations);"
+venues/graphml/body.tex,27,"2,400",graphml,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 evaluations);"
+venues/graphml/body.tex,27,30--39,graphml,"\emph{screening} (best-of-$N$) spends the same budget on single mutations of the same starting structures, paired by seed (seeds 30--39 preregistered, Appendix~\ref{app:prereg})."
+venues/graphml/body.tex,27,"0,",graphml,"The \emph{undefended} rewards pair MP with MACE-MP-0, CHGNet, or their mean or pessimistic (maximum) ensemble."
+venues/graphml/body.tex,27,257,graphml,"A \emph{defense} adds 257k WBM structures to the database, rejects chemical systems with under 10 MP entries (coverage gate), or fuzzes the hull;"
+venues/graphml/body.tex,27,10,graphml,"A \emph{defense} adds 257k WBM structures to the database, rejects chemical systems with under 10 MP entries (coverage gate), or fuzzes the hull;"
+venues/graphml/body.tex,29,32,graphml,"The \emph{elites} of each arm, its 32 best unique compositions, are re-relaxed by two potentials that no reward uses (\emph{judges}), ORB-v3 and MatterSim, and compared on a formation-energy scale with the \emph{complete reference}, the hull of MP, WBM and Alexandria \citep{alexandria}."
+venues/graphml/body.tex,29,0,graphml,"The \emph{judge-stable rate} is the share of (elite, judge) pairs with $\Ehull\le 0$;"
+venues/graphml/body.tex,29,5,graphml,"a run \emph{collapses} below 5\%, and the \emph{gap} is the share the reward calls stable minus this rate."
+venues/graphml/body.tex,35,0,graphml,only under MACE with the \GGAU{} rule does the judge-stable share also fall significantly from generation 0 (Appendix~\ref{app:traj}).
+venues/graphml/body.tex,35,0.025,graphml,"Within 0.025 or \tolWide\eV{} of the hull (exploratory tolerances), the pooled deficit with the rule is \robTolMid{} and \robTolHi{} points (\robTolSeeds{} seeds, $p\pPoolTol$;"
+venues/graphml/body.tex,35,10,graphml,"its pre-specified secondaries at both tolerances were negative in \preregTolNeg{} of 10 seeds (\preregTolMid{} to \preregTolHi{} points without the rule, nominal one-sided $p\le\preregTolP$)."
+venues/graphml/body.tex,35,0.025,graphml,"A cut 0.025\eV{} below the hull shows no detectable deficit (\robTolLo, $p=\robTolLoP$;"
+venues/graphml/body.tex,39,30,graphml,"At the strict cut both defenses end level with screening (Table~\ref{tab:main}), also over 30 generations (\nLongFuzz{} seeds;"
+venues/graphml/body.tex,39,0,graphml,In RL the published reward overclaims from epoch 0;
+venues/graphml/body.tex,44,0--9,graphml,"with the rule the pooled difference is \splitFirst, \splitLater{} and \splitNew{} points on seeds 0--9, 10--20 and 21--29 ($p=\splitFirstP$, \splitLaterP, \splitNewP;"
+venues/graphml/body.tex,44,10--20,graphml,"with the rule the pooled difference is \splitFirst, \splitLater{} and \splitNew{} points on seeds 0--9, 10--20 and 21--29 ($p=\splitFirstP$, \splitLaterP, \splitNewP;"
+venues/graphml/body.tex,44,21--29,graphml,"with the rule the pooled difference is \splitFirst, \splitLater{} and \splitNew{} points on seeds 0--9, 10--20 and 21--29 ($p=\splitFirstP$, \splitLaterP, \splitNewP;"
+venues/graphml/main.tex,10,2026,graphml,\jmlryear{2026}
+venues/graphml/main.tex,11,2026,graphml,\jmlrworkshop{ACML 2026 Workshop on Graph Machine Learning}
+venues/lifelong/body.tex,8,0.025,lifelong,"At tolerances of 0.025--\tolWide\eV, adaptive minus screening judge-stable share is \robTolMid{} to \robTolHi{} points (undefended rewards, exploratory;"
+venues/lifelong/body.tex,8,10,lifelong,"a preregistered replication on ten fresh seeds reproduced this deficit as secondary endpoints (\preregTolMid{} to \preregTolHi{} points, three CHGNet rewards, \preregTolNeg{} of 10 seeds) but not its primary endpoint, the strict-cut deficit (\preregD{} points, one-sided $p=\preregP$)."
+venues/lifelong/body.tex,8,5,lifelong,"Defenses cut runs ending below 5\% judge-stable from \collPess{} to \collCombMatched{} and \collFuzz{}, near screening's \collPessScr, at the strict cut but not at \tolWide\eV;"
+venues/lifelong/body.tex,8,30,lifelong,"over 30 generations (\nLongFuzz{} seeds) they end level with screening, fuzzing after a decaying early peak."
+venues/lifelong/body.tex,12,32,lifelong,An evolutionary search against the more pessimistic of two interatomic potentials ends calling all 32 of its best crystals (\emph{elites}) stable.
+venues/lifelong/body.tex,12,0--29,lifelong,"strict cut, seeds 0--29;"
+venues/lifelong/body.tex,24,0,lifelong,"with $\varepsilon_\theta = (E_\theta - E^\star)/N$, $\varepsilon_\kappa = (\kappa - \kappa^\star)/N$ and $\delta_R = h_R - h^\star \ge 0$, as $R$ is a subset of the phases defining $h^\star$."
+venues/lifelong/body.tex,28,96,lifelong,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 reward evaluations)."
+venues/lifelong/body.tex,28,192,lifelong,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 reward evaluations)."
+venues/lifelong/body.tex,28,12,lifelong,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 reward evaluations)."
+venues/lifelong/body.tex,28,"2,400",lifelong,"\emph{Adaptive search} is a $(\mu{+}\lambda)$ evolutionary algorithm over unique compositions ($\mu=96$, $\lambda=192$, 12 generations, 2{,}400 reward evaluations)."
+venues/lifelong/body.tex,28,0,lifelong,"\emph{Undefended} rewards use MP \citep{mp} with MACE-MP-0 \citep{mace}, CHGNet \citep{chgnet}, or their \emph{mean} or \emph{pessimistic ensemble} (maximum)."
+venues/lifelong/body.tex,28,257,lifelong,"A \emph{defense} adds WBM's 257k entries to the database, rejects chemical systems with fewer than 10 MP entries (coverage gate), or fuzzes the hull (below);"
+venues/lifelong/body.tex,28,10,lifelong,"A \emph{defense} adds WBM's 257k entries to the database, rejects chemical systems with fewer than 10 MP entries (coverage gate), or fuzzes the hull (below);"
+venues/lifelong/body.tex,30,32,lifelong,"\paragraph{Judges.} Each arm's elites (32 best unique compositions) are re-relaxed by two \emph{judges} no reward uses, ORB-v3 \citep{orb} and MatterSim \citep{mattersim}, and placed against the \emph{complete reference}, the hull of MP, WBM and Alexandria \citep{alexandria}."
+venues/lifelong/body.tex,30,0,lifelong,"The \emph{judge-stable rate} is the share of (elite, judge) pairs with $\Ehull\le 0$;"
+venues/lifelong/body.tex,30,5,lifelong,a run \emph{collapses} below 5\%;
+venues/lifelong/body.tex,32,30--39,lifelong,"\paragraph{Preregistration.} Before running them, we registered in the repository a replication on ten fresh seeds (30--39) of the three rewards with CHGNet, fixing endpoints and one-sided test (primary: the rule-free strict-cut deficit;"
+venues/lifelong/body.tex,39,0.025,lifelong,"\paragraph{Adaptive search ends behind screening near the hull.}\label{sec:backfire} At a tolerance of 0.025 or \tolWide\eV, the pooled adaptive-minus-screening judge-stable difference over undefended rewards (Table~\ref{tab:main}) is \robTolMid{} and \robTolHi{} points, negative in \robTolSeeds{} s"
+venues/lifelong/body.tex,39,10,lifelong,"\preregTolNeg{} of 10 negative, nominal one-sided $p\le\preregTolP$)."
+venues/lifelong/body.tex,39,0.025,lifelong,A cut 0.025\eV{} below the hull gives \robTolLo{} ($p=\robTolLoP$): the deficit lies near the hull.
+venues/lifelong/body.tex,39,0,lifelong,"The preregistered primary, the rule-free strict-cut ($\Ehull\le 0$) deficit, was not confirmed: \preregD{} points \preregCI, one-sided $p=\preregP$, \preregNeg{} seeds negative (power $\approx\preregPower$);"
+venues/lifelong/body.tex,39,0--29,lifelong,"On seeds 0--29 this endpoint (three CHGNet rewards, no rule) is \robChgNoRule{} ($p=\robChgNoRuleP$;"
+venues/lifelong/body.tex,39,0--9,lifelong,"\robChgNoRuleNeg{}), varying by batch (\robChgFirst, \robChgLater{} and \splitChgNew{} on seeds 0--9, 10--20 and 21--29, the last pessimistic ensemble only);"
+venues/lifelong/body.tex,39,10--20,lifelong,"\robChgNoRuleNeg{}), varying by batch (\robChgFirst, \robChgLater{} and \splitChgNew{} on seeds 0--9, 10--20 and 21--29, the last pessimistic ensemble only);"
+venues/lifelong/body.tex,39,21--29,lifelong,"\robChgNoRuleNeg{}), varying by batch (\robChgFirst, \robChgLater{} and \splitChgNew{} on seeds 0--9, 10--20 and 21--29, the last pessimistic ensemble only);"
+venues/lifelong/body.tex,39,0,lifelong,"The judge-stable rate rises, then falls under all four rewards (peak post hoc), ending significantly below generation 0 only under MACE with the rule (\maceStartSt\% to \maceEndSt\%, $p=\maceDropP$;"
+venues/lifelong/body.tex,43,10,lifelong,\paragraph{RL fine-tuning overclaims from the start.}\label{sec:migration} We fine-tuned CrystalFormer by PPO on its published reward \citep{crystalformerrl} with ORB-v3 and a $10\times$ smaller learning rate and batch (Appendix~\ref{app:cfrl}).
+venues/lifelong/body.tex,43,40--59,lifelong,"Over epochs 40--59 the reward calls \cfClaim\% of samples stable ($\Ehull\le 0$), the judges \cfTrue\%, a gap mostly from missing phases and an Alexandria--MP2020 scale mismatch (\cfShapRef\%, \cfShapScale\%;"
+venues/lifelong/body.tex,43,0,lifelong,"Over epochs 40--59 the reward calls \cfClaim\% of samples stable ($\Ehull\le 0$), the judges \cfTrue\%, a gap mostly from missing phases and an Alexandria--MP2020 scale mismatch (\cfShapRef\%, \cfShapScale\%;"
+venues/lifelong/body.tex,43,0,lifelong,"at epoch 0 it is \cfZeroClaim\% vs \cfZeroJudge\%: overclaiming, not reward hacking."
+venues/lifelong/body.tex,43,44,lifelong,"\nRLseeds{} seeds per arm), its \cfOrdDef\% against published \cfOrdPub\% (pooled, $p=\cfPooledP$) is at most a small, seed-unstable gain (seed 44: \cfSeedFFHits{} of \cfDefHits{} hits;"
+venues/lifelong/body.tex,45,11--20,lifelong,"\collComb{} over all seeds, \combDupColl{} in seeds 11--20, run twice with the later run kept;"
+venues/lifelong/body.tex,45,30,lifelong,"Over 30 generations (\nLongFuzz{} seeds) both defenses end level with screening (fuzzing \longFuzzA\% vs \longFuzzPm\%, $p=\pLongFuzzPm$);"

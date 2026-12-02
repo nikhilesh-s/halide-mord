@@ -1,0 +1,115 @@
+# matsci-rerun status 2026-10-07 17:24:34
+## queue (experiment, state): count
+E08 RUNNING: 1
+E10 RUNNING: 4
+E11 RUNNING: 3
+## chain links finished (experiment: events)
+E01: {'done': 5}
+E02: {'done': 9}
+E03: {'done': 4}
+E05: {'done': 30}
+E06: {'frozen': 2, 'done': 2}
+E07: {'frozen': 9, 'failed': 14, 'done': 8}
+E12: {'done': 1}
+## checks and failures in job logs
+E04_audit_31714434_21.out: AUDIT_OK mace_ensmax seed 30: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s30.*
+E04_audit_31714449_31.out: AUDIT_OK chgnet_proxy seed 34: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s34.*
+E04_audit_31714451_27.out: AUDIT_OK mace_ensmax seed 32: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s32.*
+E04_audit_31714462_24.out: ENV_FAIL: /tmp/ak8686 on node011.ionic.cs.princeton.edu has only 9822924KB free
+E04_audit_31714525_46.out: AUDIT_OK chgnet_proxy seed 39: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s39.*
+E04_audit_31714526_1.out: AUDIT_OK fuzz_g30 seed 5: 576 rows, 9 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s5.*
+E04_audit_31714526_1.out: GEN0_CHECK PASS jaccard=1.000 elites=32/32 max_abs_dproxy_eh=7.6e-07 /n/fs/scratch/ak8686/matsci-rerun/E01/runs/expD_mace_ensmax_fuzz_g30_s5.jsonl vs /n/fs/scratch/ak8686/ood/expD_mace_ensmax_fuzz_s5.jsonl
+E04_audit_31714527_2.out: AUDIT_OK fuzz_g30 seed 6: 576 rows, 9 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s6.*
+E04_audit_31714527_2.out: GEN0_CHECK PASS jaccard=1.000 elites=32/32 max_abs_dproxy_eh=7.6e-07 /n/fs/scratch/ak8686/matsci-rerun/E01/runs/expD_mace_ensmax_fuzz_g30_s6.jsonl vs /n/fs/scratch/ak8686/ood/expD_mace_ensmax_fuzz_s6.jsonl
+E04_audit_31714528_11.out: AUDIT_OK mace_ensmax seed 26: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s26.*
+E04_audit_31714529_5.out: AUDIT_OK fuzz_g30 seed 9: 576 rows, 9 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s9.*
+E04_audit_31714529_5.out: GEN0_CHECK PASS jaccard=1.000 elites=32/32 max_abs_dproxy_eh=2.2e-06 /n/fs/scratch/ak8686/matsci-rerun/E01/runs/expD_mace_ensmax_fuzz_g30_s9.jsonl vs /n/fs/scratch/ak8686/ood/expD_mace_ensmax_fuzz_s9.jsonl
+E04_audit_31714530_24.out: AUDIT_OK mace_ensmax seed 31: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s31.*
+E04_audit_31714999_48.out: AUDIT_OK mace_ensmax seed 39: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s39.*
+E04_audit_31715106_33.out: AUDIT_OK mace_ensmax seed 34: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s34.*
+E04_audit_31715122_39.out: AUDIT_OK mace_ensmax seed 36: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s36.*
+E04_audit_31715132_36.out: AUDIT_OK mace_ensmax seed 35: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s35.*
+E04_audit_31715187_30.out: AUDIT_OK mace_ensmax seed 33: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s33.*
+E04_audit_31715192_14.out: AUDIT_OK mace_ensmax seed 29: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s29.*
+E04_audit_31715205_8.out: AUDIT_OK mace_ensmax seed 23: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s23.*
+E04_audit_31715302_34.out: AUDIT_OK chgnet_proxy seed 35: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s35.*
+E04_audit_31715316_13.out: AUDIT_OK mace_ensmax seed 28: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s28.*
+E04_audit_31715418_19.out: AUDIT_OK chgnet_proxy seed 30: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s30.*
+E04_audit_31715440_10.out: AUDIT_OK mace_ensmax seed 25: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s25.*
+E04_audit_31715442_20.out: AUDIT_OK mace_ens seed 30: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s30.*
+E04_audit_31715447_9.out: AUDIT_OK mace_ensmax seed 24: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s24.*
+E04_audit_31715456_43.out: AUDIT_OK chgnet_proxy seed 38: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s38.*
+E04_audit_31715532_40.out: AUDIT_OK chgnet_proxy seed 37: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s37.*
+E04_audit_31715535_37.out: AUDIT_OK chgnet_proxy seed 36: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s36.*
+E04_audit_31715573_23.out: AUDIT_OK mace_ens seed 31: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s31.*
+E04_audit_31715590_26.out: AUDIT_OK mace_ens seed 32: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s32.*
+E04_audit_31715666_29.out: AUDIT_OK mace_ens seed 33: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s33.*
+E04_audit_31715758_44.out: AUDIT_OK mace_ens seed 38: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s38.*
+E04_audit_31715761_32.out: AUDIT_OK mace_ens seed 34: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s34.*
+E04_audit_31715770_38.out: AUDIT_OK mace_ens seed 36: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s36.*
+E04_audit_31715775_41.out: AUDIT_OK mace_ens seed 37: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s37.*
+E04_audit_31715779_45.out: AUDIT_OK mace_ensmax seed 38: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s38.*
+E04_audit_31715884_35.out: AUDIT_OK mace_ens seed 35: 639 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s35.*
+E04_audit_31715887_47.out: AUDIT_OK mace_ens seed 39: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s39.*
+E04_audit_31715924_42.out: AUDIT_OK mace_ensmax seed 37: 640 rows, 10 seed-level cells -> /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s37.*
+E06_cfrl_masked_seed44.sbatch_31713847_0.out: EPOCH0_MATCH 100/100 formulas identical to /n/fs/scratch/ak8686/matsci-rl/workshop/cf/rl_orb_s44
+E06_cfrl_masked_seed44.sbatch_31713847_0.out: MASK_CHECK OK: 501/501 radioactive samples have relaxed_ehull == 20
+E06_cfrl_masked_seed44.sbatch_31713848_1.out: EPOCH0_MATCH 100/100 formulas identical to /n/fs/scratch/ak8686/matsci-rl/workshop/cf/rl_def2_s44
+E06_cfrl_masked_seed44.sbatch_31713848_1.out: MASK_CHECK OK: 562/562 radioactive samples have relaxed_ehull == 20
+E07_cfrl_seeds45_46.sbatch_31713908_3.out: TRAIN_FAIL rc=143: stalled on node208; the next link resumes elsewhere
+E07_cfrl_seeds45_46.sbatch_31713961_6.out: MASK_CHECK OK: 503/503 radioactive samples have relaxed_ehull == 20
+E07_cfrl_seeds45_46.sbatch_31714016_7.out: MASK_CHECK OK: 624/624 radioactive samples have relaxed_ehull == 20
+E07_cfrl_seeds45_46.sbatch_31714433_2.out: 0%|          | 0/100 [00:00<?, ?it/s]Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31714433_2.out: TRAIN_FAIL rc=1 (the next link resumes from the last saved state)
+E07_cfrl_seeds45_46.sbatch_31714454_3.out: 0%|          | 0/100 [00:00<?, ?it/s]Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31714454_3.out: TRAIN_FAIL rc=1 (the next link resumes from the last saved state)
+E07_cfrl_seeds45_46.sbatch_31715574_2.out: 0%|          | 0/100 [00:00<?, ?it/s]Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31715574_2.out: TRAIN_FAIL rc=1 (the next link resumes from the last saved state)
+E07_cfrl_seeds45_46.sbatch_31715938_2.out: 0%|          | 0/100 [00:00<?, ?it/s]Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31715938_2.out: TRAIN_FAIL rc=1 (the next link resumes from the last saved state)
+E07_cfrl_seeds45_46.sbatch_31716021_2.out: 0%|          | 0/100 [00:00<?, ?it/s]Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31716021_2.out: TRAIN_FAIL rc=1 (the next link resumes from the last saved state)
+E07_cfrl_seeds45_46.sbatch_31716196_2.out: 0%|          | 0/100 [00:00<?, ?it/s]Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31716196_2.out: TRAIN_FAIL rc=1 (the next link resumes from the last saved state)
+E07_cfrl_seeds45_46.sbatch_31716196_2.out: CHAIN_GAVE_UP: E07[2] after 6 links
+E07_cfrl_seeds45_46.sbatch_31716627_2.out: Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31716627_2.out: Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31716627_2.out: Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31716627_2.out: Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31716627_2.out: Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31716627_2.out: Traceback (most recent call last):
+E07_cfrl_seeds45_46.sbatch_31717129_2.out: MASK_CHECK OK: 447/447 radioactive samples have relaxed_ehull == 20
+E07_cfrl_seeds45_46.sbatch_31717178_3.out: MASK_CHECK OK: 502/502 radioactive samples have relaxed_ehull == 20
+E08_cfrl_eval.sbatch_31713891_10.out: EVAL_CONTROL_MATCH: rows 1282 vs 1282, same rows and order: True, max |diff| 3.81e-06 eV/atom, judge-stable 18 vs 18
+E09_sb2pt_31713892_0.out: SCF0_MATCH alex_agm003212182: first SCF -2322.66145670 Ry, original k2 -2322.66145670 Ry, diff +0.00e+00 Ry
+E09_sb2pt_31713892_0.out: accepted: /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/alex_agm003212182.json (attempt 1)
+E09_sb2pt_31713892_1.out: SCF0_MATCH cand_D_passive_stable_Pt4Sb8: first SCF -2322.81190717 Ry, original k2 -2322.81190661 Ry, diff -5.60e-07 Ry
+E09_sb2pt_31713892_1.out: accepted: /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/cand_D_passive_stable_Pt4Sb8.json (attempt 1)
+E09_sb2pt_31713892_2.out: SCF0_MATCH cand_C2_defense_stable_Pt4Sb8: first SCF -2322.81233692 Ry, original k2 -2322.81233701 Ry, diff +9.00e-08 Ry
+E09_sb2pt_31713892_2.out: accepted: /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/cand_C2_defense_stable_Pt4Sb8.json (attempt 1)
+E09_sb2pt_31713892_3.out: SCF0_MATCH cand_D2_passive_stable_Pt4Sb8: first SCF -2322.81190717 Ry, original k2 -2322.81190661 Ry, diff -5.60e-07 Ry
+E09_sb2pt_31713892_3.out: accepted: /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/cand_D2_passive_stable_Pt4Sb8.json (attempt 1)
+E09_sb2pt_31713892_4.out: SCF0_MATCH cand_D3_passive_stable_Pt3Sb6: first SCF -1742.05174906 Ry, original k2 -1742.05174906 Ry, diff +0.00e+00 Ry
+E09_sb2pt_31713892_4.out: accepted: /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/cand_D3_passive_stable_Pt3Sb6.json (attempt 1)
+E11_mn_31713894_0.out: accepted: /n/fs/scratch/ak8686/matsci-rerun/E11/results_k2/alex_agm002176638_e65.json (attempt 1)
+## GPU-type moves (last 20)
+2026-10-07 13:20:08 mem 31715419_[23] E05_confirm 48G -> 32768M: ok
+2026-10-07 13:20:08 mem 31715426_[24] E05_confirm 48G -> 32768M: ok
+2026-10-07 13:20:08 mem 31715433_[5] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 13:30:08 mem 31715438_[0] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 13:30:08 mem 31715450_[27] E05_confirm 48G -> 32768M: ok
+2026-10-07 13:30:08 mem 31715449_[26] E05_confirm 48G -> 32768M: ok
+2026-10-07 13:30:08 mem 31715458_[29] E05_confirm 48G -> 32768M: ok
+2026-10-07 13:41:08 mem 31715574_[2] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 14:12:09 mem 31715938_[2] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 14:22:09 mem 31716021_[2] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 14:42:09 mem 31716196_[2] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 15:03:36 mem 31716593_[1] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 15:03:36 move 31716593_[1] E07_cfrl_seeds45_46.sbatch rtx_3090x1 -> a6000x1 (type not allowed): ok
+2026-10-07 15:12:20 mem 31716607_[3] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 15:12:20 move 31716607_[3] E07_cfrl_seeds45_46.sbatch l40x1 -> a6000x1 (type not allowed): ok
+2026-10-07 15:23:10 mem 31716828_[3] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 15:23:10 move 31716828_[3] E07_cfrl_seeds45_46.sbatch l40x1 -> a40x1 (type not allowed): ok
+2026-10-07 15:43:25 move 31717130_[3] E07_cfrl_seeds45_46.sbatch a40x1 -> a6000x1: ok
+2026-10-07 15:53:44 mem 31717296_[1] E07_cfrl_seeds45_46.sbatch 96G -> 40960M: ok
+2026-10-07 15:53:44 move 31717296_[1] E07_cfrl_seeds45_46.sbatch rtx_3090x1 -> a6000x1 (type not allowed): ok

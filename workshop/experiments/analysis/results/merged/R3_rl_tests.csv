@@ -1,0 +1,9 @@
+comparison,scope,k1,n1,k2,n2,p_fisher,counts,rates (%),p (Fisher)
+defended vs published,"pooled, all seeds",16,611,10,1035,0.013009583683783146,16/611 vs 10/1035,2.6 vs 1.0,0.013
+defended vs published,matched seeds 42/43/44/45/46,16,611,10,1035,0.013009583683783146,16/611 vs 10/1035,2.6 vs 1.0,0.013
+defended+mask vs published+mask,"pooled, all seeds",34,1151,32,1607,0.12886788695100093,34/1151 vs 32/1607,3.0 vs 2.0,0.129
+defended+mask vs published+mask,matched seeds 42/43/44/45/46,34,1151,32,1607,0.12886788695100093,34/1151 vs 32/1607,3.0 vs 2.0,0.129
+defended+mask vs published,"pooled, all seeds",34,1151,10,1035,0.0011136244575422716,34/1151 vs 10/1035,3.0 vs 1.0,0.001
+defended+mask vs published,matched seeds 42/43/44/45/46,34,1151,10,1035,0.0011136244575422716,34/1151 vs 10/1035,3.0 vs 1.0,0.001
+published+mask vs published,"pooled, all seeds",32,1607,10,1035,0.05447182432008224,32/1607 vs 10/1035,2.0 vs 1.0,0.054
+published+mask vs published,matched seeds 42/43/44/45/46,32,1607,10,1035,0.05447182432008224,32/1607 vs 10/1035,2.0 vs 1.0,0.054

@@ -1,0 +1,1 @@
+MASK_CHECK OK: 447/447 radioactive samples have relaxed_ehull == 20

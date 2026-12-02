@@ -1,0 +1,1 @@
+{"id": "cand_A_Uhole_Ni2W6O2", "role": "candidate", "formula": "Ni2W6O2", "natoms": 10, "magnetic": true, "returncode": 0, "seconds": 2224.1860485076904, "bfgs_converged": false, "scf_failed": true, "error": "AssertionError(((2, 0), 4))"}

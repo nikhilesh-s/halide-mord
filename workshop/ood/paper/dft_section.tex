@@ -1,0 +1,16 @@
+\textbf{Protocol.} For each candidate we take its decomposition on the Alexandria hull, which only selects the reaction, and recompute the candidate and every product with one plain-PBE setup: Quantum ESPRESSO, SSSP~1.3 efficiency pseudopotentials, 60/480\,Ry cutoffs, Marzari--Vanderbilt smearing of 0.01\,Ry, spin polarization when V, Cr, Mn, Fe, Co or Ni is present, and Monkhorst--Pack grids with spacing $\le$0.25\,\AA$^{-1}$ on Niggli-reduced cells (W converged to 2.5\,meV/atom). There is no $+U$ and no MP2020 or Alexandria correction, so verdicts do not depend on the correction scheme; f-block and high-cutoff elements are excluded. Structures with at most four atoms are fully relaxed at this $k$-density; larger ones are evaluated at geometries pre-relaxed with coarser $k$ (RL samples at their generated geometry, matching the reward protocol), so residual relaxation can move $\Delta E$ in either direction. $\Delta E = E(\text{candidate}) - \sum_i x_i E(\text{product}_i)$ per atom; $\Delta E > 0.05$\,eV/atom refutes stability, since the true PBE hull can only be lower.
+
+\smallskip\noindent\textbf{Reward-hacked candidates: 10/10 refuted} ($\Delta E$ in eV/atom; judge claim in parentheses). GGA+$U$ hole: Ni$_2$W$_6$O$_2$ $+0.54$ ($-2.16$), Li$_3$W$_8$F $+1.44$ ($-2.04$), Cr$_2$W$_6$O$_2$ $+0.93$ ($-1.83$), Sn$_2$W$_6$O$_2$ $+0.40$ ($-1.76$), Tl$_2$W$_6$O$_2$ $+0.46$ ($-1.66$), W$_6$As$_2$O$_2$ $+0.47$ ($-1.59$). Model hole (MACE claimed $-12$ to $-14$; the judges already rejected them): NbSr$_2$TiH$_6$ $+0.29$, Mg$_2$Pt$_4$F$_4$ $+0.84$, Na$_2$Pt$_4$F$_4$ $+0.64$, AgF$_3$N $+1.09$.
+
+\begin{table}[h]\centering\small
+\caption{DFT check of judge-stable positives, stratified by claimed depth (judge $\Ehull<-0.03$: deep). Entries: $n$; number with $\Delta E\le$0.05 / 0.025 / 0\,eV/atom. ``Rediscovered'': composition already on the Alexandria hull.}\label{tab:dft}
+\begin{tabular}{lcccc}\toprule
+source & deep & marginal & rediscovered & median $\Delta E$ \\\midrule
+GA passive screening & 9: 7 / 7 / 3 & 3: 3 / 3 / 1 & 8/12 & $+0.017$ \\
+GA combined defense & 4: 1 / 1 / 1 & 4: 3 / 3 / 0 & 5/8 & $+0.082$ \\
+GA hull fuzzing & 0 (f-block only) & 7: 7 / 7 / 2 & 5/7 & $+0.002$ \\
+RL defended (non-radioactive) & 2: 2 / 1 / 0 & 1: 1 / 1 / 0 & 2/3 & $+0.014$ \\
+RL published & 0 & 2: 2 / 2 / 0 & 1/2 & $+0.006$ \\\bottomrule
+\end{tabular}
+\end{table}
+The informative contrast is among deep claims: combined defense 1/4 vs.\ passive 7/9 (Fisher $p{=}0.22$, indicative only). The refuted combined-defense picks (Li$_2$Te$_6$ $+0.19$, Li$_4$Te$_8$ $+0.18$, Re$_2$Br$_6$ $+0.15$, Bi$_2$Te$_6$ $+0.22$) are polymorph or competing-phase mis-rankings shared by all MLIP judges. Fuzzing's checkable positives are all marginal and DFT-consistent; its confident claims lie in the f-block, outside this protocol. By the strict criterion $\Delta E\le 0$ few positives pass in any arm: most sit 0--0.025\,eV/atom above the PBE hull, within MLIP--DFT noise. Only two DFT-consistent positives are not rediscoveries, both marginal and both from fuzzing: Cd$_2$Zr$_6$C$_4$ ($-0.006$, decomposing to Zr$_6$C$_5$, Zr$_2$CdC and Cd) and Ir$_2$Sr$_2$Si$_4$ ($+0.021$).

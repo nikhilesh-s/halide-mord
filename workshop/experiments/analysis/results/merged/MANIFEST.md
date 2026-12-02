@@ -1,0 +1,196 @@
+# Manifest
+
+Data: repo snapshot + 51 incoming files from /n/fs/scratch/ak8686/matsci-rerun; E05 not pooled (R9 only); 60 E05 files for R9; 74 control files skipped.
+E05 (R9): present.
+
+python 3.12.14, numpy 2.5.3, pandas 3.0.6, scipy 1.18.1.
+
+Wilcoxon signed-rank: zero_method='wilcox'; method passed explicitly by lib.wilcoxon_method (scipy 1.18's 'auto' rule: exact without ties or zeros, exact sign-flip enumeration with ties or zeros at n <= 13, else asymptotic). CSV columns named *method* record the one used. R9 calls wilcoxon exactly as ga/PREREG.md specifies.
+
+Incoming files (185):
+
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s5.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s6.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s7.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s8.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s9.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s21.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s22.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s23.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s24.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s25.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s26.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s27.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s28.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s29.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E03/expB_mace_ens_s7.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E03/expB_mace_ensmax_s7.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E03/expB_mace_proxy_refwbm_s7.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E03/expB_mace_proxy_s7.seed_level_v2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s5.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s6.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s7.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s8.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E01/expD_mace_ensmax_fuzz_g30_s9.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s21.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s22.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s23.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s24.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s25.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s26.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s27.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s28.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E02/expB_mace_ensmax_s29.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E03/expB_mace_ens_s7.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E03/expB_mace_ensmax_s7.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E03/expB_mace_proxy_refwbm_s7.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E04/E03/expB_mace_proxy_s7.rows2.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_def2_s45/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_def2_s46/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_def2m_s44/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_def2m_s45/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_def2m_s46/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_orb_s45/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_orb_s46/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_orbm_s44/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_orbm_s45/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E08/rl_orbm_s46/eval_rl.csv
+- /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/alex_agm003212182.json
+- /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/cand_C2_defense_stable_Pt4Sb8.json
+- /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/cand_D2_passive_stable_Pt4Sb8.json
+- /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/cand_D3_passive_stable_Pt3Sb6.json
+- /n/fs/scratch/ak8686/matsci-rerun/E09/results_k2_full/cand_D_passive_stable_Pt4Sb8.json
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s30.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s31.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s32.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s33.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s34.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s35.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s36.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s37.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s38.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s39.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s30.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s31.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s32.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s33.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s34.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s35.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s36.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s37.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s38.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s39.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s30.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s31.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s32.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s33.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s34.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s35.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s36.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s37.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s38.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s39.seed_level_v2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s30.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s31.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s32.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s33.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s34.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s35.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s36.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s37.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s38.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_chgnet_proxy_s39.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s30.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s31.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s32.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s33.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s34.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s35.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s36.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s37.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s38.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ens_s39.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s30.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s31.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s32.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s33.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s34.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s35.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s36.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s37.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s38.rows2.csv
+- (E05, R9 only) /n/fs/scratch/ak8686/matsci-rerun/E04/E05/expB_mace_ensmax_s39.rows2.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E04/control/expB_mace_ensmax_s0.rows2.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E04/control/expB_mace_ensmax_s0.seed_level_v2.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E04/control/expD_mace_ensmax_fuzz_s0.rows2.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E04/control/expD_mace_ensmax_fuzz_s0.seed_level_v2.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/data.txt
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/epoch_044010.pkl
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/epoch_044020.pkl
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/epoch_044030.pkl
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/epoch_044040.pkl
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/epoch_044050.pkl
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/epoch_044060.pkl
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44001.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44002.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44003.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44004.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44005.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44006.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44007.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44008.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44009.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44010.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44011.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44012.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44013.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44014.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44015.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44016.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44017.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44018.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44019.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44020.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44021.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44022.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44023.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44024.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44025.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44026.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44027.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44028.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44029.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44030.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44031.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44032.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44033.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44034.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44035.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44036.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44037.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44038.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44039.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44040.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44041.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44042.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44043.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44044.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44045.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44046.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44047.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44048.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44049.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44050.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44051.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44052.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44053.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44054.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44055.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44056.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44057.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44058.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44059.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/None_orb-v3-conservative-inf-mpa_ppo_5_a_0.1_b_0.1_c_1_T_1_K_40_eclip_20_g_1_w_1_a_1_xyz_1_l_1_adam_bs_100_lr_1e-05_Nf_5_Kx_16_Kl_4_h0_256_l_16_H_8_k_32_m_256_e_256_drop_0/relaxed_structures_ehull_44060.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/control.txt
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/eval_rl.csv
+- (skipped, control) /n/fs/scratch/ak8686/matsci-rerun/E08/control/rl_orb_s44/vram_trace.csv

@@ -1,0 +1,20 @@
+\section{Sensitivity to the \GGAU{} rule}\label{app:urule}
+Table~\ref{tab:urule} repeats every comparison of Table~\ref{tab:main} without the rule and with a narrower rule that excludes only W compounds containing O or F, which is the regime that DFT has validated. The single-fix conclusions depend on the rule. Without it, MACE with the MP+WBM reference and the coverage gate appear to beat screening, because both push the search into \GGAU{} compounds that the judges wrongly accept.
+\TabFloat{tab:urule}{Judge-stable elites (\%) and paired Wilcoxon $p$-values (uncorrected) under three treatments of the \GGAU{} regime.}{\tablefont\setlength{\tabcolsep}{3pt}\input{../../gen/tab_urule.tex}}
+
+\section{Robustness: selection pressure and lanthanides}\label{app:robust}
+With a population of 48 instead of 96, the undefended ensemble drops to \popPessSmall\% (\popCollPessSmall{} runs collapsed), while the combined defense stays at \popCombSmall\% (\popCollCombSmall) and fuzzing reaches \popFuzzSmall\% (\popCollFuzzSmall). With a population of 192, the undefended ensemble reaches \popPessLarge\%, the combined defense \popCombLarge\% and fuzzing \popFuzzLarge\% (\popCollFuzzLarge{} collapsed). About \lnShareGenZero\% of the seed elites contain a lanthanide. Undefended search drifts toward lanthanides (\lnSharePessA\% of final elites), whereas fuzzing does not (\lnShareFuzzA\%). On lanthanide-free chemistry, the undefended ensemble gives \lnPessA\% against \lnPessP\% for screening ($p=\lnpPess$), and fuzzing and the combined defense give \lnFuzz\% and \lnComb\%.
+
+\ifshowdeffig\else
+\section{Defenses and controls}\label{app:def}
+\FigFloat{fig:def}{Defenses and controls under the pessimistic-ensemble reward after 12 generations. Points are seeds, bars are means $\pm$ s.e.m., and the dashed line is matched screening.}{\includegraphics[width=\linewidth]{../../gen/fig_defense.pdf}}
+\fi
+
+\section{Most-exploited reference holes}\label{app:holes}
+\TabFloat{tab:holes}{Chemical systems with the most false positives: adaptive elites after 12 generations under MP-referenced rewards that are stable according to the judges against the MP hull but not against the combined reference. Database columns give the number of compounds in the system itself and, in parentheses, including all multi-element subsystems. $\Delta$ is the median energy above the combined hull.}{\tablefont\setlength{\tabcolsep}{\tabsep}\input{../../gen/tab_holes.tex}}
+
+\section{CrystalFormer-RL}\label{app:cfrl}
+\input{../../common/cfrl_section.tex}
+
+\section{DFT spot-check}\label{app:dft}
+\input{../../common/dft_section.tex}

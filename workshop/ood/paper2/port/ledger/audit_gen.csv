@@ -1,0 +1,343 @@
+id,value,status,source,recomputed,note
+collComb,5/31,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",5/31,
+collCombPct,16,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",16,
+collCov,10/10,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",10/10,
+collFuzz,3/30,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",3/30,
+collFuzzPct,10,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",10,
+collMaceWbm,13/21,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",13/21,
+collPess,19/30,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",19/30,
+collPessPct,63,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",63,
+dCov,-8.4,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",-8.4,
+dMaceWbm,-2.2,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",-2.2,
+dPool,-6.6,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",-6.6  (unrounded -6.6407; p 9.37e-05),"per-seed mean over the rewards the seed has of (adaptive - screening) strict cut, 4 undefended rewards, seeds 0-29; unrounded -6.64; matches R1 'paper cut' (-6.64, 24/30)"
+dTenFuzz,+5.0,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",+5.0,
+dTenMace,-5.9,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",-5.9,
+dTenPess,-7.2,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",-7.2,
+dcPessJudge,98.4,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",98.4,"adaptive pessimistic-ensemble final elites (30 seeds), judge E_hull<=0 vs the reward's own (MP) hull, no +U rule; body_macros comment: screening gives 85.99%"
+dcPessStrict,5.9,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",5.9,"same elites, stable vs complete reference with the GGA+U exclusion rule (strict cut), 30 seeds"
+eqCI,"[-4.8, +6.0]",RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py","[-4.8, +6.0]","90% bootstrap CI of (fuzzing minus combined defense) adaptive means, unpaired, 30 vs 31 seeds; margin +-5 pts; upper end +6.0 exceeds margin so 'not within' is right"
+eqDiff,+0.8,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",+0.8,"fuzzing (30 seeds, 16.3) minus combined defense (31 seeds, 15.5), strict cut, unpaired difference of means (+0.8 from unrounded 0.81)"
+lnComb,8.0,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",8.0,
+lnFuzz,7.9,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",7.9,
+lnPessA,1.6,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",1.6,
+lnPessP,5.8,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",5.8,
+lnShareFuzzA,50,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",50,
+lnShareGenZero,52,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",52,
+lnSharePessA,77,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",77,
+lnpPassFuzz,0.556,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",0.556,"Mann-Whitney U (unpaired, two-sided), fuzzing noln (30 seeds) vs pessimistic-ensemble screening noln (30 seeds); sentence says Mann-Whitney: scope right"
+lnpPess,9\times10^-4,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",9x10^-4,"paired two-sided Wilcoxon on lanthanide-free judge-stable rate, adaptive vs screening, 30 seeds of the pessimistic ensemble"
+locMultiMaceHi,-1.5,RECOMPUTED,workshop/ood/locality_multi.csv (=figstate LM; last row per metal at lowest x_O); corroborated by workshop/experiments/outputs/E12/summary.md 'corrected' column,-1.5,Co -1.50 (E12 -1.50)
+locMultiMaceLo,-4.0,RECOMPUTED,workshop/ood/locality_multi.csv (=figstate LM; last row per metal at lowest x_O); corroborated by workshop/experiments/outputs/E12/summary.md 'corrected' column,-4.0,"min over metals of E_hull in most O-dilute 1-O cell, MP2020-corrected; W value (n_M=128): -4.04"
+locMultiMattersimHi,-0.9,RECOMPUTED,workshop/ood/locality_multi.csv (=figstate LM; last row per metal at lowest x_O); corroborated by workshop/experiments/outputs/E12/summary.md 'corrected' column,-0.9,Mn -0.897 (E12 -0.90)
+locMultiMattersimLo,-3.2,RECOMPUTED,workshop/ood/locality_multi.csv (=figstate LM; last row per metal at lowest x_O); corroborated by workshop/experiments/outputs/E12/summary.md 'corrected' column,-3.2,W -3.24 (E12 -3.24; GPU rerun within 0.05 of original)
+locMultiN,8,RECOMPUTED,workshop/ood/locality_multi.csv (=figstate LM; last row per metal at lowest x_O); corroborated by workshop/experiments/outputs/E12/summary.md 'corrected' column,8,"8 metals (W,V,Mo,Fe,Cr,Mn,Ni,Co) in locality_multi.csv"
+locMultiOrbHi,-1.5,RECOMPUTED,workshop/ood/locality_multi.csv (=figstate LM; last row per metal at lowest x_O); corroborated by workshop/experiments/outputs/E12/summary.md 'corrected' column,-1.5,Mn -1.47 (E12 -1.47)
+locMultiOrbLo,-4.2,RECOMPUTED,workshop/ood/locality_multi.csv (=figstate LM; last row per metal at lowest x_O); corroborated by workshop/experiments/outputs/E12/summary.md 'corrected' column,-4.2,W -4.17 (E12 corrected -4.17)
+longCombA,17.8,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",17.8,
+longCombP,15.9,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",15.9,
+longCombPeak,22.2,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",22.2,
+longCombPeakGen,12,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",12,
+longFuzzA,13.3,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",13.3,
+longFuzzPeak,21.2,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",21.2,
+longFuzzPeakGen,8,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",8,"generation of max of the 10-seed mean strict rate (peak chosen post hoc, as the text says)"
+longPessA,4.5,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",4.5,
+longPessP,12.2,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",12.2,
+nComb,31,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",31,
+nFuzz,30,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",30,
+nLongFuzz,10,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",10,
+nLongPess,10,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",10,
+nMace,20,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",20,
+nMaceWbm,21,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",21,
+nPess,30,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",30,
+nPool,30,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",30,"30 seeds; per-seed availability: 11 seeds have all four rewards, 9 have three, 10 (seeds 20-29) only the pessimistic ensemble"
+nTrendC,10,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",10,seeds shared by the three combined-defense population settings
+nTrendU,10,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",10,seeds shared by the three undefended population settings
+nfuzzFuzz,3.9k,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",3.9k,
+nfuzzRand,3.2k,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",3.2k,
+pCmPaired,0.002,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",0.002,"paired two-sided Wilcoxon, 10 seeds, 6.3k-eval (cm) adaptive vs screening with same budget"
+pCollMatchedComb,2\times10^-4,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",2x10^-4,"two-sided Fisher exact, combined defense collapse vs pessimistic-ensemble adaptive collapse (19/30), strict cut"
+pCollMatchedFuzz,3\times10^-5,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",3x10^-5,"two-sided Fisher exact, fuzzing collapse (3/30) vs pessimistic-ensemble adaptive (19/30), strict cut"
+pFuzzRand,0.262,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",0.262,"paired two-sided Wilcoxon on the 10 seeds both arms share (nFuzzRandPairs=10), adaptive fuzz vs random competitors"
+pPool,9\times10^-5,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",9x10^-5,"two-sided Wilcoxon signed-rank on the 30 per-seed pooled differences, unrounded 9.37e-5; R1 prints '<1e-4'"
+pSelMaceDrift,0.500,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",0.500,"paired two-sided Wilcoxon, MACE drift vs MACE adaptive, same 10 seeds (0.500)"
+pSelPessDrift,0.014,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",0.014,"paired two-sided Wilcoxon, drift (no-selection) vs selected adaptive pessimistic ensemble, same 10 seeds"
+pTenFuzz,0.348,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",0.348,
+pTenMace,0.002,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",0.002,
+pTenPess,0.055,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",0.055,
+pTrendU,0.456,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",0.456,"Page trend test, ONE-sided by construction (H1: deficit grows as population shrinks 192->96->48), 10 shared seeds; sentence says 'no trend' without stating one-sidedness"
+phCov,0.016,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",0.016,
+phMace,0.027,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",0.027,
+phPess,0.022,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",0.022,
+popCollCombSmall,2/10,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",2/10,
+popCollFuzzLarge,2/5,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",2/5,
+popCollFuzzSmall,0/5,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",0/5,
+popCollPessSmall,7/10,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",7/10,
+popCombLarge,17.2,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",17.2,
+popCombSmall,14.5,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",14.5,
+popFuzzLarge,8.4,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",8.4,
+popFuzzSmall,24.1,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",24.1,
+popPessLarge,7.7,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",7.7,
+popPessSmall,5.2,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",5.2,
+shChgRef,88,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",88,
+shCombU,3,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",3,
+shMaceModel,57,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",57,
+shMaceRef,26,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",26,
+shMaceU,17,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",17,
+shMaceWbmModel,69,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",69,
+shMaceWbmRef,6,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",6,
+shMaceWbmU,24,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",24,
+shPessModel,6,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",6,
+shPessRef,92,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",92,
+stFuzzA,16.3,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",16.3,
+stMaceDrift,0.3,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",0.3,
+stPessDrift,0.5,RECOMPUTED,"gen/figstate.pkl.gz R, seeds per run as noted",0.5,
+stPessP,12.0,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",12.0,
+uMaceWbm,32.4,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",32.4,"share of final adaptive elites flagged by the GGA+U rule (ureg), MACE+WBM, 21 seeds"
+xCmA,2.3,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",2.3,
+xCmP,10.9,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",10.9,
+xCombP,12.5,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",12.5,
+xFuzzLargeA,12.8,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",12.8,
+xFuzzSmallA,23.6,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",23.6,
+xRandA,13.1,RECOMPUTED,"gen/figstate.pkl.gz R (per-elite rows, gen 12), recompute.py",13.1,
+doseLongF,+1.1,RECOMPUTED,gen/figstate.pkl.gz R; pressure.csv logic of assets2.py (delta()),+1.1,
+doseciLongF,"[-3.8, +5.6]",RECOMPUTED,gen/figstate.pkl.gz R; pressure.csv logic of assets2.py (delta()),"[-3.8, +5.6]",
+tolWide,0.05,NON-DATA,workshop/experiments/analysis/r1_robustness.py TOLS; R1_robustness.md,0.05,"setting: widest tolerance in R1 (TOLS=[-0.025,0,0.025,0.05] in workshop/experiments/analysis/r1_robustness.py)"
+pPoolTol,<10^-4,RECOMPUTED,"gen/figstate.pkl.gz R, tol 0.05, pooled 4 undefended rewards, seeds 0-29 (ledger_work/gen/pool.py); R1_robustness.md","p=2.6e-6 (full), 3.2e-6 (W only), 3.9e-6 (none); deficits -27.78/-28.46/-26.52; 29/30, 29/30, 28/30 negative","'<10^-4' holds for all three rules; two-sided Wilcoxon; mean-of-two-judges definition; matches R1 rows (-27.8,-28.5,-26.5)"
+splitFirst,-6.2,RECOMPUTED,"gen/figstate.pkl.gz R; pool.py seeds 0-9 (strict cut, 4 undefended)","-6.2 (unrounded -6.165; n=10, 10/10 negative)",as comment
+splitFirstP,0.002,RECOMPUTED,same,"0.002 (0.001953125 = 2/1024, exact all-negative n=10)",two-sided exact Wilcoxon
+splitLater,-3.4,RECOMPUTED,"same, seeds 10-20","-3.4 (unrounded -3.415; n=11, 6/11 negative)",seeds 10-20 as the comment says
+splitLaterP,0.086,RECOMPUTED,same,0.086 (0.0859375),two-sided Wilcoxon
+tab_main:MACE|--:seeds,20,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,20,
+tab_main:MACE|--:adaptive,2.7,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,2.7,
+tab_main:MACE|--:screening,8.4,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,8.4,screening arm on the same paired seeds (fuzzing uses the pessimistic-ensemble screening arm)
+tab_main:MACE|--:delta_ci,"$-5.7$ [$-9.3, -2.3$]",RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,"$-5.7$ [$-9.3, -2.3$]","percentile bootstrap CI over seeds (10000 resamples, seed 0) of paired mean difference, pts"
+tab_main:MACE|--:p_holm,0.027,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,0.027,Holm over the 8 rows (family of 8 two-sided paired Wilcoxon tests); raw p in pMace etc.
+tab_main:MACE|--:collapsed,17/20,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,17/20,adaptive runs with strict judge-stable share <5% at gen 12
+tab_main:CHGNet|--:seeds,20,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,20,
+tab_main:CHGNet|--:adaptive,4.7,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,4.7,
+tab_main:CHGNet|--:screening,9.8,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,9.8,screening arm on the same paired seeds (fuzzing uses the pessimistic-ensemble screening arm)
+tab_main:CHGNet|--:delta_ci,"$-5.1$ [$-9.0, -1.6$]",RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,"$-5.1$ [$-9.0, -1.6$]","percentile bootstrap CI over seeds (10000 resamples, seed 0) of paired mean difference, pts"
+tab_main:CHGNet|--:p_holm,0.073,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,0.073,Holm over the 8 rows (family of 8 two-sided paired Wilcoxon tests); raw p in pMace etc.
+tab_main:CHGNet|--:collapsed,14/20,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,14/20,adaptive runs with strict judge-stable share <5% at gen 12
+tab_main:Mean ensemble|--:seeds,11,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,11,
+tab_main:Mean ensemble|--:adaptive,5.0,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,5.0,
+tab_main:Mean ensemble|--:screening,10.9,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,10.9,screening arm on the same paired seeds (fuzzing uses the pessimistic-ensemble screening arm)
+tab_main:Mean ensemble|--:delta_ci,"$-6.0$ [$-11.9, +0.1$]",RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,"$-6.0$ [$-11.9, +0.1$]","percentile bootstrap CI over seeds (10000 resamples, seed 0) of paired mean difference, pts"
+tab_main:Mean ensemble|--:p_holm,0.249,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,0.249,Holm over the 8 rows (family of 8 two-sided paired Wilcoxon tests); raw p in pMace etc.
+tab_main:Mean ensemble|--:collapsed,9/11,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,9/11,adaptive runs with strict judge-stable share <5% at gen 12
+tab_main:Pessimistic ensemble|--:seeds,30,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,30,
+tab_main:Pessimistic ensemble|--:adaptive,5.9,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,5.9,
+tab_main:Pessimistic ensemble|--:screening,12.0,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,12.0,screening arm on the same paired seeds (fuzzing uses the pessimistic-ensemble screening arm)
+tab_main:Pessimistic ensemble|--:delta_ci,"$-6.1$ [$-9.5, -2.6$]",RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,"$-6.1$ [$-9.5, -2.6$]","percentile bootstrap CI over seeds (10000 resamples, seed 0) of paired mean difference, pts"
+tab_main:Pessimistic ensemble|--:p_holm,0.022,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,0.022,Holm over the 8 rows (family of 8 two-sided paired Wilcoxon tests); raw p in pMace etc.
+tab_main:Pessimistic ensemble|--:collapsed,19/30,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,19/30,adaptive runs with strict judge-stable share <5% at gen 12
+tab_main:MACE|+WBM:seeds,21,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,21,
+tab_main:MACE|+WBM:adaptive,7.7,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,7.7,
+tab_main:MACE|+WBM:screening,9.8,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,9.8,screening arm on the same paired seeds (fuzzing uses the pessimistic-ensemble screening arm)
+tab_main:MACE|+WBM:delta_ci,"$-2.2$ [$-7.3, +3.6$]",RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,"$-2.2$ [$-7.3, +3.6$]","percentile bootstrap CI over seeds (10000 resamples, seed 0) of paired mean difference, pts"
+tab_main:MACE|+WBM:p_holm,0.339,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,0.339,Holm over the 8 rows (family of 8 two-sided paired Wilcoxon tests); raw p in pMace etc.
+tab_main:MACE|+WBM:collapsed,13/21,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,13/21,adaptive runs with strict judge-stable share <5% at gen 12
+tab_main:MACE|coverage gate:seeds,10,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,10,
+tab_main:MACE|coverage gate:adaptive,0.3,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,0.3,
+tab_main:MACE|coverage gate:screening,8.8,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,8.8,screening arm on the same paired seeds (fuzzing uses the pessimistic-ensemble screening arm)
+tab_main:MACE|coverage gate:delta_ci,"$-8.4$ [$-11.1, -5.6$]",RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,"$-8.4$ [$-11.1, -5.6$]","percentile bootstrap CI over seeds (10000 resamples, seed 0) of paired mean difference, pts"
+tab_main:MACE|coverage gate:p_holm,0.016,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,0.016,Holm over the 8 rows (family of 8 two-sided paired Wilcoxon tests); raw p in pMace etc.
+tab_main:MACE|coverage gate:collapsed,10/10,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,10/10,adaptive runs with strict judge-stable share <5% at gen 12
+tab_main:Pessimistic ensemble|+WBM:seeds,31,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,31,
+tab_main:Pessimistic ensemble|+WBM:adaptive,15.5,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,15.5,
+tab_main:Pessimistic ensemble|+WBM:screening,12.5,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,12.5,screening arm on the same paired seeds (fuzzing uses the pessimistic-ensemble screening arm)
+tab_main:Pessimistic ensemble|+WBM:delta_ci,"$+3.0$ [$-1.5, +8.6$]",RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,"$+3.0$ [$-1.5, +8.6$]","percentile bootstrap CI over seeds (10000 resamples, seed 0) of paired mean difference, pts"
+tab_main:Pessimistic ensemble|+WBM:p_holm,0.357,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,0.357,Holm over the 8 rows (family of 8 two-sided paired Wilcoxon tests); raw p in pMace etc.
+tab_main:Pessimistic ensemble|+WBM:collapsed,5/31,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,5/31,adaptive runs with strict judge-stable share <5% at gen 12
+tab_main:Pessimistic ensemble|hull fuzzing:seeds,30,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,30,
+tab_main:Pessimistic ensemble|hull fuzzing:adaptive,16.3,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,16.3,
+tab_main:Pessimistic ensemble|hull fuzzing:screening,12.0,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,12.0,screening arm on the same paired seeds (fuzzing uses the pessimistic-ensemble screening arm)
+tab_main:Pessimistic ensemble|hull fuzzing:delta_ci,"$+4.3$ [$+0.2, +8.3$]",RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,"$+4.3$ [$+0.2, +8.3$]","percentile bootstrap CI over seeds (10000 resamples, seed 0) of paired mean difference, pts"
+tab_main:Pessimistic ensemble|hull fuzzing:p_holm,0.165,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,0.165,Holm over the 8 rows (family of 8 two-sided paired Wilcoxon tests); raw p in pMace etc.
+tab_main:Pessimistic ensemble|hull fuzzing:collapsed,3/30,RECOMPUTED,gen/tab_main.tex; gen/figstate.pkl.gz R,3/30,adaptive runs with strict judge-stable share <5% at gen 12
+tab_urule:MACE:none_adapt,13.0,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,13.0,
+tab_urule:MACE:none_scr,9.6,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,9.6,
+tab_urule:MACE:none_p,0.779,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.779,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:MACE:Wonly_adapt,3.7,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,3.7,
+tab_urule:MACE:Wonly_scr,9.3,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,9.3,
+tab_urule:MACE:Wonly_p,0.005,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.005,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:MACE:allU_adapt,2.7,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,2.7,
+tab_urule:MACE:allU_scr,8.4,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,8.4,
+tab_urule:MACE:allU_p,0.005,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.005,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:CHGNet:none_adapt,4.8,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,4.8,
+tab_urule:CHGNet:none_scr,9.9,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,9.9,
+tab_urule:CHGNet:none_p,0.011,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.011,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:CHGNet:Wonly_adapt,4.8,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,4.8,
+tab_urule:CHGNet:Wonly_scr,9.8,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,9.8,
+tab_urule:CHGNet:Wonly_p,0.011,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.011,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:CHGNet:allU_adapt,4.7,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,4.7,
+tab_urule:CHGNet:allU_scr,9.8,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,9.8,
+tab_urule:CHGNet:allU_p,0.015,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.015,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:Mean ensemble:none_adapt,5.4,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,5.4,
+tab_urule:Mean ensemble:none_scr,11.8,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,11.8,
+tab_urule:Mean ensemble:none_p,0.054,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.054,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:Mean ensemble:Wonly_adapt,5.1,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,5.1,
+tab_urule:Mean ensemble:Wonly_scr,11.5,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,11.5,
+tab_urule:Mean ensemble:Wonly_p,0.083,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.083,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:Mean ensemble:allU_adapt,5.0,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,5.0,
+tab_urule:Mean ensemble:allU_scr,10.9,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,10.9,
+tab_urule:Mean ensemble:allU_p,0.083,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.083,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:Pessimistic ensemble:none_adapt,5.9,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,5.9,
+tab_urule:Pessimistic ensemble:none_scr,12.3,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,12.3,
+tab_urule:Pessimistic ensemble:none_p,0.002,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.002,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:Pessimistic ensemble:Wonly_adapt,5.9,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,5.9,
+tab_urule:Pessimistic ensemble:Wonly_scr,12.1,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,12.1,
+tab_urule:Pessimistic ensemble:Wonly_p,0.003,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.003,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_urule:Pessimistic ensemble:allU_adapt,5.9,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,5.9,
+tab_urule:Pessimistic ensemble:allU_scr,12.0,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,12.0,
+tab_urule:Pessimistic ensemble:allU_p,0.003,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.003,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:MACE, +WBM:none_adapt",20.2,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,20.2,
+"tab_urule:MACE, +WBM:none_scr",11.2,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,11.2,
+"tab_urule:MACE, +WBM:none_p",0.164,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.164,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:MACE, +WBM:Wonly_adapt",10.7,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,10.7,
+"tab_urule:MACE, +WBM:Wonly_scr",11.1,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,11.1,
+"tab_urule:MACE, +WBM:Wonly_p",0.443,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.443,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:MACE, +WBM:allU_adapt",7.7,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,7.7,
+"tab_urule:MACE, +WBM:allU_scr",9.8,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,9.8,
+"tab_urule:MACE, +WBM:allU_p",0.169,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.169,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:MACE, coverage gate:none_adapt",22.2,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,22.2,
+"tab_urule:MACE, coverage gate:none_scr",11.4,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,11.4,
+"tab_urule:MACE, coverage gate:none_p",0.557,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.557,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:MACE, coverage gate:Wonly_adapt",5.2,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,5.2,
+"tab_urule:MACE, coverage gate:Wonly_scr",10.9,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,10.9,
+"tab_urule:MACE, coverage gate:Wonly_p",0.078,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.078,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:MACE, coverage gate:allU_adapt",0.3,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.3,
+"tab_urule:MACE, coverage gate:allU_scr",8.8,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,8.8,
+"tab_urule:MACE, coverage gate:allU_p",0.002,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.002,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:Pessimistic ensemble, +WBM:none_adapt",16.3,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,16.3,
+"tab_urule:Pessimistic ensemble, +WBM:none_scr",12.7,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,12.7,
+"tab_urule:Pessimistic ensemble, +WBM:none_p",0.194,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.194,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:Pessimistic ensemble, +WBM:Wonly_adapt",15.6,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,15.6,
+"tab_urule:Pessimistic ensemble, +WBM:Wonly_scr",12.6,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,12.6,
+"tab_urule:Pessimistic ensemble, +WBM:Wonly_p",0.392,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.392,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:Pessimistic ensemble, +WBM:allU_adapt",15.5,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,15.5,
+"tab_urule:Pessimistic ensemble, +WBM:allU_scr",12.5,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,12.5,
+"tab_urule:Pessimistic ensemble, +WBM:allU_p",0.357,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.357,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:Pessimistic ensemble, hull fuzzing:none_adapt",17.8,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,17.8,
+"tab_urule:Pessimistic ensemble, hull fuzzing:none_scr",12.3,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,12.3,
+"tab_urule:Pessimistic ensemble, hull fuzzing:none_p",0.018,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.018,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:Pessimistic ensemble, hull fuzzing:Wonly_adapt",17.7,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,17.7,
+"tab_urule:Pessimistic ensemble, hull fuzzing:Wonly_scr",12.1,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,12.1,
+"tab_urule:Pessimistic ensemble, hull fuzzing:Wonly_p",0.012,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.012,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+"tab_urule:Pessimistic ensemble, hull fuzzing:allU_adapt",16.3,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,16.3,
+"tab_urule:Pessimistic ensemble, hull fuzzing:allU_scr",12.0,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,12.0,
+"tab_urule:Pessimistic ensemble, hull fuzzing:allU_p",0.041,RECOMPUTED,gen/tab_urule.tex; gen/figstate.pkl.gz R,0.041,"paired seeds as Table 1; p raw two-sided Wilcoxon, NOT Holm"
+tab_decomp:MACE:seeds,20,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",20,
+tab_decomp:MACE:by_reward,100.0,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",100.0,
+tab_decomp:MACE:by_judges_reward_db,44.4,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",44.4,
+tab_decomp:MACE:judge_stable,2.7,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",2.7,
+tab_decomp:MACE:model,"57 {\scriptsize[44, 69]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","57 {\scriptsize[44, 69]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+tab_decomp:MACE:missing_phases,"26 {\scriptsize[13, 39]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","26 {\scriptsize[13, 39]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+tab_decomp:MACE:plusU,"17 {\scriptsize[7, 30]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","17 {\scriptsize[7, 30]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+tab_decomp:CHGNet:seeds,20,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",20,
+tab_decomp:CHGNet:by_reward,100.0,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",100.0,
+tab_decomp:CHGNet:by_judges_reward_db,96.7,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",96.7,
+tab_decomp:CHGNet:judge_stable,4.7,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",4.7,
+tab_decomp:CHGNet:model,"11 {\scriptsize[8, 15]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","11 {\scriptsize[8, 15]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+tab_decomp:CHGNet:missing_phases,"88 {\scriptsize[85, 92]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","88 {\scriptsize[85, 92]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+tab_decomp:CHGNet:plusU,"1 {\scriptsize[0, 1]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","1 {\scriptsize[0, 1]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+tab_decomp:Pessimistic ensemble:seeds,30,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",30,
+tab_decomp:Pessimistic ensemble:by_reward,100.0,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",100.0,
+tab_decomp:Pessimistic ensemble:by_judges_reward_db,98.4,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",98.4,
+tab_decomp:Pessimistic ensemble:judge_stable,5.9,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",5.9,
+tab_decomp:Pessimistic ensemble:model,"6 {\scriptsize[4, 9]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","6 {\scriptsize[4, 9]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+tab_decomp:Pessimistic ensemble:missing_phases,"92 {\scriptsize[89, 95]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","92 {\scriptsize[89, 95]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+tab_decomp:Pessimistic ensemble:plusU,"1 {\scriptsize[1, 3]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","1 {\scriptsize[1, 3]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+"tab_decomp:MACE, +WBM:seeds",21,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",21,
+"tab_decomp:MACE, +WBM:by_reward",100.0,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",100.0,
+"tab_decomp:MACE, +WBM:by_judges_reward_db",27.2,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",27.2,
+"tab_decomp:MACE, +WBM:judge_stable",7.7,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",7.7,
+"tab_decomp:MACE, +WBM:model","69 {\scriptsize[58, 80]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","69 {\scriptsize[58, 80]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+"tab_decomp:MACE, +WBM:missing_phases","6 {\scriptsize[2, 12]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","6 {\scriptsize[2, 12]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+"tab_decomp:MACE, +WBM:plusU","24 {\scriptsize[13, 36]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","24 {\scriptsize[13, 36]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+"tab_decomp:Pessimistic ensemble, +WBM:seeds",31,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",31,
+"tab_decomp:Pessimistic ensemble, +WBM:by_reward",100.0,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",100.0,
+"tab_decomp:Pessimistic ensemble, +WBM:by_judges_reward_db",47.5,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",47.5,
+"tab_decomp:Pessimistic ensemble, +WBM:judge_stable",15.5,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",15.5,
+"tab_decomp:Pessimistic ensemble, +WBM:model","62 {\scriptsize[54, 69]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","62 {\scriptsize[54, 69]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+"tab_decomp:Pessimistic ensemble, +WBM:missing_phases","35 {\scriptsize[28, 42]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","35 {\scriptsize[28, 42]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+"tab_decomp:Pessimistic ensemble, +WBM:plusU","3 {\scriptsize[1, 5]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","3 {\scriptsize[1, 5]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+"tab_decomp:Pessimistic ensemble, hull fuzzing:seeds",30,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",30,
+"tab_decomp:Pessimistic ensemble, hull fuzzing:by_reward",100.0,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",100.0,
+"tab_decomp:Pessimistic ensemble, hull fuzzing:by_judges_reward_db",78.4,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",78.4,
+"tab_decomp:Pessimistic ensemble, hull fuzzing:judge_stable",16.3,RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)",16.3,
+"tab_decomp:Pessimistic ensemble, hull fuzzing:model","32 {\scriptsize[24, 39]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","32 {\scriptsize[24, 39]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+"tab_decomp:Pessimistic ensemble, hull fuzzing:missing_phases","65 {\scriptsize[58, 73]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","65 {\scriptsize[58, 73]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+"tab_decomp:Pessimistic ensemble, hull fuzzing:plusU","3 {\scriptsize[1, 6]}",RECOMPUTED,"gen/tab_decomp.tex; gen/figstate.pkl.gz R (Shapley over model/reference/+U, per seed, gen 12)","3 {\scriptsize[1, 6]}","95% seed-bootstrap CI of mean phi / mean gap (4000 resamples, seed 0)"
+tab_holes:Gd--I--Sn:false_pos,14,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",14,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Gd--I--Sn:runs,13,RECOMPUTED,same,13,"distinct (run,seed) pairs, September only"
+tab_holes:Gd--I--Sn:median_delta,+0.19,RECOMPUTED,same,+0.19 (unrounded 0.1913),median of 'true' over the kept per-judge rows
+tab_holes:Gd--I--Sn:MP,0 (10),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Gd--I--Sn:WBM,3 (41),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Gd--I--Sn:Alexandria,1 (9),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Cu--P--Yb:false_pos,13,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",13,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Cu--P--Yb:runs,13,RECOMPUTED,same,13,"distinct (run,seed) pairs, September only"
+tab_holes:Cu--P--Yb:median_delta,+0.07,RECOMPUTED,same,+0.07 (unrounded 0.0687),median of 'true' over the kept per-judge rows
+tab_holes:Cu--P--Yb:MP,0 (19),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Cu--P--Yb:WBM,18 (68),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Cu--P--Yb:Alexandria,2 (14),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:P--Rh--Yb:false_pos,11,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",11,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:P--Rh--Yb:runs,11,RECOMPUTED,same,11,"distinct (run,seed) pairs, September only"
+tab_holes:P--Rh--Yb:median_delta,+0.08,RECOMPUTED,same,+0.08 (unrounded 0.0814),median of 'true' over the kept per-judge rows
+tab_holes:P--Rh--Yb:MP,3 (18),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:P--Rh--Yb:WBM,15 (62),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:P--Rh--Yb:Alexandria,5 (15),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Cs--F--Tm:false_pos,11,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",11,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Cs--F--Tm:runs,10,RECOMPUTED,same,10,"distinct (run,seed) pairs, September only"
+tab_holes:Cs--F--Tm:median_delta,+0.08,RECOMPUTED,same,+0.08 (unrounded 0.0767),median of 'true' over the kept per-judge rows
+tab_holes:Cs--F--Tm:MP,0 (4),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Cs--F--Tm:WBM,11 (23),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Cs--F--Tm:Alexandria,3 (11),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Eu--P--Yb:false_pos,11,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",11,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Eu--P--Yb:runs,10,RECOMPUTED,same,10,"distinct (run,seed) pairs, September only"
+tab_holes:Eu--P--Yb:median_delta,+0.12,RECOMPUTED,same,+0.12 (unrounded 0.1192),median of 'true' over the kept per-judge rows
+tab_holes:Eu--P--Yb:MP,0 (18),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Eu--P--Yb:WBM,0 (14),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Eu--P--Yb:Alexandria,1 (10),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Au--Gd--I:false_pos,10,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",10,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Au--Gd--I:runs,10,RECOMPUTED,same,10,"distinct (run,seed) pairs, September only"
+tab_holes:Au--Gd--I:median_delta,+0.12,RECOMPUTED,same,+0.12 (unrounded 0.1163),median of 'true' over the kept per-judge rows
+tab_holes:Au--Gd--I:MP,0 (6),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Au--Gd--I:WBM,0 (45),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Au--Gd--I:Alexandria,0 (9),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Cu--Gd--I:false_pos,10,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",10,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Cu--Gd--I:runs,9,RECOMPUTED,same,9,"distinct (run,seed) pairs, September only"
+tab_holes:Cu--Gd--I:median_delta,+0.14,RECOMPUTED,same,+0.14 (unrounded 0.1407),median of 'true' over the kept per-judge rows
+tab_holes:Cu--Gd--I:MP,0 (20),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Cu--Gd--I:WBM,1 (40),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Cu--Gd--I:Alexandria,1 (7),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:As--Gd--I:false_pos,9,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",9,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:As--Gd--I:runs,8,RECOMPUTED,same,8,"distinct (run,seed) pairs, September only"
+tab_holes:As--Gd--I:median_delta,+0.23,RECOMPUTED,same,+0.23 (unrounded 0.2291),median of 'true' over the kept per-judge rows
+tab_holes:As--Gd--I:MP,0 (3),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:As--Gd--I:WBM,2 (27),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:As--Gd--I:Alexandria,1 (5),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Gd--I--P:false_pos,9,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",9,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Gd--I--P:runs,8,RECOMPUTED,same,8,"distinct (run,seed) pairs, September only"
+tab_holes:Gd--I--P:median_delta,+0.16,RECOMPUTED,same,+0.16 (unrounded 0.1604),median of 'true' over the kept per-judge rows
+tab_holes:Gd--I--P:MP,0 (5),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Gd--I--P:WBM,2 (21),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Gd--I--P:Alexandria,2 (8),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Gd--I--Os:false_pos,9,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",9,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Gd--I--Os:runs,9,RECOMPUTED,same,9,"distinct (run,seed) pairs, September only"
+tab_holes:Gd--I--Os:median_delta,+0.13,RECOMPUTED,same,+0.13 (unrounded 0.1326),median of 'true' over the kept per-judge rows
+tab_holes:Gd--I--Os:MP,0 (2),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Gd--I--Os:WBM,0 (22),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Gd--I--Os:Alexandria,1 (5),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Ca--P--Yb:false_pos,9,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",9,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Ca--P--Yb:runs,9,RECOMPUTED,same,9,"distinct (run,seed) pairs, September only"
+tab_holes:Ca--P--Yb:median_delta,+0.14,RECOMPUTED,same,+0.14 (unrounded 0.1405),median of 'true' over the kept per-judge rows
+tab_holes:Ca--P--Yb:MP,0 (15),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Ca--P--Yb:WBM,1 (18),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Ca--P--Yb:Alexandria,0 (10),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Br--Er--Pd:false_pos,9,RECOMPUTED,"gen/tab_holes.tex; figstate R, September runs only (excl. mace_ensmax seeds 7,21-29 and mace_proxy seed 7)",9,"gen 12 adaptive elites, runs mace_ensmax/chgnet_proxy/mace_proxy, judge E_hull vs reward hull <=0 but vs complete reference >0, no +U flag; dedup (run,seed,formula)"
+tab_holes:Br--Er--Pd:runs,9,RECOMPUTED,same,9,"distinct (run,seed) pairs, September only"
+tab_holes:Br--Er--Pd:median_delta,+0.13,RECOMPUTED,same,+0.13 (unrounded 0.1289),median of 'true' over the kept per-judge rows
+tab_holes:Br--Er--Pd:MP,0 (6),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Br--Er--Pd:WBM,0 (54),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"
+tab_holes:Br--Er--Pd:Alexandria,0 (11),UNVERIFIABLE,"workshop/ood/paper/holes_table.py needs /n/fs/scratch/ak8686/ood/data/{ppd-mp.pkl.gz,wbm-summary.csv.gz,alex_hull.parquet}; not in repo",,"database compound counts per chemical system (exact, and including subsystems in parentheses); only the combined reference cf/combined_ref.json.bz2 is in the repo and it has no per-database tag"

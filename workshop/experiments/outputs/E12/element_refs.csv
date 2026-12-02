@@ -1,0 +1,37 @@
+model,element,mu_mlip,mu_dft_raw,source,converged,nsteps
+mace,V,-9.098898890703277,-9.08390607,"bcc bulk, cell relaxed",True,3
+mace,Cr,-9.450624453095507,-9.65304747,"bcc bulk, cell relaxed",True,3
+mace,Fe,-8.390616846417682,-8.47002121,"bcc bulk, cell relaxed",True,4
+mace,Mo,-10.694604903189525,-10.84565011,"bcc bulk, cell relaxed",True,2
+mace,W,-12.746553899257894,-12.95813023,"bcc bulk, cell relaxed",True,2
+mace,Co,-7.071668407690477,-7.108317795,"fcc bulk, cell relaxed",True,5
+mace,Ni,-5.731812358336826,-5.78013668,"fcc bulk, cell relaxed",True,3
+mace,Mn,-9.175529189219334,-9.162015292068965,"fcc bulk, cell relaxed",True,12
+mace,O,-4.8446399341075415,-4.94668871125,"O2 molecule, 15 A box",True,9
+chgnet,V,-9.07744312286377,-9.08390607,"bcc bulk, cell relaxed",True,8
+chgnet,Cr,-9.541057586669922,-9.65304747,"bcc bulk, cell relaxed",True,3
+chgnet,Fe,-8.356489181518555,-8.47002121,"bcc bulk, cell relaxed",True,3
+chgnet,Mo,-10.696218490600586,-10.84565011,"bcc bulk, cell relaxed",True,2
+chgnet,W,-12.762615203857422,-12.95813023,"bcc bulk, cell relaxed",True,2
+chgnet,Co,-7.027660846710205,-7.108317795,"fcc bulk, cell relaxed",True,7
+chgnet,Ni,-5.746592998504639,-5.78013668,"fcc bulk, cell relaxed",True,4
+chgnet,Mn,-9.117472648620605,-9.162015292068965,"fcc bulk, cell relaxed",True,13
+chgnet,O,-4.818624973297119,-4.94668871125,"O2 molecule, 15 A box",True,9
+orb,V,-9.094035148620605,-9.08390607,"bcc bulk, cell relaxed",True,3
+orb,Cr,-9.636442184448242,-9.65304747,"bcc bulk, cell relaxed",True,6
+orb,Fe,-8.435571670532227,-8.47002121,"bcc bulk, cell relaxed",True,2
+orb,Mo,-10.84369945526123,-10.84565011,"bcc bulk, cell relaxed",True,2
+orb,W,-12.951542854309082,-12.95813023,"bcc bulk, cell relaxed",True,4
+orb,Co,-7.079130172729492,-7.108317795,"fcc bulk, cell relaxed",True,4
+orb,Ni,-5.782884120941162,-5.78013668,"fcc bulk, cell relaxed",True,0
+orb,Mn,-9.07572078704834,-9.162015292068965,"fcc bulk, cell relaxed",True,5
+orb,O,-4.911672115325928,-4.94668871125,"O2 molecule, 15 A box",True,9
+mattersim,V,-9.087770462036133,-9.08390607,"bcc bulk, cell relaxed",True,3
+mattersim,Cr,-9.621957778930664,-9.65304747,"bcc bulk, cell relaxed",True,3
+mattersim,Fe,-8.47781753540039,-8.47002121,"bcc bulk, cell relaxed",True,2
+mattersim,Mo,-10.84920883178711,-10.84565011,"bcc bulk, cell relaxed",True,2
+mattersim,W,-12.954030990600586,-12.95813023,"bcc bulk, cell relaxed",True,2
+mattersim,Co,-7.061517238616943,-7.108317795,"fcc bulk, cell relaxed",True,5
+mattersim,Ni,-5.772765159606934,-5.78013668,"fcc bulk, cell relaxed",True,4
+mattersim,Mn,-9.0764741897583,-9.162015292068965,"fcc bulk, cell relaxed",True,14
+mattersim,O,-4.9012627601623535,-4.94668871125,"O2 molecule, 15 A box",True,9

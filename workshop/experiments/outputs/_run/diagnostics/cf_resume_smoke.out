@@ -1,0 +1,19 @@
+NVIDIA RTX A6000
+node104.ionic.cs.princeton.edu
+A rc=0
+B link1 rc=85
+FROZEN after epoch 44001 (slowest epoch 266 s, -344 s to deadline)
+B link2 rc=0
+RESUME from /n/fs/scratch/ak8686/matsci-rerun/_smoke/B/state.pkl: epoch 44001 done
+C rc=0
+/n/fs/scratch/ak8686/uvpython/cpython-3.11.13-linux-x86_64-gnu/lib/python3.11/functools.py:1001: UserWarning: No Pauling electronegativity for Ar. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+data.txt epochs A/B/C: ['44001', '44002', '44003'] ['44001', '44002', '44003'] ['44001', '44002', '44003']
+B(resumed) vs A epoch 44001: 100/100 formulas identical
+B(resumed) vs A epoch 44002: 100/100 formulas identical
+B(resumed) vs A epoch 44003: 100/100 formulas identical
+B(resumed) vs A data.txt rows identical: [False, False, False]
+C(rerun) vs A epoch 44001: 100/100 formulas identical
+C(rerun) vs A epoch 44002: 100/100 formulas identical
+C(rerun) vs A epoch 44003: 100/100 formulas identical
+C(rerun) vs A data.txt rows identical: [False, False, False]

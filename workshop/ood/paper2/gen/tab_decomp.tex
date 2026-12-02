@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrr}\toprule
+&& \multicolumn{3}{c}{\% of final elites stable} & \multicolumn{3}{c}{Shapley share of gap (\%) [95\% CI]} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Reward & seeds & by reward & \shortstack{by judges,\\reward\\database} & judge-stable & model & \shortstack{missing\\phases} & +$U$ \\\midrule
+MACE & 20 & 100.0 & 44.4 & 2.7 & 57 {\scriptsize[44, 69]} & 26 {\scriptsize[13, 39]} & 17 {\scriptsize[7, 30]} \\
+CHGNet & 20 & 100.0 & 96.7 & 4.7 & 11 {\scriptsize[8, 15]} & 88 {\scriptsize[85, 92]} & 1 {\scriptsize[0, 1]} \\
+Pessimistic ensemble & 30 & 100.0 & 98.4 & 5.9 & 6 {\scriptsize[4, 9]} & 92 {\scriptsize[89, 95]} & 1 {\scriptsize[1, 3]} \\
+\midrule
+MACE, +WBM & 21 & 100.0 & 27.2 & 7.7 & 69 {\scriptsize[58, 80]} & 6 {\scriptsize[2, 12]} & 24 {\scriptsize[13, 36]} \\
+\midrule
+Pessimistic ensemble, +WBM & 31 & 100.0 & 47.5 & 15.5 & 62 {\scriptsize[54, 69]} & 35 {\scriptsize[28, 42]} & 3 {\scriptsize[1, 5]} \\
+Pessimistic ensemble, hull fuzzing & 30 & 100.0 & 78.4 & 16.3 & 32 {\scriptsize[24, 39]} & 65 {\scriptsize[58, 73]} & 3 {\scriptsize[1, 6]} \\
+\bottomrule
+\end{tabular}

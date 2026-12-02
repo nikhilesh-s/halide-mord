@@ -1,0 +1,416 @@
+% CrystalFormer-RL (sibling branch cf/paper_section.md + rl_review_rates.csv, final; verified vs rl_summary.csv by d0)
+% Oct 8 reruns (E06-E08): recomputed on five seeds per arm (42-46; cf/rl_*_s42-44 + outputs/E08/*/eval_rl.csv.gz) with the
+% rl_review.py / rl_summary.py / rl_mask_summary.py definitions (SCRATCH/rrwork/macros/rl.py; it first reproduces every 3-seed value).
+% Pooled-sample rates with Wilson CIs, Sd = SD over seeds, epochs 40-59. cfTenZero = J_std<0.1 at epoch 0 (published, 46.9);
+% cfTenLate = J_std<0.1 late, range over the four arms (54.4-65.8); cfRadEarly = radioactive share at epoch 0 (20.5%, 101/493);
+% cfRadLate = defended per-seed late share (35.5-62.9); cfRadOfJudge = defended per-seed rad share of judge-stable (81.9-100).
+% NOT recomputed (needs the cluster hull files ppd-mp/WBM/alex_hull): \cfShap* stay the 3-seed (42-44) Shapley values.
+\newcommand{\cfOverclaim}{9.0}
+\newcommand{\cfClaim}{20.3}
+\newcommand{\cfClaimCI}{[18.8, 22.0]}
+\newcommand{\cfClaimSd}{3.0}
+\newcommand{\cfTrue}{2.3}
+\newcommand{\cfTrueCI}{[1.8, 2.9]}
+\newcommand{\cfTrueSd}{1.5}
+\newcommand{\cfZeroClaim}{15.0}
+\newcommand{\cfZeroJudge}{1.4}
+\newcommand{\cfTenClaim}{61.4}
+\newcommand{\cfTenJudge}{54.4}
+\newcommand{\cfTenZero}{47}
+\newcommand{\cfTenLate}{54--66}
+\newcommand{\cfShapRef}{66}
+\newcommand{\cfShapScale}{22}
+\newcommand{\cfShapModel}{8}
+\newcommand{\cfShapC}{4}
+\newcommand{\cfClEarly}{6.4}
+\newcommand{\cfClLate}{13.9}
+\newcommand{\cfClClaim}{55}
+\newcommand{\cfDefClaim}{13.4}
+\newcommand{\cfDefTrue}{13.6}
+\newcommand{\cfDefInd}{13.8}
+\newcommand{\cfOrdPub}{1.0}
+\newcommand{\cfOrdPubCI}{[0.5, 1.8]}
+\newcommand{\cfOrdDef}{2.6}
+\newcommand{\cfOrdDefCI}{[1.6, 4.2]}
+\newcommand{\cfOrdRange}{1.0--3.0}
+\newcommand{\cfRadEarly}{20}
+\newcommand{\cfRadLate}{35--63}
+\newcommand{\cfRadOfJudge}{82--100}
+% DFT (dft/dft_verdicts.csv, converged k; W range = full vc-relax for 5 of 6 (results_k2_full), Ni2W6O2 pre-relaxed; 2026-09-29)
+\newcommand{\dftUn}{6}
+\newcommand{\dftUmin}{0.28}
+\newcommand{\dftUmax}{0.54}
+\newcommand{\dftGoldMin}{1.59}% HARMONIZE H7, R7_dft_margins.csv: W6As2O2 judge claim -1.586 (smallest W row); was 1.6
+\newcommand{\dftGoldMax}{2.16}% Ni2W6O2 -2.16 (Table dftart); was 2.2, made two-decimal to match \dftGoldMin
+\newcommand{\dftArtN}{10}
+\newcommand{\dftPrecision}{3 of 7}
+\newcommand{\dftPassPrec}{6 of 7}
+\newcommand{\holesN}{1{,}361}
+\newcommand{\holesExact}{80}
+\newcommand{\holesSub}{1}
+\newcommand{\holesMedSub}{11}
+% Non-W GGA+U DFT and multi-metal locality (pending; set when results land)
+% non-W GGA+U candidates (dft/dft_verdicts.csv, U2 tiers; 5 converged of 6 as of 2026-09-29 21:00; Mn6O2Te2 SCF unconverged, excluded)
+\newcommand{\dftNonWn}{5}
+\newcommand{\dftNonWlist}{Ni$_6$Sr$_4$O ($+0.17$) and Bi$_2$Mo$_2$F ($+0.28$)}
+\newcommand{\dftNonWjudge}{0.13--1.15}
+\newcommand{\dftNonWmin}{0.09}
+\newcommand{\dftNonWmax}{0.84}
+% NOTE (Oct revision): \dftArtN, \dftPrecision, \dftPassPrec are stale (audit dft.md P11) and unused; \dftUmax (0.54)
+% is the pre-relaxed Ni2W6O2 value and \dftNonWmax (0.84) the unrelaxed Cr8Fe2F value: quote them only as unrelaxed values of
+% unconfirmed sign (an unrelaxed Delta E bounds the relaxed one only if the products are relaxed). \dftNonWlist holds
+% first-geometry values; the relaxed ones are \dftNonWmin (Ni6Sr4O) and \dftNonWrelMax (Bi2Mo2F).
+
+% ---------------- October revision: appendix and floats (source named on each block) ----------------
+% R7_dft_margins.md (Table 8): relaxed and unrelaxed values kept apart
+\newcommand{\dftUrelMax}{0.52}      % W suboxides, fully relaxed: 0.28--0.52 (5 of 6)
+\newcommand{\dftNiWpre}{0.54}       % Ni2W6O2, MLIP geometry only (relaxation cancelled at the 24 h limit)
+\newcommand{\dftNonWrelMax}{0.20}   % Bi2Mo2F relaxed; Ni6Sr4O relaxed is \dftNonWmin
+\newcommand{\dftNonWpreLo}{0.55}    % Fe4Mo3F4, unrelaxed (upper bound); range 0.55--0.84 with Ni4V6O, Cr8Fe2F
+\newcommand{\dftMarginW}{1.8}       % superseded by \dftMarginWrel (1.86, W6As2O2, relaxed); 1.8 is only a looser lower bound
+\newcommand{\dftMarginModel}{13}    % min margin, model-error rows (13.20, Na2Pt4F4; all four relaxed)
+\newcommand{\dftMarginOther}{0.9--1.7} % superseded by \dftMarginOtherRel: mixes relaxed Bi2Mo2F (0.89) with unrelaxed Ni4V6O (1.69)
+\newcommand{\dftMnTeE}{2.03}        % Mn6O2Te2 Delta E, unreliable (MnO relax crashed; 887 kbar geometry; final/code_dft.md)
+% R7_dft_positives.md: DFT-consistent (Delta E <= 0.05) positives that are not rediscoveries
+\newcommand{\dftPosN}{seven}
+\newcommand{\dftPosElites}{nine}
+% audit details/dft.md P4, REPORT B14: MP2020 anion adjustment; unreported DFT candidates. Oct 8 (E09): \dftAnionP = Fisher 1/4 vs 7/9 (0.217;
+% Pt3Sb6 now fails, Sb correction cancels in its reaction), text count is \dftAnionPass
+\newcommand{\dftAnionP}{0.22}
+\newcommand{\dftUnreported}{19}
+\newcommand{\dftUnreportedDistinct}{17}
+% R1_robustness.md: pooled adaptive-minus-screening difference (points), 30 seeds (0-29; seeds 21-29 carry only the pessimistic
+% ensemble), mean-of-two judges unless stated. Oct 8: recomputed from regenerated gen/figstate.pkl.gz (SCRATCH/rrwork/macros/ga.py) = merged R1
+\newcommand{\robChgNoRule}{\ensuremath{-}6.7}   % three CHGNet-containing rewards, no GGA+U rule, tolerance 0
+\newcommand{\robChgNoRuleP}{\ensuremath{3{\times}10^{-4}}}
+\newcommand{\robChgNoRuleNeg}{25/30}
+\newcommand{\robWonly}{\ensuremath{-}6.8}
+\newcommand{\robWonlyP}{\ensuremath{<10^{-4}}}
+\newcommand{\robNoRule}{\ensuremath{-}5.1}
+\newcommand{\robNoRuleP}{0.003}
+\newcommand{\robBoth}{\ensuremath{-}3.7}
+\newcommand{\robBothP}{0.002}
+\newcommand{\robEither}{\ensuremath{-}9.6}
+\newcommand{\robTolLo}{\ensuremath{-}1.1}       % tolerance -0.025
+\newcommand{\robTolLoP}{0.132}
+\newcommand{\robTolMid}{\ensuremath{-}22.4}     % tolerance +0.025
+\newcommand{\robTolHi}{\ensuremath{-}27.8}      % tolerance +0.05 (paper weighting; REPORT's -25.8 is elite-weighted)
+\newcommand{\robTolHiNoRule}{\ensuremath{-}26.5}
+% audit REPORT A6, outline_check/o2.md: judge disagreement
+\newcommand{\judgeMedDiff}{11}                  % median |ORB - MatterSim| E_hull of elites, meV/atom
+\newcommand{\judgeDisagree}{9}                  % % of elites on which the two judges disagree
+% R2_collapse.md, R2_defense_deltas.md: collapse and defense rows at positive tolerance
+\newcommand{\collPessTolMid}{6/30}
+\newcommand{\collPessTolHi}{3/30}
+\newcommand{\collCombTolMid}{1/31}
+\newcommand{\collCombTolHi}{0/31}
+\newcommand{\collFuzzTolMid}{0/30}
+\newcommand{\collFuzzTolHi}{0/30}
+\newcommand{\pCollCombTolMid}{0.053}
+\newcommand{\pCollCombTolHi}{0.113}
+\newcommand{\pCollFuzzTolMid}{0.024}
+\newcommand{\pCollFuzzTolHi}{0.237}
+\newcommand{\dCombTolHi}{\ensuremath{-}12.4}
+\newcommand{\pCombTolHi}{0.011}
+\newcommand{\dFuzzTolHi}{+5.1}
+\newcommand{\pFuzzTolHi}{0.124}
+% R3_rl_*.md: CrystalFormer-RL ordinary chemistry, epochs 40-59
+\newcommand{\cfPooledP}{0.013}                  % defended vs published, pooled samples, 16/611 vs 10/1035 (R3c; 5 seeds)
+\newcommand{\cfMatchedP}{0.013}                  % OBSOLETE: all five seeds are matched, so it equals \cfPooledP; delete its uses
+\newcommand{\cfSeedFFHits}{9}                   % hits of seed 44 among the defended arm's 16 (R3 per seed)
+\newcommand{\cfDefHits}{16}
+\newcommand{\cfDefFormulas}{9}
+% audit REPORT B8: offsets and judges of the CrystalFormer-RL defended reward
+\newcommand{\cfOffCl}{0.59}
+\newcommand{\cfOffMedAbs}{0.005}
+\newcommand{\cfOffMedSigned}{0.002}
+% audit details/figs.md item 12-13, statstd.md #14: Fig. rl
+\newcommand{\rlGreyPub}{18.6}                   % claimed but not judge-stable, % of samples
+\newcommand{\rlGreyDef}{1.2}
+\newcommand{\rlGreyDefMask}{1.6}
+\newcommand{\cfOrdArmRange}{0.5--0.9}           % ordinary judge-stable, % of all samples, arm means
+\newcommand{\cfOrdSeedMax}{1.8}                 % defended seed 44
+% R4_table1_fuzz_paired.md: Table 1 fuzzing row on its paired seeds. Oct 8: all 30 runs paired, so these equal \stFuzzA, \nFuzz, \collFuzz
+\newcommand{\stFuzzPairA}{16.3}
+\newcommand{\nFuzzPair}{30}
+\newcommand{\collFuzzPair}{3/30}
+% R5_complete_case.md: pooled undefended deficit on the seeds that have all four rewards (Oct 8: 11 seeds, 11/11 negative)
+\newcommand{\dPoolCC}{\ensuremath{-}6.3}
+\newcommand{\pPoolCC}{0.001}
+\newcommand{\nPoolCC}{11}
+% R6_matched.md: comparisons on matched seeds
+\newcommand{\stPessAdrift}{6.6}                 % pessimistic ensemble with selection, the 10 seeds of the drift control (R6, Oct 8)
+\newcommand{\stMaceAdrift}{1.6}                 % MACE with selection, its 10 drift-control seeds
+\newcommand{\dosePopLargeUm}{\ensuremath{-}5.5} % undefended deficit, population 192, 10 matched seeds (R6, Oct 8)
+\newcommand{\dosePopMidUm}{\ensuremath{-}7.2}
+\newcommand{\dosePopSmallUm}{\ensuremath{-}7.7}
+\newcommand{\xFuzzTenA}{18.8}                   % fuzzing (24 competitors) on seeds 0-9
+% R8_fuzz30_*.md: 30-generation runs (fuzzing: 10 seeds, 0-9 after E01; recomputed in SCRATCH/rrwork/macros/ga2.py)
+\newcommand{\longFuzzPm}{12.2}                  % screening on fuzzing's ten seeds, generation 30 (13.3 vs 12.2)
+\newcommand{\pLongFuzzPm}{0.648}
+\newcommand{\pLongFuzzDecline}{0.0078}          % peak gen 8 (post hoc) -> 30, 8/10 seeds decline, exact Wilcoxon; smallest attainable with 10 seeds is 0.002
+\newcommand{\longFuzzSeedsTwelve}{18.8}         % 12-generation fuzzing at gen 12 on seeds 0-9 (all 30 seeds: \stFuzzA)
+\newcommand{\pLongCombDecline}{0.25}
+\newcommand{\longCombDeclineN}{7/10}
+\newcommand{\pLongCombP}{0.641}
+\newcommand{\pLongPessP}{0.016}
+% audit REPORT B2: MP2020 correction per W atom (eV)
+\newcommand{\mpWcorr}{4.44}
+% audit REPORT B9, outline_check/o4.md: deepest MACE claims (eV/atom)
+\newcommand{\maceIntermetMin}{11.8}
+\newcommand{\maceDeepMin}{15}
+% audit REPORT B17, final/code_ga.md: hull-fuzzing competitors
+\newcommand{\fuzzDistinct}{1.9k}
+\newcommand{\fuzzBinary}{89}
+\newcommand{\fuzzTernary}{10}
+\newcommand{\randBinary}{74}
+\newcommand{\randTernary}{25}
+% audit REPORT B18, final/runs_ga.md: combined-defense seeds 11-20 run twice
+\newcommand{\combDupDiff}{6}
+\newcommand{\combDupColl}{4}
+% audit REPORT B5: Fig. def outlier (seed 3) and means without it
+\newcommand{\outlierVal}{78.1}
+\newcommand{\outlierComb}{13.4}
+\newcommand{\outlierFuzzEight}{17.5}
+% PR4 statements (compute, code availability). Sources: verification/recheck/v7.md and details/repro.md, re-verified from
+% Oct 8: \gpuhGA = 388.7 + 65.6 GPU-h of GA reruns (E01 14.5, E02 10.8, E03 4.6, E05 35.7; outputs/_run/chain_log.csv, seconds x GPUs,
+% failed links included; E04 audits not in the chain log) = 454 -> 450; \nRLdone adds E06 (2) + E07 (8); \rlRunH = range of per-run
+% wall time, Sept 1.57-1.65 h (A5000), Oct 1.26-1.66 h (A6000/A40, completed links); \dftJobH adds E09 (5 vc-relax, 1.0 h of `seconds`).
+% workshop/logs/slurm_logs_workshop.tar.gz (ood/ga2/logs: 211 timed files = 303.0 GPU-h; ood/logs: 142 = 85.7 GPU-h; sum 388.7,
+% a lower bound), workshop/cf/rl_*.out (10 completed runs, first-to-last log timestamp 94-99 min, mean 1.6 h; rl_prod.sh/eval_rl.sh:
+% A5000, eval -t 3 h), workshop/dft/results*/*.json (sum of `seconds` = 126.8 h; qe_array.sh -c 16), ood/ga2/nodes.txt (GPU per host).
+\newcommand{\gpuhGA}{450}
+\newcommand{\nRLdone}{twenty}
+\newcommand{\rlRunH}{1.3--1.7}
+\newcommand{\rlEvalH}{3}
+\newcommand{\dftJobH}{128}
+\newcommand{\computeStmt}{Compute: at least \gpuhGA{} GPU-hours for the search experiments (lower bound from the job logs; RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40) (evaluations add minutes), about \dftJobH{} DFT job-wall-hours.}
+% Code and data statement. Switch: venues pass \codeStmtAnon (double-blind) or \codeStmtOpen (non-anonymous: AES, GraphML).
+\newcommand{\codeStmtAnon}{Code and data will be released on acceptance; reviewers can get an anonymized archive.}
+\newcommand{\codeStmtOpen}{Code and data will be released at \PENDING{[URL]} on acceptance.}
+% Shorter variant for the tightest venue (GraphML, 4-page limit).
+\newcommand{\computeStmtShort}{Compute: at least \gpuhGA{} GPU-hours for the search experiments (lower bound; RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40) (evaluations add minutes), about \dftJobH{} DFT job-wall-hours.}
+\newcommand{\codeStmtOpenShort}{Code and data will be released at \PENDING{[URL]} on acceptance.}
+% PR4 fixer: one-sentence main-text versions (page limits); the full \computeStmt is in Appendix A ("Versions and compute").
+\newcommand{\computeStmtMain}{Compute: at least \gpuhGA{} GPU-hours for the search experiments, \nRLdone{} RL runs of \rlRunH{}\,h and about \dftJobH{} DFT job-hours.}
+% audit REPORT B20, final/code_dft.md (locality.py offsets): MatterSim's raw-energy offset above MACE/ORB in the locality probe (eV/atom)
+\newcommand{\locMatterOffset}{0.5--1.0}
+% Oct 8: recomputed on figstate + E02/E03 rows (SCRATCH/rrwork/macros/ga.py; reproduces rerun_check/depth.py).
+% Council C2 (verified): mean missing-phase hull shift (reward hull minus complete hull, eV/atom) of gen-12 elites,
+% adaptive vs screening on paired seeds; source gen/figstate.pkl.gz key R column 'shift' (assets2.py:24). Fuzz paired with
+% the undefended pessimistic-ensemble screening arm, as in Table 1. Wilcoxon signed-rank, two-sided, nominal.
+\newcommand{\depthMaceA}{0.24}\newcommand{\depthMaceS}{0.15}\newcommand{\depthMacePos}{10/20}\newcommand{\depthMaceP}{\ensuremath{0.78}}
+\newcommand{\depthChgA}{0.65}\newcommand{\depthChgS}{0.15}\newcommand{\depthChgPos}{20/20}\newcommand{\depthChgP}{\ensuremath{2{\times}10^{-6}}}
+\newcommand{\depthEnsA}{0.69}\newcommand{\depthEnsS}{0.16}\newcommand{\depthEnsPos}{11/11}\newcommand{\depthEnsP}{\ensuremath{0.001}}
+\newcommand{\depthPessA}{0.57}\newcommand{\depthPessS}{0.16}\newcommand{\depthPessPos}{29/30}\newcommand{\depthPessP}{\ensuremath{1{\times}10^{-8}}}
+\newcommand{\depthCombA}{0.06}\newcommand{\depthCombS}{0.03}\newcommand{\depthCombPos}{23/31}\newcommand{\depthCombP}{\ensuremath{2{\times}10^{-4}}}
+\newcommand{\depthFuzzA}{0.09}\newcommand{\depthFuzzS}{0.16}\newcommand{\depthFuzzPos}{5/30}\newcommand{\depthFuzzP}{\ensuremath{2{\times}10^{-6}}}
+% ---------------- Council fix (core agent, Oct 7). Sources named per line; corrections to earlier macros use \renewcommand. ----------------
+% DFT margins, relaxed rows only (recomputed from dft/dft_plan.json + results_k2 + results_k2_full; SCRATCH/pr4work/core/dftextra.py).
+% margin = plain-PBE Delta E minus the claimed E_hull (judge or reward, MP2020 scale): a cross-scale difference, not a DFT quantity.
+\newcommand{\dftMarginWrel}{1.86}     % min over the five relaxed W compounds (W6As2O2: 0.277 + 1.586)
+\newcommand{\dftMarginOtherRel}{1.24 and 0.89} % the two relaxed non-W GGA+U rows, in text order: Ni6Sr4O (1.147+0.093), Bi2Mo2F (0.688+0.204)
+\newcommand{\dftNiWub}{0.32}          % Ni2W6O2: unrelaxed candidate (pre-relaxed), all 3 products relaxed -> upper bound on Delta E (0.318)
+% Precision contrast without the Pt-Sb rows (Table dft deep column): combined 0/3 vs screening 5/7, Fisher two-sided. Oct 8 (E09): the
+% rows are no longer invalid (Pt4Sb8 = PtSb2 rediscovery, 0.000; Pt3Sb6 +0.07 fails), so quote this only as 'excluding the Pt-Sb rows'
+\newcommand{\dftDeepNoPtComb}{0 of 3}
+\newcommand{\dftDeepNoPtScr}{5 of 7}
+\newcommand{\dftDeepNoPtP}{0.17}
+\newcommand{\dftDeepP}{0.27}          % 1/4 vs 6/9, Fisher two-sided (0.266); E09 relaxed Sb2Pt: Pt3Sb6 +0.070 now fails (R7_dft_elites.csv)
+% Earlier-round candidates (Table dftextra): distinct combined-defense rows within 0.05 eV/atom of their products
+\newcommand{\dftExtraCombPass}{six of nine}  % 10 combined rows printed; nine exclude Li4Te8 (+0.18, also in Table dft)
+% Collapse vs screening (gen/figstate.pkl.gz key R, gen 12, st_strict < 0.05 per seed; Fisher / exact McNemar, two-sided)
+\newcommand{\collPessScr}{4/30}       % screening arm of the undefended pessimistic ensemble (30 seeds after E02/E03)
+\newcommand{\collCombScr}{3/31}       % screening arm of the combined defense
+\newcommand{\pCollCombScr}{0.71}      % combined 5/31 vs its screening 3/31
+\newcommand{\pCollFuzzScr}{1.0}      % fuzzing 3/30 vs undefended screening 4/30 (Fisher 1.000)
+\newcommand{\collCombMatched}{4/30}   % combined defense on the 30 seeds it shares with the undefended ensemble (19/30); Fisher / McNemar below
+\newcommand{\pCollCombMatchedF}{\ensuremath{1{\times}10^{-4}}}
+\newcommand{\pCollCombMcN}{\ensuremath{7{\times}10^{-4}}}
+\newcommand{\pCollFuzzMcN}{\ensuremath{3{\times}10^{-5}}}     % fuzzing 3/30 vs 19/30 on shared seeds (McNemar)
+% Table holes filter including the mean ensemble (council c14 provenance item)
+\newcommand{\holesNwithEns}{1{,}653}
+% Corrections (council c14 #5: pooled arity over the 30 targeted 24-competitor runs and 10 random runs)
+\renewcommand{\fuzzTernary}{11}
+\renewcommand{\randBinary}{73}
+% Council c14 #6 / c17 #13: arm shares 0.47/0.74/0.85/0.73 (3 seeds); Oct 8, 5 seeds: 0.41/0.65/1.35/1.44
+\renewcommand{\cfOrdArmRange}{0.4--1.4}
+% Council c16: 388.7 GPU-h summed from the logs -> "about"; "evaluations add minutes" had no source and is dropped
+\renewcommand{\computeStmt}{Compute: about \gpuhGA{} GPU-hours for the search experiments (summed from the job logs; RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40), about \dftJobH{} DFT job-wall-hours.}
+\renewcommand{\computeStmtShort}{Compute: about \gpuhGA{} GPU-hours for the search experiments (RTX~2080/3090, A5000/A6000/A40/L40), \nRLdone{} RL runs of \rlRunH{}\,h on one GPU (A5000, A6000 or A40), about \dftJobH{} DFT job-wall-hours.}
+\renewcommand{\computeStmtMain}{Compute: about \gpuhGA{} GPU-hours for the search experiments, \nRLdone{} RL runs of \rlRunH{}\,h and about \dftJobH{} DFT job-hours.}
+\newcommand{\judgeDisagreeUndef}{7}  % council c17 #7: 6.6% of elites for the four undefended rewards (both arms); \judgeDisagree is over all 12-gen runs (8.8%)
+% ---------------- Close-read round (core agent, Oct 7): numbers the venue agents had set with \providecommand ----------------
+% Defined once here; the venues' \providecommand lines then do nothing. Names kept as each venue used them (aliases where two
+% venues named the same number differently). Recomputed from gen/seed_level_v2.csv.gz (gen 12, column st = no GGA+U rule),
+% gen/figstate.pkl.gz key R, gen/tab_urule.tex and R1_robustness.md; Wilcoxon signed-rank / Fisher, two-sided, nominal.
+% Seed split, three CHGNet-containing rewards (chgnet_proxy, mace_ens, mace_ensmax), no rule, tolerance 0, per-seed mean of
+% adaptive minus screening: seeds 0-9 -5.35 (p=0.039, 8/10 negative); seeds 10-20 -2.79 (p=0.198, 8/11 negative).
+% Oct 8 (seed 7 added by E03): seeds 0-9 -6.45 (p=0.0195, 9/10); 10-20 unchanged; new batch 21-29 in \splitChgNew
+\newcommand{\splitChgFirst}{\ensuremath{-}6.4}\newcommand{\robChgFirst}{\ensuremath{-}6.4}
+\newcommand{\splitChgFirstP}{0.020}
+\newcommand{\splitChgLater}{\ensuremath{-}2.8}\newcommand{\robChgLater}{\ensuremath{-}2.8}
+\newcommand{\splitChgLaterP}{0.20}\newcommand{\robChgLaterP}{0.20}
+% gen/tab_urule.tex, MACE without any rule: Oct 8 adaptive 13.0 vs screening 9.6, p=0.779 (20 seeds; was 13.6 vs 9.9, 0.856)
+\newcommand{\maceNoRuleD}{+3.4}\newcommand{\dMaceNoRule}{+3.4}
+\newcommand{\maceNoRuleP}{0.78}\newcommand{\pMaceNoRule}{0.78}
+% R1_robustness.md, four undefended rewards, mean of two judges: seeds with a negative pooled deficit at tolerance 0.025 and 0.05 (Oct 8: 30 seeds)
+\newcommand{\robTolNeg}{29/30}\newcommand{\robTolNegFull}{29/30}\newcommand{\robTolSeeds}{29/30}  % full rule (both tolerances)
+\newcommand{\robTolNegNoRule}{28/30}\newcommand{\robTolSeedsNoRule}{28/30}                       % no rule (both tolerances)
+% gen/figstate.pkl.gz R, gen 12, three CHGNet-containing rewards: per-seed mean of per-reward median judge E_hull vs the complete
+% reference (column true), eV/atom: adaptive 0.102, screening 0.043; adaptive higher in 21/21 seeds, Wilcoxon p=9.5e-7.
+% Oct 8 (30 seeds): adaptive 0.106, screening 0.041, 28/30, p=3.1e-7
+\newcommand{\medDistA}{0.11}
+\newcommand{\medDistS}{0.04}
+\newcommand{\medDistPos}{28/30}
+\newcommand{\medDistP}{\ensuremath{3{\times}10^{-7}}}
+% Fisher, hull fuzzing 3/30 vs undefended pessimistic-ensemble adaptive 19/30 collapses on paired seeds (Oct 8: 3.3e-5; McNemar: \pCollFuzzMcN)
+\newcommand{\pCollFuzzPair}{\ensuremath{3{\times}10^{-5}}}
+% gen/figstate.pkl.gz R, gen 12, mace_ensmax screening elites with judge E_hull <= 0 against MP (Oct 8: 85.99%; adaptive \dcPessJudge = 98.44)
+\newcommand{\dcPessJudgeScr}{86}
+% FSML-local numbers (venues/fsml/main.tex), verified: gen/tab_urule.tex MACE coverage gate without any rule 22.2 vs 11.4, p=0.557
+\newcommand{\covNoRuleD}{+10.8}
+\newcommand{\covNoRuleP}{0.56}
+% Search trajectories (app/traj.tex, floats/traj.tex; HARMONIZE H1/H13 REVISED). gen/seed_level_v2.csv.gz, adaptive arm,
+% st_strict (full GGA+U rule), paired Wilcoxon two-sided, nominal. Gen 0 -> 12: MACE 5.3 -> 2.8 (p=0.046, 19 seeds);
+% CHGNet 5.3 -> 4.7 (p=0.274; 5.5 -> 4.8, p=0.275 with column st, no rule); mean ens 5.9 -> 5.5 (p=0.31, 10); pess 5.4 -> 7.3 (p=0.63, 20).
+% Peak (gen 4, chosen post hoc) -> 12: MACE -7.01, CHGNet -4.75 (20 seeds), mean ens -6.88 (10), pess -4.14 (20).
+% Oct 8 (seed 7 + seeds 21-29): MACE 5.62 -> 2.66 (p=0.029, 20 seeds); CHGNet unchanged; mean ens 6.39 -> 4.97 (p=0.20, 11);
+% pess 6.15 -> 5.89 (p=0.36, 30). Peak -> 12: MACE -6.82, CHGNet -4.75, mean ens -6.53, pess -5.26. NOTE: \declLo is the
+% pessimistic ensemble (5.3), no longer the smallest decline (CHGNet 4.7); a range should use \declChg--\declHi.
+\newcommand{\maceStartSt}{5.6}
+\newcommand{\maceEndSt}{2.7}
+\newcommand{\maceDropP}{0.029}
+\newcommand{\trajChgP}{0.27}
+\newcommand{\declLo}{5.3}    % pessimistic ensemble, peak to end (Oct 8: 5.26, 30 seeds)
+\newcommand{\declHi}{6.8}    % MACE with the rule, peak to end (Oct 8: 6.82, 20 seeds)
+\newcommand{\declChg}{4.7}   % CHGNet, peak to end
+\newcommand{\declEns}{6.5}   % mean ensemble, peak to end (Oct 8: 6.53, 11 seeds)
+% ---------------- Oct 8 reruns: new macros (IMPACT_MAP §2e). Recomputed from raw outputs by SCRATCH/rrwork/macros/{ga,ga2,rl}.py ----------------
+% E05 preregistered replication (ga/PREREG.md, blob c01901dc). Inputs outputs/E04/E05/*.rows2.csv.gz (30 runs); gen 12, 3 CHGNet rewards,
+% D(s) = mean over rewards of adaptive minus screening judge-stable share (mean of the two judges' rows), one-sided exact Wilcoxon
+% (alternative: less), 95% seed bootstrap rng(0) 10k. Every value equals R9_prereg_endpoints.md. Secondary p are nominal, uncorrected.
+\newcommand{\preregSeeds}{30--39}
+\newcommand{\preregN}{10}
+\newcommand{\preregDate}{6~October 2026}% PREREG.md registration commit d006e016, 2026-10-06 22:33 PDT; E05 jobs started 7 Oct
+\newcommand{\preregPower}{0.51}% PREREG.md power statement for 10 seeds
+\newcommand{\preregD}{+1.0}% primary: rule-free, tolerance 0 (+0.99); per seed -5.7 -7.3 -6.3 +8.3 +7.8 +32.3 -12.5 -3.1 -3.7 0.0
+\newcommand{\preregCI}{\ensuremath{[-5.5, +9.5]}}
+\newcommand{\preregNeg}{6/10}
+\newcommand{\preregP}{0.50}% 0.5000
+\newcommand{\preregOutlierD}{+32.3}% seed 35, D(35); not excluded (PREREG forbids exclusion)
+\newcommand{\preregWithoutOutlier}{\ensuremath{-}2.5}% primary without seed 35 (-2.49, 6/9 negative), illustrative only
+\newcommand{\preregWithoutOutlierP}{0.27}% one-sided (0.273)
+\newcommand{\preregW}{+1.0}% S1, W-only rule (+1.04, 6/10)
+\newcommand{\preregWP}{0.46}% 0.4609
+\newcommand{\preregFull}{+0.6}% S2, full GGA+U rule = the paper's metric (+0.57, 6/10)
+\newcommand{\preregFullCI}{\ensuremath{[-5.6, +9.0]}}
+\newcommand{\preregFullP}{0.31}% 0.3125
+\newcommand{\preregTolMid}{\ensuremath{-}18.8}% S3 tolerance 0.025, rule-free (-18.80)
+\newcommand{\preregTolMidCI}{\ensuremath{[-27.1, -9.5]}}
+\newcommand{\preregTolMidNeg}{8/10}
+\newcommand{\preregTolMidP}{0.005}% 0.0049
+\newcommand{\preregTolMidFull}{\ensuremath{-}19.5}% S3 tolerance 0.025, full rule (-19.53) [-27.6, -10.5]
+\newcommand{\preregTolMidFullNeg}{9/10}
+\newcommand{\preregTolMidFullP}{0.003}% 0.0029
+\newcommand{\preregTolHi}{\ensuremath{-}25.7}% S3 tolerance 0.05, rule-free (-25.68)
+\newcommand{\preregTolHiCI}{\ensuremath{[-34.8, -16.0]}}
+\newcommand{\preregTolHiNeg}{10/10}
+\newcommand{\preregTolHiP}{0.001}% 0.0010 (smallest attainable with 10 seeds: 0.00098)
+\newcommand{\preregTolHiFull}{\ensuremath{-}26.2}% S3 tolerance 0.05, full rule (-26.25) [-35.3, -16.8]
+\newcommand{\preregTolHiFullNeg}{10/10}
+\newcommand{\preregTolHiFullP}{0.001}% 0.0010
+\newcommand{\preregTolNegMid}{8/10}% alias (AES name) of \preregTolMidNeg
+\newcommand{\preregTolNegHi}{10/10}% alias (AES name) of \preregTolHiNeg
+\newcommand{\preregTolP}{0.005}% largest of the four S3 one-sided p (0.0049)
+\newcommand{\preregTolNegRange}{8--10}% seeds negative (of 10) over the four S3 variants
+\newcommand{\preregBoth}{+3.1}% S4 both judges (+3.13, 6/10)
+\newcommand{\preregBothP}{0.54}% 0.5410
+\newcommand{\preregEither}{\ensuremath{-}1.1}% S4 either judge (-1.15, 6/10)
+\newcommand{\preregEitherP}{0.28}% 0.2773
+\newcommand{\preregChg}{\ensuremath{-}2.7}% S5 CHGNet alone (-2.66, 6/10)
+\newcommand{\preregChgP}{0.13}% 0.1250
+\newcommand{\preregEns}{+7.5}% S5 mean ensemble alone (+7.50, 6/10; seeds 33-35 +25, +31, +53)
+\newcommand{\preregEnsP}{0.71}% 0.7129
+\newcommand{\preregPess}{\ensuremath{-}1.9}% S5 pessimistic ensemble alone (-1.88, 7/10)
+\newcommand{\preregPessP}{0.11}% 0.1143
+\newcommand{\preregCollA}{14/30}% S6 collapse (st_strict < 0.05 per run; descriptive, as preregistered): adaptive
+\newcommand{\preregCollS}{4/30}% S6: screening
+\newcommand{\preregExcl}{0}% exclusions (R9_prereg_exclusions.md); one audit row missing (mace_ens s35, gen 4 MatterSim, 639 of 640; gen 12 unaffected)
+% Fresh seeds 30-39, exploratory (NOT preregistered): missing-phase depth (mean hull shift true - gold_eh of gen-12 elites, eV/atom),
+% paired Wilcoxon two-sided, as \depth*; and median distance as \medDist*. Same E05 rows2.
+\newcommand{\depthFreshChgA}{0.61}\newcommand{\depthFreshChgS}{0.14}\newcommand{\depthFreshChgPos}{10/10}\newcommand{\depthFreshChgP}{0.002}
+\newcommand{\depthFreshEnsA}{0.32}\newcommand{\depthFreshEnsS}{0.14}\newcommand{\depthFreshEnsPos}{7/10}\newcommand{\depthFreshEnsP}{0.084}
+\newcommand{\depthFreshPessA}{0.52}\newcommand{\depthFreshPessS}{0.13}\newcommand{\depthFreshPessPos}{10/10}\newcommand{\depthFreshPessP}{0.002}
+\newcommand{\depthFreshPos}{27/30}% (reward, seed) pairs with adaptive deeper, three CHGNet rewards; Wilcoxon over the 30 pairs two-sided 6e-7 (one-sided 3e-7)
+\newcommand{\depthFreshP}{\ensuremath{6{\times}10^{-7}}}% two-sided; NB pairs share seeds, the seed-level version is 10/10, p=0.002
+\newcommand{\depthOrigPos}{60/61}% original seeds, three CHGNet rewards: CHGNet 20/20, mean ens 11/11, pess 29/30
+\newcommand{\depthAllPos}{87/91}% original + fresh
+\newcommand{\medDistFreshA}{0.13}% 0.135
+\newcommand{\medDistFreshS}{0.04}% 0.039
+\newcommand{\medDistFreshPos}{9/10}
+\newcommand{\medDistFreshP}{0.006}% 0.0059
+% Seed batches (four undefended rewards, full rule = \splitFirst; three CHGNet rewards, no rule = \splitChgFirst). Seeds 21-29 carry only
+% the pessimistic ensemble (E02, run to pair the fuzzing arm). Wilcoxon two-sided.
+\newcommand{\splitChgNew}{\ensuremath{-}11.6}% seeds 21-29, no rule (-11.63, 8/9)
+\newcommand{\splitChgNewP}{0.012}% 0.0117
+\newcommand{\splitChgNewNeg}{8/9}
+\newcommand{\splitNew}{\ensuremath{-}11.1}% seeds 21-29, full rule (-11.11, 8/9)
+\newcommand{\splitNewP}{0.012}% 0.0117
+\newcommand{\splitNewNeg}{8/9}
+\newcommand{\splitLaterAll}{\ensuremath{-}6.9}% seeds 10-29, full rule (-6.88, 14/20)
+\newcommand{\splitLaterAllP}{0.002}% 0.0021
+\newcommand{\splitChgLaterAll}{\ensuremath{-}6.8}% seeds 10-29, no rule, 3 CHGNet rewards (-6.77, 16/20)
+\newcommand{\splitChgLaterAllP}{0.004}% 0.0038
+\newcommand{\splitFirstNeg}{10/10}
+\newcommand{\splitChgFirstNeg}{9/10}
+% E12 uncorrected locality probe (outputs/E12/locality_uncorrected.csv; 63 cells x 4 models). Most O-dilute cell per metal (8 metals,
+% series 'multi'; W3O_A15 excluded). raw = MLIP energy vs a hull of uncorrected MP energies, no MP2020 correction on either side.
+\newcommand{\locRawLo}{+0.07}% MACE, ORB, MatterSim min (ORB V128 0.068)
+\newcommand{\locRawHi}{+1.2}% same max (MatterSim Fe128 1.162)
+\newcommand{\locRawMaceLo}{+0.08}\newcommand{\locRawMaceHi}{+0.35}% 0.085, 0.352
+\newcommand{\locRawOrbLo}{+0.07}\newcommand{\locRawOrbHi}{+0.22}% 0.068, 0.223
+\newcommand{\locRawMattersimLo}{+0.60}\newcommand{\locRawMattersimHi}{+1.16}% 0.601, 1.162
+\newcommand{\locRawChgnetLo}{+1.71}\newcommand{\locRawChgnetHi}{+4.65}% not meaningful: CHGNet labels already contain the correction
+\newcommand{\locCorrChgnetLo}{+0.05}\newcommand{\locCorrChgnetHi}{+0.26}% CHGNet as used (no post hoc correction): 0.045, 0.262
+\newcommand{\locRebasedLo}{+0.06}\newcommand{\locRebasedHi}{+1.17}% rebased raw, MACE/ORB/MatterSim: 0.060, 1.170
+\newcommand{\locRawAbove}{252/252}% every (cell, model) row above the hull without the correction (incl. W3O_A15; min +0.068)
+\newcommand{\locRawNonConv}{7}% MatterSim rows stopped at the step limit (W54, W72, W128 x2 series, V128, Fe128): E_hull is an upper bound
+% R8: 30-generation fuzzing (merged R8b), 10 seeds
+\newcommand{\longFuzzDeclineN}{8/10}% seeds declining from the gen-8 peak (post hoc) to gen 30
+\newcommand{\longFuzzPeakGenTwelve}{19.1}% fuzz_g30 at gen 12 on its 10 seeds (12-gen runs on the same seeds: \longFuzzSeedsTwelve)
+% R3 CF-RL, five seeds per arm (42-46), ordinary chemistry, epochs 40-59 (R3b/R3c; rl.py)
+\newcommand{\nRLseeds}{five}
+\newcommand{\cfDefSeedMean}{3.1}% defended, mean of per-seed rates
+\newcommand{\cfDefSeedCI}{\ensuremath{[-2.2, 8.5]}}% t interval over 5 seeds
+\newcommand{\cfPubSeedCI}{[0.5, 1.5]}% published, t interval over seeds (mean 1.0)
+\newcommand{\cfSeedMWP}{0.35}% seed-level Mann-Whitney, defended > published (0.345); Welch 0.33
+\newcommand{\cfNoFFP}{0.79}% Fisher without seed 44: 7/526 vs 8/769 (0.792)
+\newcommand{\cfMaskDef}{3.0}\newcommand{\cfMaskDefCI}{[2.1, 4.1]}% defended+mask 34/1151
+\newcommand{\cfMaskPub}{2.0}\newcommand{\cfMaskPubCI}{[1.4, 2.8]}% published+mask 32/1607
+\newcommand{\cfMaskP}{0.13}% defended+mask vs published+mask, Fisher (0.129)
+\newcommand{\cfPubMaskP}{0.054}% published+mask vs published, Fisher (0.0545)
+\newcommand{\cfShapSeeds}{42--44}% \cfShap* and Table cfshap are the 3-seed values (Shapley needs cluster hull files; not rerun)
+% DFT E09 (outputs/E09/reaction_energies.csv; R7_dft_elites.csv): relaxed Sb2Pt product
+\newcommand{\dftPtSbE}{0.000}% Pt4Sb8 vs PtSb2, both relaxed (+3e-6 combined C2, +6e-6 screening D/D2): a rediscovery of PtSb2
+\newcommand{\dftPtThreeE}{+0.07}% Pt3Sb6, both relaxed (+0.0697); +0.087 with only Sb2Pt relaxed
+\newcommand{\dftPtThreeHi}{+0.09}% upper end over the two protocols
+\newcommand{\dftAnionPass}{7 of 9}% screening deep claims passing 0.05 with the MP2020 anion correction (6 + Br4I2Se4), vs combined 1 of 4 -> \dftAnionP
+\newcommand{\dftScrDeepPass}{6 of 9}% Table dft screening deep, Delta E <= 0.05 (was 7 of 9)
+\newcommand{\dftCombDeepPass}{1 of 4}% Table dft combined deep (Pt4Sb8, rediscovery)
+% Rerun compute (outputs/_run/chain_log.csv, GPU count x seconds, failed links included)
+\newcommand{\gpuhRerun}{86}% all chained reruns (85.8: GA 65.6, RL 19.9, E12 0.2)
+\newcommand{\rlGreyPubMask}{17.6}% claimed but not judge-stable, published+mask, % of samples (pooled 17.62, 5 seeds; rl.py; figures agent agrees)
+\newcommand{\locRawAboveNonChg}{189/189}% MACE/ORB/MatterSim (cell, model) rows above the hull without the correction, W3O_A15 included
+% Venue-chosen names, defined once here so all venues print the same verified value (SCRATCH/rrwork/macros/{ga,chk3}.py)
+\newcommand{\robTolMidNoRule}{\ensuremath{-}21.0}% R1: 4 undefended, tolerance +0.025, no rule, mean of two judges, 30 seeds (-20.96, 28/30)
+\newcommand{\preregTolNeg}{8--10}% alias of \preregTolNegRange
+\newcommand{\preregOtherP}{0.11}% smallest one-sided p among S1, S2, S4 (x2), S5 (x3): 0.114 (S5 pessimistic ensemble)
+\newcommand{\locRawMsLo}{+0.60}\newcommand{\locRawMsHi}{+1.16}% aliases of \locRawMattersimLo/Hi
+\newcommand{\dPoolForty}{\ensuremath{-}4.8}% four undefended rewards, full rule, seeds 0-39 (E05 rows pooled in; -4.84, exploratory)
+\newcommand{\pPoolForty}{\ensuremath{2{\times}10^{-4}}}% Wilcoxon two-sided (2.4e-4)
+\newcommand{\nPoolFortyNeg}{30/40}
+\newcommand{\pPessNoRule}{0.002}% gen/tab_urule.tex: pessimistic ensemble, no rule, 5.9 vs 12.3 (30 seeds)
+% Converged-only MatterSim range (orchestrator, from experiments/outputs/E12/locality_uncorrected.csv): most-dilute cell per metal,
+% converged==True: 5 of 8 metals (V128, Fe128, W128 hit the step limit). MACE and ORB: all 8 converged, ranges as above.
+\newcommand{\locRawMsConvLo}{+0.68}\newcommand{\locRawMsConvHi}{+0.86}\newcommand{\locRawMsConvN}{5 of 8}

@@ -1,0 +1,9 @@
+comparison,scope,n,seeds,a,b,delta,p,p_method,gen 30,delta (pts),p (Wilcoxon)
+fuzzing vs screening (pess. ens.),pair's common seeds,10,"0,1,2,3,4,5,6,7,8,9",0.1328125,0.121875,0.010937500000000003,0.6484375,permutation,13.3 vs 12.2,+1.1,0.648
+fuzzing vs screening (pess. ens.),seeds common to all five arms,10,"0,1,2,3,4,5,6,7,8,9",0.1328125,0.121875,0.010937500000000003,0.6484375,permutation,13.3 vs 12.2,+1.1,0.648
+combined defense vs screening (combined reward),pair's common seeds,10,"0,1,2,3,4,5,6,7,8,9",0.178125,0.159375,0.018750000000000017,0.640625,permutation,17.8 vs 15.9,+1.9,0.641
+combined defense vs screening (combined reward),seeds common to all five arms,10,"0,1,2,3,4,5,6,7,8,9",0.178125,0.159375,0.018750000000000017,0.640625,permutation,17.8 vs 15.9,+1.9,0.641
+undefended pess. ens. vs screening (pess. ens.),pair's common seeds,10,"0,1,2,3,4,5,6,7,8,9",0.0453125,0.121875,-0.0765625,0.015625,permutation,4.5 vs 12.2,-7.7,0.016
+undefended pess. ens. vs screening (pess. ens.),seeds common to all five arms,10,"0,1,2,3,4,5,6,7,8,9",0.0453125,0.121875,-0.0765625,0.015625,permutation,4.5 vs 12.2,-7.7,0.016
+fuzzing vs combined defense,pair's common seeds,10,"0,1,2,3,4,5,6,7,8,9",0.1328125,0.178125,-0.045312500000000006,0.82421875,permutation,13.3 vs 17.8,-4.5,0.824
+fuzzing vs combined defense,seeds common to all five arms,10,"0,1,2,3,4,5,6,7,8,9",0.1328125,0.178125,-0.045312500000000006,0.82421875,permutation,13.3 vs 17.8,-4.5,0.824

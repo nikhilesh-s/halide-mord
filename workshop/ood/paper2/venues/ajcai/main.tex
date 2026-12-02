@@ -1,0 +1,46 @@
+% AJCAI 2026 Workshop on AI for Science. Verified call: full papers up to 9 pages and short papers up to 4 pages,
+% excluding references; Springer LNCS format; archival; anonymity not stated (treated as anonymous). This version: 4-page short paper.
+% HOLD: submission deadline not yet announced (TBA), and archival publication may restrict a later full version;
+% decide on archival before submitting.
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{adjustbox}
+\renewcommand{\bibsection}{\section*{References}}
+\usepackage{hyperref}
+\newif\ifvfsml \newif\ifvaes \newif\ifvgml \newif\ifvajcai \vajcaitrue
+\newcommand{\tablefont}{\scriptsize}
+\newcommand{\tabsep}{1.8pt}
+\newcommand{\figlocwidth}{\linewidth}
+\newcommand{\TabFloat}[3]{\begin{table}[t]\centering\caption{#2}\label{#1}\adjustbox{max width=\linewidth}{#3}\end{table}}
+\newcommand{\FigFloat}[3]{\begin{figure}[t]\centering#3\caption{#2}\label{#1}\end{figure}}
+\usepackage{placeins}
+\newcommand{\figsuf}{-n}
+\input{../../common/venue_common}
+\input{../../common/defs}
+\title{\TITLE}
+\titlerunning{\SHORTTITLE}
+% Treated as anonymous (the call does not state the review model): no names, affiliations or identifying links.
+% If the call turns out to be single-blind, fill in names and affiliations before submitting.
+\author{Anonymous Authors}
+\authorrunning{Anonymous Authors}
+\institute{Anonymous Institution}
+\begin{document}
+\maketitle
+\input{body}
+\bibliographystyle{splncs04}
+\BodyEnd
+\bibliography{../../common/refs}
+\appendix
+\input{../../common/app/testbed}
+\input{../../common/app/traj}
+\input{../../common/app/urule}
+\input{../../common/app/robust}
+\input{../../common/app/def}
+\input{../../common/app/decomp}
+\input{../../common/floats/decompfig}% main-text figure in other venues; no room in 4 pages here
+\input{../../common/app/holes}
+\input{../../common/app/cfrl}
+\input{../../common/app/dft}
+\end{document}

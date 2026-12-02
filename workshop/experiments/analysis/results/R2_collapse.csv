@@ -1,0 +1,4 @@
+tol,pess_k,pess_n,comb_k,comb_n,fuzz_k,fuzz_n,screen_k,screen_n,p_comb_vs_pess,p_fuzz_vs_pess,tolerance (eV/atom),pessimistic,combined,fuzzing,screening (pess.),undefended+single-fix (6 rows),their screening,Fisher comb. vs pess.,Fisher fuzz vs pess.
+0.0,11,20,5,31,3,30,4,20,0.005461021358467213,0.0009431206287072297,0.000,11/20,5/31,3/30,4/20,71/99,29/99,0.005,9e-4
+0.025,3,20,1,31,0,30,0,20,0.28671468587434973,0.05816326530612246,0.025,3/20,1/31,0/30,0/20,49/99,0/99,0.287,0.058
+0.05,1,20,0,31,0,30,0,20,0.3921568627450981,0.3999999999999999,0.050,1/20,0/31,0/30,0/20,38/99,0/99,0.392,0.400

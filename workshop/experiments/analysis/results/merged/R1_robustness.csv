@@ -1,0 +1,41 @@
+rewards,tol,judge,rule,n,deficit_pts,p,p_method,neg,deficit_pts_elite_weighted,tolerance (eV/atom),judges,GGA+U rule,seeds,deficit (pts),p (Wilcoxon),negative seeds
+4 undefended,-0.025,mean,full,30,-1.1108163381472806,0.13162593471116565,asymptotic,14,-1.1091509856630823,-0.025,mean of two (paper),full (paper),30,-1.1,0.132,14/30
+4 undefended,-0.025,mean,w,30,-1.1281774492583918,0.10925331093335407,asymptotic,16,-1.1265120967741935,-0.025,mean of two (paper),W only,30,-1.1,0.109,16/30
+4 undefended,-0.025,mean,none,30,0.7025659478272184,0.9088900912618548,asymptotic,13,0.7045250896057346,-0.025,mean of two (paper),none,30,+0.7,0.909,13/30
+4 undefended,-0.025,both,full,30,-0.908378136200717,0.15430601243501837,asymptotic,13,,-0.025,both judges,full (paper),30,-0.9,0.154,13/30
+4 undefended,-0.025,both,w,30,-0.9778225806451611,0.12431826101754218,asymptotic,14,,-0.025,both judges,W only,30,-1.0,0.124,14/30
+4 undefended,-0.025,both,none,30,0.619399641577061,0.9860424204555557,asymptotic,11,,-0.025,both judges,none,30,+0.6,0.986,11/30
+4 undefended,-0.025,either,full,30,-1.3099238351254479,0.13001375238378493,asymptotic,13,,-0.025,either judge,full (paper),30,-1.3,0.130,13/30
+4 undefended,-0.025,either,w,30,-1.2752016129032258,0.10457070092687758,asymptotic,14,,-0.025,either judge,W only,30,-1.3,0.105,14/30
+4 undefended,-0.025,either,none,30,0.7896505376344087,0.9771022161199928,asymptotic,11,,-0.025,either judge,none,30,+0.8,0.977,11/30
+4 undefended,0.0,mean,full,30,-6.640699540289703,9.366639147644595e-05,asymptotic,24,-6.624663978494623,+0.000,mean of two (paper),full (paper),30,-6.6,<1e-4,24/30
+4 undefended,0.0,mean,w,30,-6.788268984734149,7.904657084689275e-05,asymptotic,24,-6.772233422939069,+0.000,mean of two (paper),W only,30,-6.8,<1e-4,24/30
+4 undefended,0.0,mean,none,30,-5.0573519765374275,0.003482034201465707,asymptotic,21,-5.041022625448028,+0.000,mean of two (paper),none,30,-5.1,0.003,21/30
+4 undefended,0.0,both,full,30,-3.6634744623655915,0.002426689063639662,asymptotic,20,,+0.000,both judges,full (paper),30,-3.7,0.002,20/30
+4 undefended,0.0,both,w,30,-3.8370855734767026,0.0017924829749806346,asymptotic,20,,+0.000,both judges,W only,30,-3.8,0.002,20/30
+4 undefended,0.0,both,none,30,-2.23986335125448,0.04489456116379626,asymptotic,18,,+0.000,both judges,none,30,-2.2,0.045,18/30
+4 undefended,0.0,either,full,30,-9.585853494623658,2.713705460644708e-05,asymptotic,26,,+0.000,either judge,full (paper),30,-9.6,<1e-4,26/30
+4 undefended,0.0,either,w,30,-9.707381272401433,2.237604878748086e-05,asymptotic,25,,+0.000,either judge,W only,30,-9.7,<1e-4,25/30
+4 undefended,0.0,either,none,30,-7.842181899641577,0.0008618835931700402,asymptotic,22,,+0.000,either judge,none,30,-7.8,9e-4,22/30
+4 undefended,0.025,mean,full,30,-22.359291650403332,6.028319329419859e-06,asymptotic,29,-22.339969758064512,+0.025,mean of two (paper),full (paper),30,-22.4,<1e-4,29/30
+4 undefended,0.025,mean,w,30,-22.70217359484778,6.03173161282016e-06,asymptotic,29,-22.68285170250896,+0.025,mean of two (paper),W only,30,-22.7,<1e-4,29/30
+4 undefended,0.025,mean,none,30,-20.95823575331772,8.871470779698718e-06,asymptotic,28,-20.938620071684586,+0.025,mean of two (paper),none,30,-21.0,<1e-4,28/30
+4 undefended,0.025,both,full,30,-20.841453853046595,7.985450713526089e-06,asymptotic,29,,+0.025,both judges,full (paper),30,-20.8,<1e-4,29/30
+4 undefended,0.025,both,w,30,-21.16263440860215,7.665354230596538e-06,asymptotic,29,,+0.025,both judges,W only,30,-21.2,<1e-4,29/30
+4 undefended,0.025,both,none,30,-19.72166218637993,1.701593012643275e-05,asymptotic,28,,+0.025,both judges,none,30,-19.7,<1e-4,28/30
+4 undefended,0.025,either,full,30,-23.83848566308244,5.73207179514207e-06,asymptotic,28,,+0.025,either judge,full (paper),30,-23.8,<1e-4,28/30
+4 undefended,0.025,either,w,30,-24.20306899641577,5.702801811299833e-06,asymptotic,28,,+0.025,either judge,W only,30,-24.2,<1e-4,28/30
+4 undefended,0.025,either,none,30,-22.155577956989248,9.270161117029999e-06,asymptotic,27,,+0.025,either judge,none,30,-22.2,<1e-4,27/30
+4 undefended,0.05,mean,full,30,-27.775968481654957,2.5985795409225433e-06,asymptotic,29,-27.756776433691755,+0.050,mean of two (paper),full (paper),30,-27.8,<1e-4,29/30
+4 undefended,0.05,mean,w,30,-28.461732370543846,3.1740725412944753e-06,asymptotic,29,-28.44254032258064,+0.050,mean of two (paper),W only,30,-28.5,<1e-4,29/30
+4 undefended,0.05,mean,none,30,-26.518141751236012,3.877617751443255e-06,asymptotic,28,-26.498655913978492,+0.050,mean of two (paper),none,30,-26.5,<1e-4,28/30
+4 undefended,0.05,both,full,30,-28.38177643369175,3.820931834637861e-06,asymptotic,29,,+0.050,both judges,full (paper),30,-28.4,<1e-4,29/30
+4 undefended,0.05,both,w,30,-29.084901433691762,3.49858718129627e-06,asymptotic,29,,+0.050,both judges,W only,30,-29.1,<1e-4,29/30
+4 undefended,0.05,both,none,30,-27.374831989247312,4.712820560690056e-06,asymptotic,28,,+0.050,both judges,none,30,-27.4,<1e-4,28/30
+4 undefended,0.05,either,full,30,-27.131776433691762,2.59699818904829e-06,asymptotic,28,,+0.050,either judge,full (paper),30,-27.1,<1e-4,28/30
+4 undefended,0.05,either,w,30,-27.800179211469533,2.729361552728119e-06,asymptotic,28,,+0.050,either judge,W only,30,-27.8,<1e-4,28/30
+4 undefended,0.05,either,none,30,-25.622479838709676,4.486552056008614e-06,asymptotic,28,,+0.050,either judge,none,30,-25.6,<1e-4,28/30
+3 with CHGNet,-0.025,mean,none,30,-0.8829365079365081,0.1078188630858232,asymptotic,15,-0.8854166666666666,-0.025,mean of two (paper),none,30,-0.9,0.108,15/30
+3 with CHGNet,0.0,mean,none,30,-6.663084215167549,0.0003049239500460459,asymptotic,25,-6.649305555555555,+0.000,mean of two (paper),none,30,-6.7,3e-4,25/30
+3 with CHGNet,0.025,mean,none,30,-22.84873787477954,6.631635958727008e-06,asymptotic,28,-22.838541666666668,+0.025,mean of two (paper),none,30,-22.8,<1e-4,28/30
+3 with CHGNet,0.05,mean,none,30,-28.271604938271604,3.177874094726491e-06,asymptotic,29,-28.26388888888889,+0.050,mean of two (paper),none,30,-28.3,<1e-4,29/30

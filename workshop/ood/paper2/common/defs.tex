@@ -1,0 +1,24 @@
+\providecommand{\figsuf}{}
+% Shared definitions for all venue versions. Each venue main.tex sets exactly one \v...true before \input{../../common/defs}.
+% Float placement: a venue sets \locmaintrue etc. after this file if that float appears in its main text rather than the appendix.
+\newif\iflocmain \newif\ifrlmain \newif\ifdefmain \newif\ifpressmain \newif\ifrlfigmain
+\providecommand{\Ehull}{\ensuremath{E_\mathrm{hull}}}
+\newcommand{\EhullR}{\ensuremath{E^{R}_\mathrm{hull}}}
+\newcommand{\EhullT}{\ensuremath{E^{\star}_\mathrm{hull}}}
+\newcommand{\GGAU}{GGA+\textit{U}}
+\newcommand{\eV}{\,eV/atom}
+% generated numbers (GA testbed); hand-set numbers from the CrystalFormer-RL and DFT sections
+\input{../../gen/macros.tex}
+\input{../../common/manual_macros.tex}
+\input{../../common/body_macros.tex}
+\input{../../common/fallback_macros.tex}
+
+% Links: quiet, dark-blue text links instead of boxes (hyperref is loaded by the venue class or main.tex)
+\ifvaes\else\ifdefined\hypersetup\hypersetup{colorlinks=true,linkcolor=[HTML]{1C5CAB},citecolor=[HTML]{1C5CAB},urlcolor=[HTML]{1C5CAB}}\fi\fi
+
+% Text that waits on the October reruns (workshop/experiments, E01-E12). Drafts show it in orange; once the results are
+% merged, set \pendingfinaltrue in main.tex (or delete the wrappers). build.sh counts PENDING-MARK in the log.
+\newif\ifpendingfinal
+\newcommand{\PENDING}[1]{\ifpendingfinal#1\else\typeout{PENDING-MARK}{\ifdefined\textcolor\textcolor{orange}{\relax#1}\else#1\fi}\fi}
+% Put \BodyEnd just before the bibliography; build.sh reads its page from main.aux (the main-text length).
+\makeatletter\newcommand{\BodyEnd}{\write\@mainaux{\string\gdef\string\bodyendpage{\arabic{page}}}}\makeatother
