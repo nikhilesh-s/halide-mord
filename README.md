@@ -12,6 +12,10 @@ Agents camera-ready; that kit's `steps/` pipeline is included here unchanged.
 
 ## Paper
 
+**Read the full paper (preprint):** [`paper/Optimizers_Find_the_Holes_preprint.pdf`](paper/Optimizers_Find_the_Holes_preprint.pdf).
+This is the complete version, combining the content of every venue version, and is being prepared for arXiv and journal
+submission. Please do not redistribute it; contact the authors before citing.
+
 - **FSML 2026** (Frontiers in Statistical Machine Learning, IMS), Workshop Track: accepted as a poster, Split, Croatia,
   14 December 2026. OpenReview: https://openreview.net/forum?id=tVIyvDhlVr
 - **Lifelong Agents workshop @ AIAS+ 2026** (non-archival): accepted as a poster, San Francisco, 7 November 2026
@@ -252,7 +256,7 @@ These numbers are taken from the current paper macros (`workshop/ood/paper2/comm
   points at tolerances of 0.025 and 0.05 eV/atom.
 - Preregistered replication on ten fresh seeds (`workshop/experiments/ga/PREREG.md`): the primary endpoint was not confirmed
   (+1.0 points, one-sided p = 0.50, power about 0.51).
-- For the five relaxed W compounds, plain-PBE DFT lies at least 1.86 eV/atom above the judges' claim.
+- For the six relaxed W compounds, plain-PBE DFT lies at least 1.86 eV/atom above the judges' claim.
 - CrystalFormer's published RL reward claims 15.0% of samples stable vs 1.4% judge-stable at epoch 0, and 20.3% vs 2.3%
   over epochs 40 to 59.
 - Collapsed runs: 19/30 for the undefended pessimistic ensemble, 4/30 with the combined defense (the pessimistic
