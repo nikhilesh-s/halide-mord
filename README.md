@@ -4,7 +4,7 @@ Code and full research record for *Optimizers Find the Holes: The Optimizer's Cu
 for Generative Materials Design*, a MatSci-RL study from Halide's methods & optimization research division (MORD).
 Does your materials optimizer find stable crystals, or just the holes in its own scorecard?
 
-**Authors:** Arnav Kakani and Nikhilesh Suravarjjala. **Contributor:** Anish Kataria (compute and the October 2026 reruns).
+**Authors:** Nikhilesh Suravarjjala and Arnav Kakani (Halide; Las Positas College). **Contributor:** Anish Kataria (compute and the October 2026 reruns; third author of the Lifelong Agents version).
 
 This is the main public repository for the project. It supersedes
 [ArnavKakani/matsci-rl-release](https://github.com/ArnavKakani/matsci-rl-release), the code kit cited in the Lifelong
@@ -14,8 +14,8 @@ Agents camera-ready; that kit's `steps/` pipeline is included here unchanged.
 
 - **FSML 2026** (Frontiers in Statistical Machine Learning, IMS), Workshop Track: accepted as a poster, Split, Croatia,
   14 December 2026. OpenReview: https://openreview.net/forum?id=tVIyvDhlVr
-- **Lifelong Agents workshop @ AIAS+ 2026** (non-archival): accepted as a poster, San Francisco, 7 November 2026.
-  OpenReview: https://openreview.net/forum?id=XHw9Tu3No3
+- **Lifelong Agents workshop @ AIAS+ 2026** (non-archival): accepted as a poster, San Francisco, 7 November 2026
+  (with Anish Kataria as third author). OpenReview: https://openreview.net/forum?id=XHw9Tu3No3
 
 ## Two ways in
 
@@ -331,7 +331,7 @@ and `workshop/README.md`.
 
 ## Citation
 
-Kakani, A., & Suravarjjala, N. (2026). *Optimizers Find the Holes: The Optimizer's Curse in Thermodynamic-Stability
+Suravarjjala, N., & Kakani, A. (2026). *Optimizers Find the Holes: The Optimizer's Curse in Thermodynamic-Stability
 Rewards for Generative Materials Design*. FSML 2026 Workshop Track. GitHub's "Cite this repository" button uses
 `CITATION.cff`.
 
