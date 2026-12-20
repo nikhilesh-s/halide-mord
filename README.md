@@ -6,6 +6,11 @@ Does your materials optimizer find stable crystals, or just the holes in its own
 
 **Authors:** Arnav Kakani (Halide; Emerald High School) and Nikhilesh Suravarjjala (Halide; Las Positas College). **Contributor:** Anish Kataria (compute and the October 2026 reruns; third author of the Lifelong Agents version).
 
+**Newer manuscript:** *Optimizers can exploit missing phases in materials stability rewards*, a shorter, revised paper on
+the same study, by Arnav Kakani (independent researcher), Nikhilesh Suravarjjala (independent researcher) and Anish
+Kataria (Department of Computer Science, Princeton University). The author line above is for the earlier preprint. The
+code and data here support both.
+
 This is the main public repository for the project. It supersedes
 [ArnavKakani/matsci-rl-release](https://github.com/ArnavKakani/matsci-rl-release), the code kit cited in the Lifelong
 Agents camera-ready; that kit's `steps/` pipeline is included here unchanged.
